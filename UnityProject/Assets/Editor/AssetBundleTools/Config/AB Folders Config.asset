@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 849c6f7924ce1c44e913863fb5c5ae87, type: 3}
+  m_Name: AB Folders Config
+  m_EditorClassIdentifier: 
+  folders:
+  - {fileID: 102900000, guid: 4c37866255a56554ea38eb4c368a6c12, type: 3}
+  - {fileID: 102900000, guid: 9fd0c85fccde18f4da8c9f491611570d, type: 3}
+  - {fileID: 102900000, guid: 4e41751e7d8eea645bdc827137ed5708, type: 3}
+  - {fileID: 102900000, guid: 28567b32bde9f7b468a4dcb3c4cf97a4, type: 3}
+  - {fileID: 102900000, guid: ba35ed003f4950147a957d20b72f1b1d, type: 3}
+  - {fileID: 102900000, guid: ad89cfa70d661cb4193b8db4596407e8, type: 3}
+  assetBundleMapFile: {fileID: 4900000, guid: d3a2a03c09ec3f34e8aaac57eea6404a, type: 3}

@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: SkillAtlas
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings: []
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 1
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: 481c2e5c2b29d7043b31c2fc0c90415d, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - 3cabf691a049e8641a8f980deff7cff5: 21300000
+    - 75ff9eb288cc3bf4da066a036e81e50e: 21300000
+    - 60ffc253144d872488c8e66a6199dbda: 21300000
+    - d850ec63ab6b973499a78964510c8675: 21300000
+    - 5c3558c3b8ff4b8458ec1004034434b4: 21300000
+    - b2f4c39473730854ab2e9558863a8d49: 21300000
+    - 623644e5a9093dd42b498791fcbdb765: 21300000
+    - 44ef186603cc28d40a4fca6bd66dc67f: 21300000
+    - 4b3eccc79d1677e4685206eab3e3e0be: 21300000
+    - 79c244e756ab89f469f1eabcb4743dec: 21300000
+    - 71384e880c6608b4d8baf91c0749836e: 21300000
+    - c67294a99a553fc458cc087785059d4c: 21300000
+    - 5ab5c1ea5812e1144b83e8172acbfead: 21300000
+    - f4cf80dbd8f59f7428e095b692e2c52a: 21300000
+    - 0a5d14acb5741ca4ea3696320283d373: 21300000
+    - 7c1b442de22e6f14c8e3a518cf766c84: 21300000
+    - 1144f13ef0c00db4eba405021ed17306: 21300000
+    - 054576ae6448f864694d9ff0c8a475c3: 21300000
+    - d4aecdbe2a748c343a8de229675e2385: 21300000
+    - 9615498f2deccca40b4811711ca8cf63: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 3cabf691a049e8641a8f980deff7cff5, type: 3}
+  - {fileID: 21300000, guid: 75ff9eb288cc3bf4da066a036e81e50e, type: 3}
+  - {fileID: 21300000, guid: 60ffc253144d872488c8e66a6199dbda, type: 3}
+  - {fileID: 21300000, guid: d850ec63ab6b973499a78964510c8675, type: 3}
+  - {fileID: 21300000, guid: 5c3558c3b8ff4b8458ec1004034434b4, type: 3}
+  - {fileID: 21300000, guid: b2f4c39473730854ab2e9558863a8d49, type: 3}
+  - {fileID: 21300000, guid: 623644e5a9093dd42b498791fcbdb765, type: 3}
+  - {fileID: 21300000, guid: 44ef186603cc28d40a4fca6bd66dc67f, type: 3}
+  - {fileID: 21300000, guid: 4b3eccc79d1677e4685206eab3e3e0be, type: 3}
+  - {fileID: 21300000, guid: 79c244e756ab89f469f1eabcb4743dec, type: 3}
+  - {fileID: 21300000, guid: 71384e880c6608b4d8baf91c0749836e, type: 3}
+  - {fileID: 21300000, guid: c67294a99a553fc458cc087785059d4c, type: 3}
+  - {fileID: 21300000, guid: 5ab5c1ea5812e1144b83e8172acbfead, type: 3}
+  - {fileID: 21300000, guid: f4cf80dbd8f59f7428e095b692e2c52a, type: 3}
+  - {fileID: 21300000, guid: 0a5d14acb5741ca4ea3696320283d373, type: 3}
+  - {fileID: 21300000, guid: 7c1b442de22e6f14c8e3a518cf766c84, type: 3}
+  - {fileID: 21300000, guid: 1144f13ef0c00db4eba405021ed17306, type: 3}
+  - {fileID: 21300000, guid: 054576ae6448f864694d9ff0c8a475c3, type: 3}
+  - {fileID: 21300000, guid: d4aecdbe2a748c343a8de229675e2385, type: 3}
+  - {fileID: 21300000, guid: 9615498f2deccca40b4811711ca8cf63, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - spareFengmoZhen
+  - fengmozhen
+  - autoAimLaser
+  - daBlade2
+  - BiggerSwordQi
+  - SpareBlade
+  - feidao
+  - xiaofeidao
+  - yinyangSphere
+  - SpareLaser
+  - mfz
+  - louguanSword
+  - SpikeShield
+  - baguaLu
+  - LargeBladeIcon
+  - SplitNeedle
+  - SplitSwordQi
+  - hudun
+  - tornado
+  - blackHole
+  m_RenderDataMap: {}
+  m_Tag: SkillAtlas
+  m_IsVariant: 0

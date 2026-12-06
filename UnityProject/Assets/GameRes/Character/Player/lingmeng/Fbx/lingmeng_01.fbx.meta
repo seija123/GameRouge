@@ -1,0 +1,3190 @@
+fileFormatVersion: 2
+guid: d79abf174de04f4449a9f7c205d66a43
+ModelImporter:
+  serializedVersion: 20200
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human:
+    - boneName: "\u8170"
+      humanName: Hips
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u8DB3D.L"
+      humanName: LeftUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u8DB3D.R"
+      humanName: RightUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u3072\u3056D.L"
+      humanName: LeftLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u3072\u3056D.R"
+      humanName: RightLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u8DB3\u9996D.L"
+      humanName: LeftFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u8DB3\u9996D.R"
+      humanName: RightFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u4E0A\u534A\u8EAB"
+      humanName: Spine
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u9996"
+      humanName: Neck
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u982D"
+      humanName: Head
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u80A9.L"
+      humanName: LeftShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u80A9.R"
+      humanName: RightShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u8155.L"
+      humanName: LeftUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u8155.R"
+      humanName: RightUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u3072\u3058.L"
+      humanName: LeftLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u3072\u3058.R"
+      humanName: RightLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u624B\u9996.L"
+      humanName: LeftHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u624B\u9996.R"
+      humanName: RightHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u53D1\u5E26_1.L"
+      humanName: LeftEye
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u53D1\u5E26_1.R"
+      humanName: RightEye
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u524D\u9AEA_5"
+      humanName: Jaw
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u89AA\u6307\uFF11.L"
+      humanName: Left Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u89AA\u6307\uFF12.L"
+      humanName: Left Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u89AA\u6307\u5148.L"
+      humanName: Left Thumb Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u4EBA\u6307\uFF11.L"
+      humanName: Left Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u4EBA\u6307\uFF12.L"
+      humanName: Left Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u4EBA\u6307\uFF13.L"
+      humanName: Left Index Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u4E2D\u6307\uFF12.L"
+      humanName: Left Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u4E2D\u6307\uFF13.L"
+      humanName: Left Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u4E2D\u6307\u5148.L"
+      humanName: Left Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u85AC\u6307\uFF11.L"
+      humanName: Left Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u85AC\u6307\uFF12.L"
+      humanName: Left Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u85AC\u6307\uFF13.L"
+      humanName: Left Ring Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u5C0F\u6307\uFF11.L"
+      humanName: Left Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u5C0F\u6307\uFF12.L"
+      humanName: Left Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u5C0F\u6307\uFF13.L"
+      humanName: Left Little Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u89AA\u6307\uFF11.R"
+      humanName: Right Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u89AA\u6307\uFF12.R"
+      humanName: Right Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u89AA\u6307\u5148.R"
+      humanName: Right Thumb Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u4EBA\u6307\uFF11.R"
+      humanName: Right Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u4EBA\u6307\uFF12.R"
+      humanName: Right Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u4EBA\u6307\uFF13.R"
+      humanName: Right Index Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u4E2D\u6307\uFF11.R"
+      humanName: Right Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u4E2D\u6307\uFF12.R"
+      humanName: Right Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u4E2D\u6307\uFF13.R"
+      humanName: Right Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u85AC\u6307\uFF11.R"
+      humanName: Right Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u85AC\u6307\uFF12.R"
+      humanName: Right Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u85AC\u6307\uFF13.R"
+      humanName: Right Ring Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u5C0F\u6307\uFF11.R"
+      humanName: Right Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u5C0F\u6307\uFF12.R"
+      humanName: Right Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "\u5C0F\u6307\uFF13.R"
+      humanName: Right Little Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    skeleton:
+    - name: lingmeng_01(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u535A\u4E3D\u7075\u68A6"
+      parentName: lingmeng_01(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: "\u535A\u4E3D\u7075\u68A6_arm"
+      parentName: "\u535A\u4E3D\u7075\u68A6"
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u64CD\u4F5C\u4E2D\u5FC3"
+      parentName: "\u535A\u4E3D\u7075\u68A6_arm"
+      position: {x: -0, y: -0.003928874, z: 0.003243179}
+      rotation: {x: 0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u5168\u3066\u306E\u89AA"
+      parentName: "\u64CD\u4F5C\u4E2D\u5FC3"
+      position: {x: -0, y: -0.0032431793, z: -0.000928874}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u30BB\u30F3\u30BF\u30FC"
+      parentName: "\u5168\u3066\u306E\u89AA"
+      position: {x: -0, y: 0.089999996, z: 0}
+      rotation: {x: 1, y: 1.9106855e-15, z: 0.00000004371139, w: -0.00000004371139}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u30B0\u30EB\u30FC\u30D6"
+      parentName: "\u30BB\u30F3\u30BF\u30FC"
+      position: {x: -0, y: -0.005, z: 0}
+      rotation: {x: 1, y: 3.3001183e-15, z: 0.0000000754979, w: -0.00000004371139}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "_shadow_\u8170\u30AD\u30E3\u30F3\u30BB\u30EB.L"
+      parentName: "\u30B0\u30EB\u30FC\u30D6"
+      position: {x: 2.7514763e-10, y: 0.021903658, z: -0.004328056}
+      rotation: {x: -0.000000014901161, y: -0.000000031786513, z: 6.128615e-16, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: "_shadow_\u8170\u30AD\u30E3\u30F3\u30BB\u30EB.L_end"
+      parentName: "_shadow_\u8170\u30AD\u30E3\u30F3\u30BB\u30EB.L"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "_shadow_\u8170\u30AD\u30E3\u30F3\u30BB\u30EB.R"
+      parentName: "\u30B0\u30EB\u30FC\u30D6"
+      position: {x: 2.7514763e-10, y: 0.021903658, z: -0.004328056}
+      rotation: {x: -0.000000014901161, y: -0.000000031786513, z: 6.128615e-16, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: "_shadow_\u8170\u30AD\u30E3\u30F3\u30BB\u30EB.R_end"
+      parentName: "_shadow_\u8170\u30AD\u30E3\u30F3\u30BB\u30EB.R"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8170"
+      parentName: "\u30B0\u30EB\u30FC\u30D6"
+      position: {x: 2.7514763e-10, y: 0.021903658, z: -0.004328056}
+      rotation: {x: 0.21042833, y: -0.000000031074794, z: 0.0000000066887815, w: 0.9776093}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "_dummy_\u8170\u30AD\u30E3\u30F3\u30BB\u30EB.L"
+      parentName: "\u8170"
+      position: {x: 1.32115335e-17, y: 0.0000000011920929, z: -0.000000001490116}
+      rotation: {x: -0.21042834, y: 5.0228516e-15, z: 1.9896793e-15, w: 0.9776093}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: "_dummy_\u8170\u30AD\u30E3\u30F3\u30BB\u30EB.L_end"
+      parentName: "_dummy_\u8170\u30AD\u30E3\u30F3\u30BB\u30EB.L"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "_dummy_\u8170\u30AD\u30E3\u30F3\u30BB\u30EB.R"
+      parentName: "\u8170"
+      position: {x: 1.32115335e-17, y: 0.0000000011920929, z: -0.000000001490116}
+      rotation: {x: -0.21042834, y: 5.0228516e-15, z: 1.9896793e-15, w: 0.9776093}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: "_dummy_\u8170\u30AD\u30E3\u30F3\u30BB\u30EB.R_end"
+      parentName: "_dummy_\u8170\u30AD\u30E3\u30F3\u30BB\u30EB.R"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u4E0A\u534A\u8EAB"
+      parentName: "\u8170"
+      position: {x: 4.317335e-17, y: 0.008722987, z: 0.004264993}
+      rotation: {x: -0.24826278, y: 4.9417304e-15, z: 2.1833822e-15, w: 0.9686927}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u4E0A\u534A\u8EAB2"
+      parentName: "\u4E0A\u534A\u8EAB"
+      position: {x: -1.2551192e-24, y: 0.00728643, z: 0}
+      rotation: {x: 0.005238076, y: -4.4179737e-24, z: -2.0844656e-22, w: 0.9999863}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: "_shadow_\u80A9C.L"
+      parentName: "\u4E0A\u534A\u8EAB2"
+      position: {x: -0.0071266745, y: 0.02846636, z: -0.00090400066}
+      rotation: {x: 0.03362895, y: 0.00000005765547, z: 0.000000059117397, w: 0.9994344}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: "_shadow_\u80A9C.L_end"
+      parentName: "_shadow_\u80A9C.L"
+      position: {x: -0, y: 0.010000009, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "_shadow_\u80A9C.R"
+      parentName: "\u4E0A\u534A\u8EAB2"
+      position: {x: 0.0071266745, y: 0.02846636, z: -0.00090400066}
+      rotation: {x: 0.03362895, y: -0.00000005747754, z: -0.00000006403327, w: 0.9994344}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "_shadow_\u80A9C.R_end"
+      parentName: "_shadow_\u80A9C.R"
+      position: {x: -0, y: 0.010000009, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u304A\u3063\u3071\u3044\u8ABF\u6574"
+      parentName: "\u4E0A\u534A\u8EAB2"
+      position: {x: 0.000000010200931, y: 0.014303493, z: 0.0028735523}
+      rotation: {x: 0.03362894, y: 9.931788e-24, z: -1.9863576e-23, w: 0.9994344}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u80F8\u4E0A.L"
+      parentName: "\u304A\u3063\u3071\u3044\u8ABF\u6574"
+      position: {x: -0.0053691096, y: 0.003965196, z: -0.0013508477}
+      rotation: {x: -0.05129607, y: 0.6856658, z: 0.6856659, w: 0.23894224}
+      scale: {x: 0.99999994, y: 0.99999976, z: 1}
+    - name: "\u80F8\u4E0A2.L"
+      parentName: "\u80F8\u4E0A.L"
+      position: {x: 0.0000000020861626, y: 0.006407214, z: 0.0000000039488075}
+      rotation: {x: -0.24157965, y: 0.7240223, z: -0.6456139, w: 0.024770917}
+      scale: {x: 1, y: 0.9999997, z: 1}
+    - name: "\u80F8\u5148.L"
+      parentName: "\u80F8\u4E0A2.L"
+      position: {x: 4.842877e-10, y: 0.00888473, z: 0.0000000023189932}
+      rotation: {x: 0.9981071, y: 0.008776219, z: 0.008777606, w: -0.060234573}
+      scale: {x: 1.0000004, y: 1, z: 1.0000172}
+    - name: "\u80F8\u5148.L_end"
+      parentName: "\u80F8\u5148.L"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u80F8\u4E0A.R"
+      parentName: "\u304A\u3063\u3071\u3044\u8ABF\u6574"
+      position: {x: 0.0053691105, y: 0.003965196, z: -0.0013508477}
+      rotation: {x: 0.05129571, y: 0.6856659, z: 0.68566597, w: -0.23894212}
+      scale: {x: 1, y: 0.9999998, z: 0.9999999}
+    - name: "\u80F8\u4E0A2.R"
+      parentName: "\u80F8\u4E0A.R"
+      position: {x: -0.000000001490116, y: 0.006407211, z: -0.000000022277236}
+      rotation: {x: 0.2415796, y: 0.72402245, z: -0.6456138, w: -0.024771314}
+      scale: {x: 0.99999994, y: 0.99999994, z: 1}
+    - name: "\u80F8\u5148.R"
+      parentName: "\u80F8\u4E0A2.R"
+      position: {x: -3.7252902e-11, y: 0.008884727, z: 3.352761e-10}
+      rotation: {x: 0.9981071, y: -0.008775865, z: -0.008775642, w: -0.06023527}
+      scale: {x: 0.99999994, y: 0.9999998, z: 0.99999774}
+    - name: "\u80F8\u5148.R_end"
+      parentName: "\u80F8\u5148.R"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u80F8\u4E0B.L"
+      parentName: "\u304A\u3063\u3071\u3044\u8ABF\u6574"
+      position: {x: -0.0056363456, y: -0.005050602, z: -0.0021375509}
+      rotation: {x: 0.19375299, y: 0.63111985, z: 0.6311199, w: 0.40722868}
+      scale: {x: 0.99999994, y: 0.99999976, z: 0.99999994}
+    - name: "\u80F8\u4E0B\u5148.L"
+      parentName: "\u80F8\u4E0B.L"
+      position: {x: -0.000000004470348, y: 0.008034455, z: 0.0000000038743018}
+      rotation: {x: 0.19375302, y: 0.6311198, z: 0.6311199, w: -0.40722874}
+      scale: {x: 0.99999994, y: 0.9999998, z: 0.9999998}
+    - name: "\u80F8\u4E0B\u5148.L_end"
+      parentName: "\u80F8\u4E0B\u5148.L"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u80F8\u4E0B.R"
+      parentName: "\u304A\u3063\u3071\u3044\u8ABF\u6574"
+      position: {x: 0.005636345, y: -0.005050602, z: -0.0021375509}
+      rotation: {x: -0.19375238, y: 0.63111997, z: 0.63112015, w: -0.40722847}
+      scale: {x: 0.99999994, y: 0.99999964, z: 0.99999976}
+    - name: "\u80F8\u4E0B\u5148.R"
+      parentName: "\u80F8\u4E0B.R"
+      position: {x: 0.00000000923872, y: 0.008034453, z: 0.000000011622905}
+      rotation: {x: -0.19375232, y: 0.63111997, z: 0.63112026, w: 0.40722844}
+      scale: {x: 1, y: 0.9999999, z: 0.9999999}
+    - name: "\u80F8\u4E0B\u5148.R_end"
+      parentName: "\u80F8\u4E0B\u5148.R"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u80A9P.L"
+      parentName: "\u4E0A\u534A\u8EAB2"
+      position: {x: -0.0071266745, y: 0.02846636, z: -0.00090400066}
+      rotation: {x: 0.023779264, y: 0.7067069, z: 0.023779264, w: 0.7067069}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: "_dummy_\u80A9C.L"
+      parentName: "\u80A9P.L"
+      position: {x: 6.5467735e-11, y: -1.7311055e-10, z: 2.0888585e-10}
+      rotation: {x: 0.0000000026341724, y: -0.70710665, z: 0.0000000026341713, w: 0.70710695}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "_dummy_\u80A9C.L_end"
+      parentName: "_dummy_\u80A9C.L"
+      position: {x: -0, y: 0.010000009, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u80A9.L"
+      parentName: "\u80A9P.L"
+      position: {x: 3.6349093e-10, y: -1.7311054e-10, z: -3.8716058e-10}
+      rotation: {x: -0.81470424, y: -0.054851703, z: -0.038778592, w: 0.5759727}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u80A9C.L"
+      parentName: "\u80A9.L"
+      position: {x: 0.0000000028312206, y: 0.008882292, z: 0.000000041670408}
+      rotation: {x: 0.6035034, y: -0.36848834, z: -0.5486622, w: 0.4460603}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+    - name: "\u8155.L"
+      parentName: "\u80A9C.L"
+      position: {x: -0.0000000023998752, y: -0.00000003846477, z: 5.5797555e-10}
+      rotation: {x: 0.628251, y: -0.32450065, z: -0.62729216, w: -0.32635033}
+      scale: {x: 0.9999999, y: 0.99999994, z: 0.99999994}
+    - name: "\u3072\u3058.L"
+      parentName: "\u8155.L"
+      position: {x: -2.7939677e-11, y: 0.024090426, z: -0.00000001178443}
+      rotation: {x: -0.00042242103, y: 0.0000046918954, z: 0.013858713, w: 0.9999039}
+      scale: {x: 0.99999994, y: 0.99999994, z: 1}
+    - name: "\u624B\u9996.L"
+      parentName: "\u3072\u3058.L"
+      position: {x: 7.4505804e-11, y: 0.024776675, z: -0.0000000025361324}
+      rotation: {x: -0.02728092, y: 0.0041007046, z: 0.124056615, w: 0.9918916}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+    - name: "\u30C0\u30DF\u30FC.L"
+      parentName: "\u624B\u9996.L"
+      position: {x: 0.0006679174, y: 0.006260142, z: -0.0014336732}
+      rotation: {x: -0.6252061, y: 0.086072356, z: -0.10579306, w: 0.76845086}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: "\u30C0\u30DF\u30FC.L_end"
+      parentName: "\u30C0\u30DF\u30FC.L"
+      position: {x: -0, y: 0.012000003, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u4E2D\u6307\uFF11.L"
+      parentName: "\u624B\u9996.L"
+      position: {x: 0.002633755, y: 0.013163962, z: 0.0003988644}
+      rotation: {x: 0.13342717, y: 0.9910304, z: -0.007453631, w: -0.00063884835}
+      scale: {x: 1, y: 0.9999999, z: 0.99999994}
+    - name: "\u4E2D\u6307\uFF12.L"
+      parentName: "\u4E2D\u6307\uFF11.L"
+      position: {x: 3.7252902e-11, y: 0.003951337, z: 0.0000000019787694}
+      rotation: {x: -0.06410302, y: -0.00013662218, z: -0.010506907, w: 0.99788797}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: "\u4E2D\u6307\uFF13.L"
+      parentName: "\u4E2D\u6307\uFF12.L"
+      position: {x: -2.9802322e-10, y: 0.002118883, z: 1.1379597e-10}
+      rotation: {x: -0.061459176, y: -0.00013722549, z: -0.018100003, w: 0.9979455}
+      scale: {x: 0.9999999, y: 1, z: 0.99999994}
+    - name: "\u4E2D\u6307\u5148.L"
+      parentName: "\u4E2D\u6307\uFF13.L"
+      position: {x: 5.9604643e-10, y: 0.0021753502, z: -0.0000000048661604}
+      rotation: {x: 0.05938596, y: -0.009982097, z: 0.17610164, w: 0.9825283}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: "\u4E2D\u6307\u5148.L_end"
+      parentName: "\u4E2D\u6307\u5148.L"
+      position: {x: -0, y: 0.00007551473, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u4EBA\u6307\uFF11.L"
+      parentName: "\u624B\u9996.L"
+      position: {x: 0.0004844409, y: 0.013756876, z: 0.00035848562}
+      rotation: {x: 0.11756363, y: 0.99271595, z: 0.02567649, w: 0.005879377}
+      scale: {x: 1.0000001, y: 0.99999994, z: 1}
+    - name: "\u4EBA\u6307\uFF12.L"
+      parentName: "\u4EBA\u6307\uFF11.L"
+      position: {x: 2.9802322e-10, y: 0.003578886, z: 0.000000011527445}
+      rotation: {x: 0.030576741, y: 0.00076646137, z: 0.0006252446, w: 0.9995319}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u4EBA\u6307\uFF13.L"
+      parentName: "\u4EBA\u6307\uFF12.L"
+      position: {x: -2.9802322e-10, y: 0.0019795836, z: -0.000000008505303}
+      rotation: {x: -0.16584396, y: -0.00010056293, z: -0.0067462916, w: 0.9861289}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1}
+    - name: "\u4EBA\u6307\u5148.L"
+      parentName: "\u4EBA\u6307\uFF13.L"
+      position: {x: 5.9604643e-10, y: 0.001521695, z: -0.0000000036368146}
+      rotation: {x: 0.15200333, y: -0.04872298, z: 0.31975716, w: 0.9339574}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1}
+    - name: "\u4EBA\u6307\u5148.L_end"
+      parentName: "\u4EBA\u6307\u5148.L"
+      position: {x: -0, y: 0.00009602072, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u5C0F\u6307\uFF11.L"
+      parentName: "\u624B\u9996.L"
+      position: {x: 0.005771239, y: 0.010617564, z: -0.00065422046}
+      rotation: {x: 0.13190596, y: 0.9910968, z: 0.017910186, w: 0.0026873462}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1}
+    - name: "\u5C0F\u6307\uFF12.L"
+      parentName: "\u5C0F\u6307\uFF11.L"
+      position: {x: 1.11758706e-10, y: 0.004286935, z: 0.0000000033005745}
+      rotation: {x: -0.028167365, y: 0.0006093419, z: -0.008713228, w: 0.99956506}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u5C0F\u6307\uFF13.L"
+      parentName: "\u5C0F\u6307\uFF12.L"
+      position: {x: 1.3969838e-11, y: 0.0014397098, z: 0.000000008673087}
+      rotation: {x: 0.025244372, y: 0.00038344783, z: 0.03121502, w: 0.9991938}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: "\u5C0F\u6307\u5148.L"
+      parentName: "\u5C0F\u6307\uFF13.L"
+      position: {x: -1.11758706e-10, y: 0.0006519225, z: 0.0000000059446026}
+      rotation: {x: -0.04609203, y: -0.004986144, z: -0.111673266, w: 0.99266297}
+      scale: {x: 0.9999999, y: 0.99999976, z: 0.9999998}
+    - name: "\u5C0F\u6307\u5148.L_end"
+      parentName: "\u5C0F\u6307\u5148.L"
+      position: {x: -0, y: 0.00006326636, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u85AC\u6307\uFF11.L"
+      parentName: "\u624B\u9996.L"
+      position: {x: 0.0041763885, y: 0.012078868, z: 0.00036991102}
+      rotation: {x: 0.1393132, y: 0.9902001, z: -0.0096180085, w: -0.0017646223}
+      scale: {x: 0.9999999, y: 1, z: 1}
+    - name: "\u85AC\u6307\uFF12.L"
+      parentName: "\u85AC\u6307\uFF11.L"
+      position: {x: -0, y: 0.0038821348, z: 0.000000006432674}
+      rotation: {x: -0.03800834, y: -0.00076125504, z: -0.009952755, w: 0.9992276}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: "\u85AC\u6307\uFF13.L"
+      parentName: "\u85AC\u6307\uFF12.L"
+      position: {x: -1.4901161e-10, y: 0.0018910113, z: 0.000000004953654}
+      rotation: {x: -0.078992896, y: -0.00038506236, z: 0.010292558, w: 0.996822}
+      scale: {x: 0.9999999, y: 0.99999994, z: 1}
+    - name: "\u85AC\u6307\u5148.L"
+      parentName: "\u85AC\u6307\uFF13.L"
+      position: {x: 2.2351741e-10, y: 0.002215401, z: -0.000000010084113}
+      rotation: {x: 0.004699453, y: 0.00026701464, z: -0.0151952375, w: 0.9998735}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: "\u85AC\u6307\u5148.L_end"
+      parentName: "\u85AC\u6307\u5148.L"
+      position: {x: -0, y: 0.00009318172, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u89AA\u6307\uFF10.L"
+      parentName: "\u624B\u9996.L"
+      position: {x: -0.0010095349, y: 0.0044274437, z: -0.000000007599748}
+      rotation: {x: -0.031265035, y: -0.13788263, z: 0.19151999, w: 0.97125226}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: "\u89AA\u6307\uFF11.L"
+      parentName: "\u89AA\u6307\uFF10.L"
+      position: {x: -0.0000000023841857, y: 0.0064473385, z: -0.0000000067055224}
+      rotation: {x: -0.047383007, y: -0.4658527, z: 0.04215643, w: 0.88258654}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1}
+    - name: "\u89AA\u6307\uFF12.L"
+      parentName: "\u89AA\u6307\uFF11.L"
+      position: {x: -0.0000000013411044, y: 0.0030204356, z: 0}
+      rotation: {x: 0.10510505, y: -0.012173903, z: 0.0004604414, w: 0.9943865}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: "\u89AA\u6307\u5148.L"
+      parentName: "\u89AA\u6307\uFF12.L"
+      position: {x: -0.0000000031292438, y: 0.0027173476, z: -0.0000000077486035}
+      rotation: {x: -0.5073484, y: -0.65505457, z: 0.24026443, w: 0.5057411}
+      scale: {x: 0.9999999, y: 0.99999976, z: 0.9999999}
+    - name: "\u89AA\u6307\u5148.L_end"
+      parentName: "\u89AA\u6307\u5148.L"
+      position: {x: -0, y: 0.00021850766, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8896_0_0.L"
+      parentName: "\u3072\u3058.L"
+      position: {x: 0.0006963593, y: 0.027603569, z: -0.0073871873}
+      rotation: {x: 0.31245527, y: -0.62686753, z: 0.6465198, w: -0.3023591}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8896_1_0.L"
+      parentName: "\u8896_0_0.L"
+      position: {x: 0.0000000032037495, y: 0.0066327997, z: 0.0000000028312206}
+      rotation: {x: 0.00000023541034, y: 0.00000037625432, z: -0.00000033205987, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8896_2_0.L"
+      parentName: "\u8896_1_0.L"
+      position: {x: -6.705522e-10, y: 0.0066327835, z: -0.0000000035762786}
+      rotation: {x: -0.000000012885986, y: 5.596416e-25, z: 0.0000000013848345, w: 1}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.9999999}
+    - name: "\u8896_3_0.L"
+      parentName: "\u8896_2_0.L"
+      position: {x: -0.000000007599592, y: 0.006632776, z: 8.9406965e-10}
+      rotation: {x: 0.8991258, y: 0.30116224, z: 0.30116203, w: 0.10087421}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.99999994}
+    - name: "\u8896_3_0.L_end"
+      parentName: "\u8896_3_0.L"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8896_0_1.L"
+      parentName: "\u3072\u3058.L"
+      position: {x: 0.0005190354, y: 0.020446645, z: -0.006941149}
+      rotation: {x: 0.3122726, y: -0.62668025, z: 0.64703727, w: -0.30182874}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: "\u8896_1_1.L"
+      parentName: "\u8896_0_1.L"
+      position: {x: 0.0000000021606683, y: 0.005483508, z: 0}
+      rotation: {x: -0.0000014790719, y: -0.000002540648, z: 0.0000019807533, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8896_2_1.L"
+      parentName: "\u8896_1_1.L"
+      position: {x: 0.0000000031292438, y: 0.0054835198, z: -0.0000000020861626}
+      rotation: {x: 0.0000008758865, y: 0.0000013783574, z: -0.0000011313389, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8896_3_1.L"
+      parentName: "\u8896_2_1.L"
+      position: {x: -0.0000000032037495, y: 0.005483506, z: 5.2154064e-10}
+      rotation: {x: 0.8987918, y: 0.30160436, z: 0.3016041, w: 0.101208284}
+      scale: {x: 1.0000004, y: 1.0000002, z: 1.0000002}
+    - name: "\u8896_3_1.L_end"
+      parentName: "\u8896_3_1.L"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8896_0_2.L"
+      parentName: "\u3072\u3058.L"
+      position: {x: 0.0003529238, y: 0.013744548, z: -0.0065572187}
+      rotation: {x: 0.31227294, y: -0.62668073, z: 0.647036, w: -0.30182987}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1}
+    - name: "\u8896_1_2.L"
+      parentName: "\u8896_0_2.L"
+      position: {x: 7.45058e-10, y: 0.0054835198, z: -0.00000000230968}
+      rotation: {x: -0.00000022501129, y: -0.00000043213367, z: 0.00000030052493, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8896_2_2.L"
+      parentName: "\u8896_1_2.L"
+      position: {x: 0.0000000020861626, y: 0.005483506, z: 0.000000007674098}
+      rotation: {x: 0.00000040720013, y: 0.0000006817281, z: -0.00000054966404, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: "\u8896_3_2.L"
+      parentName: "\u8896_2_2.L"
+      position: {x: -0.000000003427267, y: 0.0054835104, z: 0.0000000040978194}
+      rotation: {x: 0.89879173, y: 0.30160463, z: 0.30160397, w: 0.10120827}
+      scale: {x: 1.0000006, y: 1.0000005, z: 1.0000002}
+    - name: "\u8896_3_2.L_end"
+      parentName: "\u8896_3_2.L"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8896_0_3.L"
+      parentName: "\u3072\u3058.L"
+      position: {x: 0.0001866658, y: 0.007033301, z: -0.0058752224}
+      rotation: {x: -0.31743655, y: 0.6319737, z: -0.6316346, w: 0.31761768}
+      scale: {x: 1, y: 0.9999999, z: 1}
+    - name: "\u8896_1_3.L"
+      parentName: "\u8896_0_3.L"
+      position: {x: 2.9802322e-10, y: 0.004452626, z: -0.0000000025331974}
+      rotation: {x: 0.00000008323698, y: 0.00000019744037, z: -0.00000014153221, w: 1}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: "\u8896_2_3.L"
+      parentName: "\u8896_1_3.L"
+      position: {x: 7.45058e-10, y: 0.0044526192, z: -0.0000000020861626}
+      rotation: {x: -0.00000032293167, y: -0.00000062957406, z: 0.000000449614, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8896_3_3.L"
+      parentName: "\u8896_2_3.L"
+      position: {x: 0.0000000027567149, y: 0.0044526267, z: 3.72529e-10}
+      rotation: {x: 0.9084972, y: 0.28832301, z: 0.28832257, w: 0.091502845}
+      scale: {x: 1.0000005, y: 1.0000005, z: 1.0000002}
+    - name: "\u8896_3_3.L_end"
+      parentName: "\u8896_3_3.L"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8896_0_4.L"
+      parentName: "\u3072\u3058.L"
+      position: {x: 0.00001551576, y: 0.000121803656, z: -0.00500367}
+      rotation: {x: 0.31406277, y: -0.62851506, z: 0.6418855, w: -0.30710965}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: "\u8896_1_4.L"
+      parentName: "\u8896_0_4.L"
+      position: {x: 0.0000000015646219, y: 0.0039397967, z: 2.2351741e-10}
+      rotation: {x: 0.0000005766801, y: 0.000001180917, z: -0.00000076714736, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8896_2_4.L"
+      parentName: "\u8896_1_4.L"
+      position: {x: 0.000000004246831, y: 0.003939787, z: -0.000000007152557}
+      rotation: {x: -0.0000011229389, y: -0.0000018998982, z: 0.0000015065687, w: 1}
+      scale: {x: 0.99999994, y: 0.99999994, z: 1}
+    - name: "\u8896_3_4.L"
+      parentName: "\u8896_2_4.L"
+      position: {x: -0.000000001490116, y: 0.0039397837, z: 0.0000000024586915}
+      rotation: {x: 0.90209866, y: 0.29718158, z: 0.297181, w: 0.097901426}
+      scale: {x: 1.0000006, y: 1.0000004, z: 1.0000005}
+    - name: "\u8896_3_4.L_end"
+      parentName: "\u8896_3_4.L"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u80A9P.R"
+      parentName: "\u4E0A\u534A\u8EAB2"
+      position: {x: 0.0071266745, y: 0.02846636, z: -0.00090400066}
+      rotation: {x: 0.023779264, y: 0.7067069, z: 0.023779264, w: 0.7067069}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: "_dummy_\u80A9C.R"
+      parentName: "\u80A9P.R"
+      position: {x: -4.6170675e-11, y: -3.303029e-11, z: 2.0888585e-10}
+      rotation: {x: 0.0000000026341778, y: -0.7071067, z: 0.0000000026341773, w: 0.7071068}
+      scale: {x: 1, y: 0.9999999, z: 1}
+    - name: "_dummy_\u80A9C.R_end"
+      parentName: "_dummy_\u80A9C.R"
+      position: {x: -0, y: 0.010000009, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u80A9.R"
+      parentName: "\u80A9P.R"
+      position: {x: 8.4789914e-10, y: -0.000000019106517, z: 8.0493223e-10}
+      rotation: {x: 0.81470364, y: 0.054851685, z: -0.038778797, w: 0.5759736}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: "\u80A9C.R"
+      parentName: "\u80A9.R"
+      position: {x: 0.0000000019371509, y: 0.008882292, z: -0.00000002164271}
+      rotation: {x: -0.54866177, y: -0.446061, z: 0.60350305, w: 0.36848873}
+      scale: {x: 1.0000002, y: 1.0000004, z: 1.0000002}
+    - name: "\u8155.R"
+      parentName: "\u80A9C.R"
+      position: {x: 0.000000003781473, y: -0.000000041322036, z: -5.714999e-10}
+      rotation: {x: -0.62728226, y: -0.3263696, z: 0.628241, w: -0.32451978}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.99999994}
+    - name: "\u3072\u3058.R"
+      parentName: "\u8155.R"
+      position: {x: -1.8626451e-11, y: 0.02409041, z: -0.00000000234809}
+      rotation: {x: 0.0004224367, y: -0.0000048033644, z: 0.0138587225, w: 0.9999039}
+      scale: {x: 0.99999994, y: 0.99999994, z: 1}
+    - name: "\u624B\u9996.R"
+      parentName: "\u3072\u3058.R"
+      position: {x: -7.4505804e-11, y: 0.024776675, z: 0.000000017555594}
+      rotation: {x: 0.027280902, y: -0.004100633, z: 0.12405661, w: 0.9918916}
+      scale: {x: 1.0000001, y: 0.99999994, z: 0.9999999}
+    - name: "\u30C0\u30DF\u30FC.R"
+      parentName: "\u624B\u9996.R"
+      position: {x: 0.0006679159, y: 0.006260131, z: 0.0014336524}
+      rotation: {x: 0.62520605, y: -0.0860725, z: -0.10579312, w: 0.76845086}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: "\u30C0\u30DF\u30FC.R_end"
+      parentName: "\u30C0\u30DF\u30FC.R"
+      position: {x: -0, y: 0.012000003, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u4E2D\u6307\uFF11.R"
+      parentName: "\u624B\u9996.R"
+      position: {x: 0.002633754, y: 0.013163956, z: -0.00039888287}
+      rotation: {x: 0.13342732, y: 0.9910304, z: 0.007450816, w: 0.0006598818}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1}
+    - name: "\u4E2D\u6307\uFF12.R"
+      parentName: "\u4E2D\u6307\uFF11.R"
+      position: {x: -2.6077032e-10, y: 0.0039513363, z: -0.000000008044444}
+      rotation: {x: 0.064102754, y: 0.00015411768, z: -0.010508467, w: 0.99788797}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u4E2D\u6307\uFF13.R"
+      parentName: "\u4E2D\u6307\uFF12.R"
+      position: {x: -2.9802322e-10, y: 0.0021188941, z: 0.000000013617391}
+      rotation: {x: 0.061459128, y: 0.00014356285, z: -0.018100057, w: 0.9979455}
+      scale: {x: 1, y: 1.0000002, z: 1.0000001}
+    - name: "\u4E2D\u6307\u5148.R"
+      parentName: "\u4E2D\u6307\uFF13.R"
+      position: {x: -5.9604643e-10, y: 0.0021753474, z: -0.000000006677583}
+      rotation: {x: -0.059386313, y: 0.009979149, z: 0.17610154, w: 0.9825284}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: "\u4E2D\u6307\u5148.R_end"
+      parentName: "\u4E2D\u6307\u5148.R"
+      position: {x: -0, y: 0.00007551473, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u4EBA\u6307\uFF11.R"
+      parentName: "\u624B\u9996.R"
+      position: {x: 0.0004844433, y: 0.013756865, z: -0.00035850363}
+      rotation: {x: 0.11756366, y: 0.99271595, z: -0.025676193, w: -0.005881624}
+      scale: {x: 1, y: 1.0000002, z: 1}
+    - name: "\u4EBA\u6307\uFF12.R"
+      parentName: "\u4EBA\u6307\uFF11.R"
+      position: {x: 5.9604643e-10, y: 0.0035788843, z: -0.000000023476312}
+      rotation: {x: -0.030576698, y: -0.0007701395, z: 0.00062521547, w: 0.9995319}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.9999999}
+    - name: "\u4EBA\u6307\uFF13.R"
+      parentName: "\u4EBA\u6307\uFF12.R"
+      position: {x: 1.4901161e-10, y: 0.0019795808, z: 0.000000006004702}
+      rotation: {x: 0.1658439, y: 0.00010162164, z: -0.0067465687, w: 0.9861289}
+      scale: {x: 0.9999999, y: 1, z: 0.9999999}
+    - name: "\u4EBA\u6307\u5148.R"
+      parentName: "\u4EBA\u6307\uFF13.R"
+      position: {x: -0, y: 0.0015216988, z: -0.000000004209578}
+      rotation: {x: -0.15200312, y: 0.048723217, z: 0.3197572, w: 0.9339574}
+      scale: {x: 0.99999994, y: 0.99999976, z: 0.9999999}
+    - name: "\u4EBA\u6307\u5148.R_end"
+      parentName: "\u4EBA\u6307\u5148.R"
+      position: {x: -0, y: 0.00009602072, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u5C0F\u6307\uFF11.R"
+      parentName: "\u624B\u9996.R"
+      position: {x: 0.005771237, y: 0.010617556, z: 0.0006542014}
+      rotation: {x: 0.13190602, y: 0.9910968, z: -0.017909748, w: -0.0026904163}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1.0000001}
+    - name: "\u5C0F\u6307\uFF12.R"
+      parentName: "\u5C0F\u6307\uFF11.R"
+      position: {x: 3.7252902e-11, y: 0.0042869407, z: 0.000000017357706}
+      rotation: {x: 0.028167484, y: -0.0006071929, z: -0.008712956, w: 0.99956506}
+      scale: {x: 0.9999999, y: 1.0000001, z: 1.0000001}
+    - name: "\u5C0F\u6307\uFF13.R"
+      parentName: "\u5C0F\u6307\uFF12.R"
+      position: {x: -1.6298145e-10, y: 0.0014397084, z: -0.0000000041937165}
+      rotation: {x: -0.025244754, y: -0.00038267038, z: 0.03121471, w: 0.9991938}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u5C0F\u6307\u5148.R"
+      parentName: "\u5C0F\u6307\uFF13.R"
+      position: {x: -2.2351741e-10, y: 0.00065192, z: -0.000000002511806}
+      rotation: {x: 0.046092745, y: 0.0049800454, z: -0.11167291, w: 0.992663}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: "\u5C0F\u6307\u5148.R_end"
+      parentName: "\u5C0F\u6307\u5148.R"
+      position: {x: -0, y: 0.00006326636, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u85AC\u6307\uFF11.R"
+      parentName: "\u624B\u9996.R"
+      position: {x: 0.004176386, y: 0.012078857, z: -0.00036993463}
+      rotation: {x: 0.1393132, y: 0.9902001, z: 0.009617391, w: 0.0017691102}
+      scale: {x: 1, y: 1.0000005, z: 1.0000002}
+    - name: "\u85AC\u6307\uFF12.R"
+      parentName: "\u85AC\u6307\uFF11.R"
+      position: {x: -7.4505804e-11, y: 0.0038821448, z: -0.0000000092816475}
+      rotation: {x: 0.038007997, y: 0.0007359336, z: -0.009954014, w: 0.99922764}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: "\u85AC\u6307\uFF13.R"
+      parentName: "\u85AC\u6307\uFF12.R"
+      position: {x: -2.2351741e-10, y: 0.0018910201, z: 0.000000008558708}
+      rotation: {x: 0.0789928, y: 0.0004526256, z: 0.010293198, w: 0.99682194}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: "\u85AC\u6307\u5148.R"
+      parentName: "\u85AC\u6307\uFF13.R"
+      position: {x: 7.4505804e-11, y: 0.002215393, z: -0.000000004711619}
+      rotation: {x: -0.0046989564, y: -0.00031554856, z: -0.015195368, w: 0.99987346}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u85AC\u6307\u5148.R_end"
+      parentName: "\u85AC\u6307\u5148.R"
+      position: {x: -0, y: 0.00009318172, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u89AA\u6307\uFF10.R"
+      parentName: "\u624B\u9996.R"
+      position: {x: -0.0010095357, y: 0.004427437, z: -0.0000000034906833}
+      rotation: {x: 0.031265136, y: 0.13788255, z: 0.19151987, w: 0.9712523}
+      scale: {x: 0.99999994, y: 0.99999994, z: 1.0000001}
+    - name: "\u89AA\u6307\uFF11.R"
+      parentName: "\u89AA\u6307\uFF10.R"
+      position: {x: -0.000000005364418, y: 0.006447345, z: 0.000000010281801}
+      rotation: {x: 0.04738299, y: 0.46585268, z: 0.042156395, w: 0.88258654}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.99999994}
+    - name: "\u89AA\u6307\uFF12.R"
+      parentName: "\u89AA\u6307\uFF11.R"
+      position: {x: -5.9604643e-10, y: 0.0030204295, z: 0.0000000017881393}
+      rotation: {x: -0.105105065, y: 0.012174209, z: 0.0004604379, w: 0.9943865}
+      scale: {x: 0.99999994, y: 0.9999998, z: 0.99999994}
+    - name: "\u89AA\u6307\u5148.R"
+      parentName: "\u89AA\u6307\uFF12.R"
+      position: {x: -0.0000000025331974, y: 0.002717338, z: 0.0000000035762786}
+      rotation: {x: 0.50734836, y: 0.6550547, z: 0.24026443, w: 0.50574106}
+      scale: {x: 0.9999999, y: 0.99999994, z: 1}
+    - name: "\u89AA\u6307\u5148.R_end"
+      parentName: "\u89AA\u6307\u5148.R"
+      position: {x: -0, y: 0.00021850766, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8896_0_0.R"
+      parentName: "\u3072\u3058.R"
+      position: {x: 0.00069635944, y: 0.027603574, z: 0.007387209}
+      rotation: {x: 0.64651984, y: 0.30235925, z: 0.3124553, w: 0.62686735}
+      scale: {x: 1, y: 0.99999994, z: 1.0000001}
+    - name: "\u8896_1_0.R"
+      parentName: "\u8896_0_0.R"
+      position: {x: 0.000000003054738, y: 0.0066327904, z: 5.9604643e-10}
+      rotation: {x: 0.00000028082067, y: -0.00000048428774, z: 0.00000033125508, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8896_2_0.R"
+      parentName: "\u8896_1_0.R"
+      position: {x: -0.000000007450581, y: 0.0066327713, z: 0.0000000040978194}
+      rotation: {x: -0.00000002467915, y: 1.374953e-25, z: -2.0829027e-10, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: "\u8896_3_0.R"
+      parentName: "\u8896_2_0.R"
+      position: {x: -0.0000000026077032, y: 0.0066327807, z: -0.0000000017136335}
+      rotation: {x: 0.89912575, y: -0.30116236, z: -0.30116194, w: 0.1008742}
+      scale: {x: 1.0000002, y: 1.0000002, z: 1.0000001}
+    - name: "\u8896_3_0.R_end"
+      parentName: "\u8896_3_0.R"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8896_0_1.R"
+      parentName: "\u3072\u3058.R"
+      position: {x: 0.0005190357, y: 0.020446658, z: 0.0069411686}
+      rotation: {x: 0.6470373, y: 0.3018288, z: 0.31227258, w: 0.6266801}
+      scale: {x: 0.99999994, y: 0.9999998, z: 0.99999994}
+    - name: "\u8896_1_1.R"
+      parentName: "\u8896_0_1.R"
+      position: {x: -5.9604643e-10, y: 0.005483504, z: 0.000000001117587}
+      rotation: {x: -0.0000014698016, y: 0.0000023841858, z: -0.0000019434356, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: "\u8896_2_1.R"
+      parentName: "\u8896_1_1.R"
+      position: {x: -0.000000004470348, y: 0.0054834993, z: -0.0000000043213366}
+      rotation: {x: 0.00000082506597, y: -0.0000013746321, z: 0.0000011168697, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8896_3_1.R"
+      parentName: "\u8896_2_1.R"
+      position: {x: 0.000000004172325, y: 0.0054835086, z: 0.000000006407499}
+      rotation: {x: 0.89879173, y: -0.3016044, z: -0.30160424, w: 0.10120842}
+      scale: {x: 1.0000002, y: 1.0000001, z: 1.0000001}
+    - name: "\u8896_3_1.R_end"
+      parentName: "\u8896_3_1.R"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8896_0_2.R"
+      parentName: "\u3072\u3058.R"
+      position: {x: 0.00035292417, y: 0.013744551, z: 0.006557229}
+      rotation: {x: 0.6470362, y: 0.30183005, z: 0.312273, w: 0.62668055}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: "\u8896_1_2.R"
+      parentName: "\u8896_0_2.R"
+      position: {x: -0.0000000036507843, y: 0.0054835128, z: 4.4703483e-10}
+      rotation: {x: -0.000000188421, y: 0.0000002421439, z: -0.0000002704091, w: 1}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.9999999}
+    - name: "\u8896_2_2.R"
+      parentName: "\u8896_1_2.R"
+      position: {x: 0.0000000040233132, y: 0.0054835128, z: 0.0000000023841857}
+      rotation: {x: 0.0000004090988, y: -0.00000067427754, z: 0.0000005462248, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: "\u8896_3_2.R"
+      parentName: "\u8896_2_2.R"
+      position: {x: -0.0000000046938657, y: 0.0054834974, z: -0.000000002235174}
+      rotation: {x: 0.89879155, y: -0.30160454, z: -0.30160454, w: 0.10120844}
+      scale: {x: 0.9999999, y: 1.0000001, z: 1}
+    - name: "\u8896_3_2.R_end"
+      parentName: "\u8896_3_2.R"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8896_0_3.R"
+      parentName: "\u3072\u3058.R"
+      position: {x: 0.0001866661, y: 0.0070333034, z: 0.0058752303}
+      rotation: {x: 0.63163465, y: 0.31761777, z: 0.31743655, w: 0.6319736}
+      scale: {x: 0.9999999, y: 0.9999999, z: 0.9999999}
+    - name: "\u8896_1_3.R"
+      parentName: "\u8896_0_3.R"
+      position: {x: -0.0000000058859584, y: 0.0044526267, z: 0.0000000026077032}
+      rotation: {x: 0.00000012775047, y: -0.00000028684735, z: 0.00000018812834, w: 1}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: "\u8896_2_3.R"
+      parentName: "\u8896_1_3.R"
+      position: {x: -0.0000000066310166, y: 0.004452628, z: -0.0000000014156103}
+      rotation: {x: -0.00000031896585, y: 0.00000064075, z: -0.0000004453958, w: 1}
+      scale: {x: 0.9999999, y: 0.9999999, z: 0.9999999}
+    - name: "\u8896_3_3.R"
+      parentName: "\u8896_2_3.R"
+      position: {x: 0.0000000020861626, y: 0.004452621, z: -3.72529e-10}
+      rotation: {x: 0.9084971, y: -0.2883232, z: -0.28832275, w: 0.09150283}
+      scale: {x: 1.0000007, y: 1.0000004, z: 1.0000004}
+    - name: "\u8896_3_3.R_end"
+      parentName: "\u8896_3_3.R"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8896_0_4.R"
+      parentName: "\u3072\u3058.R"
+      position: {x: 0.000015516132, y: 0.0001218065, z: 0.0050036875}
+      rotation: {x: 0.64188564, y: 0.30710977, z: 0.31406274, w: 0.62851495}
+      scale: {x: 0.99999994, y: 0.9999998, z: 0.9999999}
+    - name: "\u8896_1_4.R"
+      parentName: "\u8896_0_4.R"
+      position: {x: -0.0000000037252903, y: 0.003939796, z: 0.0000000058859584}
+      rotation: {x: 0.00000058254034, y: -0.0000013113022, z: 0.00000083019677, w: 1}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: "\u8896_2_4.R"
+      parentName: "\u8896_1_4.R"
+      position: {x: 0.0000000049918887, y: 0.0039397837, z: -2.2351741e-10}
+      rotation: {x: -0.0000011303775, y: 0.000001911074, z: -0.0000015227713, w: 1}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: "\u8896_3_4.R"
+      parentName: "\u8896_2_4.R"
+      position: {x: 0.000000001117587, y: 0.003939791, z: -0.0000000026077032}
+      rotation: {x: 0.90209854, y: -0.2971816, z: -0.2971811, w: 0.09790146}
+      scale: {x: 1.0000006, y: 1.0000002, z: 1.0000002}
+    - name: "\u8896_3_4.R_end"
+      parentName: "\u8896_3_4.R"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u9996"
+      parentName: "\u4E0A\u534A\u8EAB2"
+      position: {x: -0, y: 0.03344236, z: -2.9802322e-10}
+      rotation: {x: 0.020636605, y: 9.9282815e-24, z: -1.9856563e-23, w: 0.99978703}
+      scale: {x: 1, y: 0.99999994, z: 0.9999999}
+    - name: "\u982D"
+      parentName: "\u9996"
+      position: {x: -1.0587912e-24, y: 0.0057764244, z: 0}
+      rotation: {x: 0.012996844, y: -3.143552e-23, z: -2.5644767e-23, w: 0.99991554}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "_shadow_\u76EE.L"
+      parentName: "\u982D"
+      position: {x: -1.0587912e-24, y: 0.03157095, z: 0.0061901337}
+      rotation: {x: 0.5931937, y: -0.5738384, z: -0.4032223, w: 0.3952752}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: "_shadow_\u76EE.L_end"
+      parentName: "_shadow_\u76EE.L"
+      position: {x: -0, y: 0.005319814, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "_shadow_\u76EE.R"
+      parentName: "\u982D"
+      position: {x: -1.0587912e-24, y: 0.03157095, z: 0.0061901337}
+      rotation: {x: 0.40322232, y: -0.3952753, z: -0.59319365, w: 0.5738384}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: "_shadow_\u76EE.R_end"
+      parentName: "_shadow_\u76EE.R"
+      position: {x: -0, y: 0.005319814, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "_shadow_\u76EE\u623B.L"
+      parentName: "\u982D"
+      position: {x: -0.0029344934, y: 0.009685325, z: 0.0023987826}
+      rotation: {x: 0.5665204, y: -0.5323135, z: -0.46386805, w: 0.42488045}
+      scale: {x: 0.99999994, y: 1.0000002, z: 1.0000001}
+    - name: "_shadow_\u76EE\u623B.L_end"
+      parentName: "_shadow_\u76EE\u623B.L"
+      position: {x: -0, y: 0.0005647769, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "_shadow_\u76EE\u623B.R"
+      parentName: "\u982D"
+      position: {x: 0.0029344927, y: 0.009685306, z: 0.0023987808}
+      rotation: {x: 0.46386796, y: -0.42488033, z: -0.56652045, w: 0.53231364}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: "_shadow_\u76EE\u623B.R_end"
+      parentName: "_shadow_\u76EE\u623B.R"
+      position: {x: -0, y: 0.0005647769, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u30E1\u30AC\u30CD"
+      parentName: "\u982D"
+      position: {x: -0, y: 0.00899126, z: -0.00049173826}
+      rotation: {x: 0.51960796, y: -0.4795912, z: -0.5196078, w: 0.47959122}
+      scale: {x: 1, y: 1.0000002, z: 1.0000001}
+    - name: "\u30E1\u30AC\u30CD_end"
+      parentName: "\u30E1\u30AC\u30CD"
+      position: {x: -0, y: 0.008929834, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u4E21\u76EE"
+      parentName: "\u982D"
+      position: {x: -0, y: 0.03157095, z: 0.0061901347}
+      rotation: {x: 0.50000006, y: -0.49999997, z: -0.49999994, w: 0.50000006}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "_dummy_\u76EE.L"
+      parentName: "\u4E21\u76EE"
+      position: {x: 2.7937416e-10, y: -8.175597e-10, z: 4.588658e-15}
+      rotation: {x: 0.18426733, y: 0.0057039955, z: -0.013651155, w: 0.98276484}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: "_dummy_\u76EE.L_end"
+      parentName: "_dummy_\u76EE.L"
+      position: {x: -0, y: 0.005319814, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "_dummy_\u76EE.R"
+      parentName: "\u4E21\u76EE"
+      position: {x: 2.7937416e-10, y: -8.175597e-10, z: 4.588658e-15}
+      rotation: {x: -0.18426734, y: -0.0057041496, z: -0.013651197, w: 0.98276484}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: "_dummy_\u76EE.R_end"
+      parentName: "_dummy_\u76EE.R"
+      position: {x: -0, y: 0.005319814, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u524D2_1"
+      parentName: "\u982D"
+      position: {x: 0.010385645, y: 0.0093997, z: 0.0018097993}
+      rotation: {x: 0.9813697, y: 0.024042381, z: 0.02404228, w: 0.18909672}
+      scale: {x: 1, y: 1, z: 1.0000027}
+    - name: "\u524D2_2"
+      parentName: "\u524D2_1"
+      position: {x: -5.9604643e-10, y: 0.012842733, z: 0.000000008009374}
+      rotation: {x: -0.008561225, y: 0.014531611, z: -0.010187989, w: 0.99980587}
+      scale: {x: 0.9999998, y: 1, z: 0.99999994}
+    - name: "\u524D2_3"
+      parentName: "\u524D2_2"
+      position: {x: 0.0000000016391277, y: 0.01283486, z: 0.0000000046938657}
+      rotation: {x: 0.0145783, y: -0.013501198, z: 0.009877541, w: 0.9997538}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1}
+    - name: "\u524D2_4"
+      parentName: "\u524D2_3"
+      position: {x: 3.72529e-10, y: 0.014416627, z: 0.0000000037252903}
+      rotation: {x: 0.9824572, y: 0.024767824, z: 0.0247683, w: -0.18316935}
+      scale: {x: 0.9999999, y: 0.9999998, z: 0.9999997}
+    - name: "\u524D2_4_end"
+      parentName: "\u524D2_4"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u524D2_5"
+      parentName: "\u982D"
+      position: {x: -0.01018056, y: 0.009374408, z: 0.002097804}
+      rotation: {x: 0.9824808, y: -0.0429371, z: -0.04293699, w: 0.176194}
+      scale: {x: 0.99999994, y: 1, z: 1.0000015}
+    - name: "\u524D2_6"
+      parentName: "\u524D2_5"
+      position: {x: -0, y: 0.015167357, z: -0.000000006556511}
+      rotation: {x: -0.029882438, y: 0.016167086, z: -0.009035436, w: 0.99938184}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: "\u524D2_7"
+      parentName: "\u524D2_6"
+      position: {x: 0.0000000013411044, y: 0.011133305, z: 0.0000000033527612}
+      rotation: {x: 0.03624431, y: 0.009234816, z: -0.00785527, w: 0.9992694}
+      scale: {x: 1, y: 0.9999999, z: 0.9999998}
+    - name: "\u524D2_8"
+      parentName: "\u524D2_7"
+      position: {x: -0.0000000016391277, y: 0.014183238, z: -0.000000001117587}
+      rotation: {x: 0.9849445, y: -0.02138362, z: -0.021383965, w: -0.17020515}
+      scale: {x: 1, y: 1, z: 1.000002}
+    - name: "\u524D2_8_end"
+      parentName: "\u524D2_8"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u524D\u9AEA_1"
+      parentName: "\u982D"
+      position: {x: -0, y: 0.029882373, z: 0.0029269215}
+      rotation: {x: 0.8910446, y: 0.006623433, z: 0.006623434, w: 0.4538191}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: "\u524D\u9AEA_2"
+      parentName: "\u524D\u9AEA_1"
+      position: {x: -2.933666e-10, y: 0.012325998, z: -0.000000007873314}
+      rotation: {x: 0.48519576, y: -0.06753731, z: 0.02673607, w: 0.87138337}
+      scale: {x: 0.9999999, y: 1, z: 0.99999994}
+    - name: "\u524D\u9AEA_3"
+      parentName: "\u524D\u9AEA_2"
+      position: {x: 6.705522e-10, y: 0.012903328, z: -0.0000000012759119}
+      rotation: {x: 0.9972572, y: -0.0454876, z: -0.045483433, w: 0.036610134}
+      scale: {x: 1.0000091, y: 1, z: 1.0000072}
+    - name: "\u524D\u9AEA_3_end"
+      parentName: "\u524D\u9AEA_3"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u524D\u9AEA_4"
+      parentName: "\u982D"
+      position: {x: 0.0014625875, y: 0.029119663, z: 0.0033975246}
+      rotation: {x: 0.91870856, y: 0.0903545, z: 0.09035447, w: 0.37369335}
+      scale: {x: 1, y: 0.9999999, z: 0.9999998}
+    - name: "\u524D\u9AEA_5"
+      parentName: "\u524D\u9AEA_4"
+      position: {x: -0.000000008493662, y: 0.013037102, z: -0.0000000011920929}
+      rotation: {x: 0.39757657, y: -0.2154739, z: 0.14645766, w: 0.8798034}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: "\u524D\u9AEA_6"
+      parentName: "\u524D\u9AEA_5"
+      position: {x: 5.587935e-10, y: 0.011002695, z: 3.7252902e-11}
+      rotation: {x: 0.98955685, y: -0.099656165, z: -0.09965582, w: 0.030244328}
+      scale: {x: 1.0000013, y: 0.9999999, z: 1.0000001}
+    - name: "\u524D\u9AEA_6_end"
+      parentName: "\u524D\u9AEA_6"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u524D\u9AEA_7"
+      parentName: "\u982D"
+      position: {x: 0.0037755105, y: 0.029251631, z: 0.0043414035}
+      rotation: {x: 0.9140986, y: 0.12611336, z: 0.12611333, w: 0.36416283}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u524D\u9AEA_8"
+      parentName: "\u524D\u9AEA_7"
+      position: {x: 0.0000000052154063, y: 0.011080732, z: 0.0000000058114527}
+      rotation: {x: 0.3877854, y: -0.096351445, z: 0.11797034, w: 0.90907747}
+      scale: {x: 1, y: 0.9999999, z: 0.99999994}
+    - name: "\u524D\u9AEA_9"
+      parentName: "\u524D\u9AEA_8"
+      position: {x: -1.11758706e-10, y: 0.011910164, z: -9.313225e-11}
+      rotation: {x: 0.9992325, y: 0.020627521, z: 0.02062184, w: 0.026147839}
+      scale: {x: 1.0000088, y: 1, z: 1.0000151}
+    - name: "\u524D\u9AEA_9_end"
+      parentName: "\u524D\u9AEA_9"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u524D\u9AEA_10"
+      parentName: "\u982D"
+      position: {x: 0.0037074846, y: 0.029053992, z: 0.003576096}
+      rotation: {x: 0.9123545, y: 0.25137907, z: 0.2513791, w: 0.203043}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: "\u524D\u9AEA_11"
+      parentName: "\u524D\u9AEA_10"
+      position: {x: 0.000000015497207, y: 0.010450052, z: -0.000000005960464}
+      rotation: {x: 0.15542184, y: -0.25782555, z: 0.23401368, w: 0.9244499}
+      scale: {x: 0.99999994, y: 0.99999994, z: 1}
+    - name: "\u524D\u9AEA_12"
+      parentName: "\u524D\u9AEA_11"
+      position: {x: 2.5145708e-10, y: 0.011018972, z: 1.2107193e-10}
+      rotation: {x: 0.99862146, y: 0.0056039416, z: 0.005605383, w: -0.051888403}
+      scale: {x: 1.0000002, y: 1, z: 1.0000234}
+    - name: "\u524D\u9AEA_12_end"
+      parentName: "\u524D\u9AEA_12"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u524D\u9AEA_13"
+      parentName: "\u982D"
+      position: {x: -0.0015331256, y: 0.028917445, z: 0.00426104}
+      rotation: {x: 0.90649897, y: -0.23753315, z: -0.23753318, w: 0.25576493}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: "\u524D\u9AEA_14"
+      parentName: "\u524D\u9AEA_13"
+      position: {x: 0.000000013113022, y: 0.012632314, z: -0.0000000077486035}
+      rotation: {x: 0.2768312, y: 0.2821674, z: -0.2711338, w: 0.877629}
+      scale: {x: 1.0000001, y: 1.0000001, z: 0.9999999}
+    - name: "\u524D\u9AEA_15"
+      parentName: "\u524D\u9AEA_14"
+      position: {x: 8.9406965e-10, y: 0.0096447095, z: 4.0978193e-10}
+      rotation: {x: 0.99780077, y: 0.043728467, z: 0.043728173, w: 0.023859639}
+      scale: {x: 1.0000008, y: 0.99999994, z: 1.0000002}
+    - name: "\u524D\u9AEA_15_end"
+      parentName: "\u524D\u9AEA_15"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u524D\u9AEA_16"
+      parentName: "\u982D"
+      position: {x: -0.0060150954, y: 0.028707808, z: 0.0065912036}
+      rotation: {x: 0.97020435, y: -0.11316323, z: -0.11316322, w: 0.18191133}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: "\u524D\u9AEA_17"
+      parentName: "\u524D\u9AEA_16"
+      position: {x: 0.0000000011920929, y: 0.010207919, z: -7.45058e-10}
+      rotation: {x: 0.22034271, y: 0.11216732, z: -0.12003144, w: 0.9614885}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: "\u524D\u9AEA_18"
+      parentName: "\u524D\u9AEA_17"
+      position: {x: 6.519258e-11, y: 0.009300469, z: 4.842877e-10}
+      rotation: {x: 0.99919945, y: 0.0031196894, z: 0.0031197385, w: 0.039761785}
+      scale: {x: 0.99999994, y: 0.99999994, z: 1.0000001}
+    - name: "\u524D\u9AEA_18_end"
+      parentName: "\u524D\u9AEA_18"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u524D\u9AEA_19"
+      parentName: "\u982D"
+      position: {x: -0.0035681366, y: 0.029597282, z: 0.0008272258}
+      rotation: {x: 0.8406435, y: -0.37688416, z: -0.3768842, w: -0.09609989}
+      scale: {x: 0.9999997, y: 0.9999999, z: 0.99999994}
+    - name: "\u524D\u9AEA_20"
+      parentName: "\u524D\u9AEA_19"
+      position: {x: -0.0000000017881393, y: 0.010244719, z: 0.0000000032782554}
+      rotation: {x: -0.22775021, y: 0.42235973, z: -0.30081755, w: 0.8241668}
+      scale: {x: 1, y: 0.9999998, z: 1}
+    - name: "\u524D\u9AEA_21"
+      parentName: "\u524D\u9AEA_20"
+      position: {x: -1.4901161e-10, y: 0.016931873, z: 0.000000008456409}
+      rotation: {x: 0.98727125, y: -0.012488325, z: -0.012488346, w: -0.15806182}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.9999999}
+    - name: "\u524D\u9AEA_21_end"
+      parentName: "\u524D\u9AEA_21"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u524D\u9AEA_22"
+      parentName: "\u982D"
+      position: {x: 0.0056314236, y: 0.028697032, z: 0.004317869}
+      rotation: {x: 0.9296533, y: 0.2605046, z: 0.26050454, w: -0.004428608}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+    - name: "\u524D\u9AEA_23"
+      parentName: "\u524D\u9AEA_22"
+      position: {x: -5.9604643e-10, y: 0.012911901, z: -0.0000000023841857}
+      rotation: {x: -0.05675099, y: -0.32643643, z: 0.29760405, w: 0.8953493}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u524D\u9AEA_24"
+      parentName: "\u524D\u9AEA_23"
+      position: {x: 4.4703483e-10, y: 0.011568117, z: -0.0000000028312206}
+      rotation: {x: 0.995181, y: -0.056764215, z: -0.056765895, w: -0.05630438}
+      scale: {x: 1.0000037, y: 1.0000001, z: 1.0000029}
+    - name: "\u524D\u9AEA_24_end"
+      parentName: "\u524D\u9AEA_24"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u53D1\u5E26_1.L"
+      parentName: "\u982D"
+      position: {x: 0.003017448, y: 0.022023372, z: -0.01510917}
+      rotation: {x: 0.95085645, y: 0.19983953, z: 0.19983943, w: -0.12649275}
+      scale: {x: 0.9999997, y: 0.9999999, z: 1}
+    - name: "\u53D1\u5E26_2.L"
+      parentName: "\u53D1\u5E26_1.L"
+      position: {x: 0.0000000017881393, y: 0.0073364633, z: 0.0000000010430813}
+      rotation: {x: -0.0057632974, y: -0.0078784125, z: 0.0075019784, w: 0.99992424}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u53D1\u5E26_3.L"
+      parentName: "\u53D1\u5E26_2.L"
+      position: {x: -5.9604643e-10, y: 0.007318612, z: -0.000000006556511}
+      rotation: {x: -0.00509707, y: -0.008434996, z: 0.008527803, w: 0.99991506}
+      scale: {x: 0.99999994, y: 0.9999999, z: 1}
+    - name: "\u53D1\u5E26_4.L"
+      parentName: "\u53D1\u5E26_3.L"
+      position: {x: -0.00000000834465, y: 0.007310596, z: 0.000000006556511}
+      rotation: {x: -0.0043655396, y: -0.008951422, z: 0.009506782, w: 0.9999052}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: "\u53D1\u5E26_5.L"
+      parentName: "\u53D1\u5E26_4.L"
+      position: {x: 0.0000000011920929, y: 0.0073127863, z: 5.9604643e-10}
+      rotation: {x: -0.0035802764, y: -0.009427223, z: 0.010432151, w: 0.99989474}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: "\u53D1\u5E26_6.L"
+      parentName: "\u53D1\u5E26_5.L"
+      position: {x: 0.000000011324882, y: 0.0073258663, z: -5.9604643e-10}
+      rotation: {x: -0.00273819, y: -0.009846429, z: 0.011283565, w: 0.9998841}
+      scale: {x: 1, y: 0.9999998, z: 0.99999994}
+    - name: "\u53D1\u5E26_7.L"
+      parentName: "\u53D1\u5E26_6.L"
+      position: {x: -0.0000000011920929, y: 0.0073502446, z: -5.9604643e-10}
+      rotation: {x: -0.0018533336, y: -0.010208611, z: 0.012053809, w: 0.9998735}
+      scale: {x: 1, y: 0.9999999, z: 0.99999994}
+    - name: "\u53D1\u5E26_8.L"
+      parentName: "\u53D1\u5E26_7.L"
+      position: {x: -0, y: 0.0073866313, z: 0.0000000023841857}
+      rotation: {x: -0.0009332534, y: -0.010506479, z: 0.012730123, w: 0.9998634}
+      scale: {x: 0.9999999, y: 1, z: 0.99999994}
+    - name: "\u53D1\u5E26_9.L"
+      parentName: "\u53D1\u5E26_8.L"
+      position: {x: 0.0000000035762786, y: 0.007435734, z: 0.0000000017881393}
+      rotation: {x: 0.000011510955, y: -0.010734685, z: 0.013301423, w: 0.9998539}
+      scale: {x: 0.99999994, y: 0.9999998, z: 0.99999994}
+    - name: "\u53D1\u5E26_10.L"
+      parentName: "\u53D1\u5E26_9.L"
+      position: {x: -0.0000000017881393, y: 0.007498201, z: 0.00000000834465}
+      rotation: {x: 0.979608, y: 0.12134642, z: 0.12134584, w: 0.104491234}
+      scale: {x: 1.0000007, y: 1.0000004, z: 1.000001}
+    - name: "\u53D1\u5E26_10.L_end"
+      parentName: "\u53D1\u5E26_10.L"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u53D1\u5E26_1.R"
+      parentName: "\u982D"
+      position: {x: -0.0031221425, y: 0.021657828, z: -0.014610406}
+      rotation: {x: 0.9509223, y: -0.19699603, z: -0.19699576, w: -0.1346553}
+      scale: {x: 0.9999987, y: 0.9999996, z: 0.9999997}
+    - name: "\u53D1\u5E26_2.R"
+      parentName: "\u53D1\u5E26_1.R"
+      position: {x: -0.000000006556511, y: 0.008314072, z: 0}
+      rotation: {x: -0.008481178, y: 0.009204209, z: -0.008147304, w: 0.9998885}
+      scale: {x: 1, y: 0.9999999, z: 1}
+    - name: "\u53D1\u5E26_3.R"
+      parentName: "\u53D1\u5E26_2.R"
+      position: {x: 0.000000002980232, y: 0.008032055, z: -0.000000002682209}
+      rotation: {x: -0.0071395147, y: 0.009439626, z: -0.009065594, w: 0.9998889}
+      scale: {x: 0.9999999, y: 0.99999976, z: 0.99999994}
+    - name: "\u53D1\u5E26_4.R"
+      parentName: "\u53D1\u5E26_3.R"
+      position: {x: 5.9604643e-10, y: 0.007774484, z: -0.0000000020861626}
+      rotation: {x: -0.0055745062, y: 0.009589856, z: -0.009928948, w: 0.9998892}
+      scale: {x: 1, y: 0.99999994, z: 0.9999999}
+    - name: "\u53D1\u5E26_5.R"
+      parentName: "\u53D1\u5E26_4.R"
+      position: {x: -0, y: 0.007540655, z: -0.0000000011920929}
+      rotation: {x: -0.0037983563, y: 0.009648395, z: -0.010716213, w: 0.99988884}
+      scale: {x: 1, y: 0.9999999, z: 0.99999994}
+    - name: "\u53D1\u5E26_6.R"
+      parentName: "\u53D1\u5E26_5.R"
+      position: {x: 0.000000005364418, y: 0.007330261, z: 0.000000006556511}
+      rotation: {x: -0.001816179, y: 0.009595916, z: -0.011393563, w: 0.9998874}
+      scale: {x: 1.0000001, y: 1, z: 1.0000001}
+    - name: "\u53D1\u5E26_7.R"
+      parentName: "\u53D1\u5E26_6.R"
+      position: {x: 0.000000004172325, y: 0.0071429173, z: 0.0000000017881393}
+      rotation: {x: 0.0003440332, y: 0.00942968, z: -0.011939172, w: 0.99988425}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u53D1\u5E26_8.R"
+      parentName: "\u53D1\u5E26_7.R"
+      position: {x: -0, y: 0.0069786585, z: -0.0000000035762786}
+      rotation: {x: 0.002653794, y: 0.009143167, z: -0.012327329, w: 0.9998787}
+      scale: {x: 0.99999994, y: 1.0000001, z: 0.99999994}
+    - name: "\u53D1\u5E26_9.R"
+      parentName: "\u53D1\u5E26_8.R"
+      position: {x: 0.0000000011920929, y: 0.0068377648, z: -0.0000000023841857}
+      rotation: {x: 0.0050730845, y: 0.008735712, z: -0.012537224, w: 0.9998704}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: "\u53D1\u5E26_10.R"
+      parentName: "\u53D1\u5E26_9.R"
+      position: {x: -0.000000002980232, y: 0.0067207357, z: 0.0000000011920929}
+      rotation: {x: 0.9787082, y: -0.11859035, z: -0.11858985, w: 0.11833436}
+      scale: {x: 0.9999999, y: 0.9999999, z: 0.99999976}
+    - name: "\u53D1\u5E26_10.R_end"
+      parentName: "\u53D1\u5E26_10.R"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u5934Bow"
+      parentName: "\u982D"
+      position: {x: -0.000001624823, y: 0.025486812, z: -0.01542373}
+      rotation: {x: 0, y: -1.1415428e-24, z: 1.3992009e-23, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u5934BowL1"
+      parentName: "\u5934Bow"
+      position: {x: 0.0042289537, y: 0.00032020602, z: 0.0011553195}
+      rotation: {x: -0.49804088, y: -0.4784413, z: -0.4784419, w: 0.54234916}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.99999994}
+    - name: "\u5934BowL2"
+      parentName: "\u5934BowL1"
+      position: {x: 5.2154064e-10, y: 0.0073408536, z: -0.000000011473894}
+      rotation: {x: -0.022154408, y: -0.022154445, z: -0.041753415, w: 0.9986366}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u5934BowL2_end"
+      parentName: "\u5934BowL2"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u5934BowR1"
+      parentName: "\u5934Bow"
+      position: {x: -0.004225704, y: 0.00032020602, z: 0.0011553195}
+      rotation: {x: -0.49804088, y: 0.4784413, z: 0.4784419, w: 0.54234916}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.99999994}
+    - name: "\u5934BowR2"
+      parentName: "\u5934BowR1"
+      position: {x: -5.2154064e-10, y: 0.0073408536, z: -0.000000011473894}
+      rotation: {x: -0.022154408, y: 0.022154445, z: 0.041753415, w: 0.9986366}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u5934BowR2_end"
+      parentName: "\u5934BowR2"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u5F8C\u9AEA_1"
+      parentName: "\u982D"
+      position: {x: -0.0083764875, y: 0.025710259, z: 0.00036434596}
+      rotation: {x: 0.9954537, y: -0.05842963, z: -0.05842781, w: 0.047371317}
+      scale: {x: 1.0000037, y: 1.0000001, z: 1.0000032}
+    - name: "\u5F8C\u9AEA_2"
+      parentName: "\u5F8C\u9AEA_1"
+      position: {x: -0.000000004582107, y: 0.013331226, z: 0.0000000023841857}
+      rotation: {x: 0.20535038, y: -0.002081675, z: -0.021119028, w: 0.97845846}
+      scale: {x: 1, y: 0.9999998, z: 1}
+    - name: "\u5F8C\u9AEA_3"
+      parentName: "\u5F8C\u9AEA_2"
+      position: {x: 2.7474015e-10, y: 0.017786829, z: 0.000000003799796}
+      rotation: {x: -0.035887163, y: 0.025757102, z: -0.031511173, w: 0.9985268}
+      scale: {x: 0.99999994, y: 0.9999999, z: 1}
+    - name: "\u5F8C\u9AEA_4"
+      parentName: "\u5F8C\u9AEA_3"
+      position: {x: 9.126961e-10, y: 0.017568808, z: -8.1956386e-10}
+      rotation: {x: -0.28183654, y: 0.09812493, z: -0.11351893, w: 0.94765663}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1}
+    - name: "\u5F8C\u9AEA_5"
+      parentName: "\u5F8C\u9AEA_4"
+      position: {x: 1.2779076e-10, y: 0.014823993, z: 0.0000000064678787}
+      rotation: {x: 0.97907645, y: 0.08742456, z: 0.087427475, w: -0.16162522}
+      scale: {x: 1.0000006, y: 1.0000002, z: 1.0000013}
+    - name: "\u5F8C\u9AEA_5_end"
+      parentName: "\u5F8C\u9AEA_5"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u5F8C\u9AEA_6"
+      parentName: "\u982D"
+      position: {x: -0, y: 0.026084555, z: -0.0010749762}
+      rotation: {x: 0.8988099, y: 0.3093961, z: 0.30939603, w: -0.026246713}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: "\u5F8C\u9AEA_7"
+      parentName: "\u5F8C\u9AEA_6"
+      position: {x: -0.00000001013279, y: 0.017050117, z: -0.000000007450581}
+      rotation: {x: 0.122234225, y: -0.18500239, z: 0.2828164, w: 0.93319225}
+      scale: {x: 1, y: 0.9999999, z: 0.9999999}
+    - name: "\u5F8C\u9AEA_8"
+      parentName: "\u5F8C\u9AEA_7"
+      position: {x: 0.000000003632158, y: 0.018218925, z: 0.0000000033527612}
+      rotation: {x: -0.026144326, y: -0.07671165, z: 0.10272705, w: 0.9914025}
+      scale: {x: 0.9999999, y: 0.9999999, z: 0.99999994}
+    - name: "\u5F8C\u9AEA_9"
+      parentName: "\u5F8C\u9AEA_8"
+      position: {x: -2.4214386e-10, y: 0.017473161, z: -7.8231094e-10}
+      rotation: {x: -0.311053, y: -0.040999006, z: 0.06437285, w: 0.9473232}
+      scale: {x: 1, y: 0.9999999, z: 1}
+    - name: "\u5F8C\u9AEA_10"
+      parentName: "\u5F8C\u9AEA_9"
+      position: {x: 9.313225e-11, y: 0.014074319, z: 7.4505804e-11}
+      rotation: {x: 0.97986346, y: -0.06663198, z: -0.06663245, w: -0.17603382}
+      scale: {x: 1.0000005, y: 1, z: 1.0000023}
+    - name: "\u5F8C\u9AEA_10_end"
+      parentName: "\u5F8C\u9AEA_10"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u5F8C\u9AEA_11"
+      parentName: "\u982D"
+      position: {x: -0.008530358, y: 0.027119445, z: -0.0031841083}
+      rotation: {x: 0.99229705, y: -0.08702763, z: -0.08702761, w: -0.0141071025}
+      scale: {x: 0.9999934, y: 0.9999998, z: 1}
+    - name: "\u5F8C\u9AEA_12"
+      parentName: "\u5F8C\u9AEA_11"
+      position: {x: -0.0000000010989606, y: 0.015236861, z: -2.6077032e-10}
+      rotation: {x: 0.13095425, y: -0.051346328, z: 0.029525978, w: 0.98961747}
+      scale: {x: 0.99999994, y: 1, z: 0.9999999}
+    - name: "\u5F8C\u9AEA_13"
+      parentName: "\u5F8C\u9AEA_12"
+      position: {x: 0.0000000020861626, y: 0.016204283, z: 0}
+      rotation: {x: -0.035202883, y: 0.024624038, z: -0.022573205, w: 0.99882174}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: "\u5F8C\u9AEA_14"
+      parentName: "\u5F8C\u9AEA_13"
+      position: {x: -0.0000000038743018, y: 0.01572273, z: -0.0000000023841857}
+      rotation: {x: -0.1994706, y: 0.124735974, z: -0.10934209, w: 0.96576226}
+      scale: {x: 1, y: 0.9999998, z: 0.99999994}
+    - name: "\u5F8C\u9AEA_15"
+      parentName: "\u5F8C\u9AEA_14"
+      position: {x: 6.239861e-10, y: 0.015255641, z: -0.000000001527369}
+      rotation: {x: 0.995695, y: 0.014598287, z: 0.01459918, w: -0.09036224}
+      scale: {x: 1.0000002, y: 1, z: 1.0000057}
+    - name: "\u5F8C\u9AEA_15_end"
+      parentName: "\u5F8C\u9AEA_15"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u5F8C\u9AEA_16"
+      parentName: "\u982D"
+      position: {x: 0.006947011, y: 0.026923694, z: -0.001984745}
+      rotation: {x: 0.9802502, y: 0.13510521, z: 0.13510482, w: -0.05101923}
+      scale: {x: 0.9999949, y: 0.99999946, z: 0.9999997}
+    - name: "\u5F8C\u9AEA_17"
+      parentName: "\u5F8C\u9AEA_16"
+      position: {x: -0.000000004521571, y: 0.014629362, z: -0.0000000018626451}
+      rotation: {x: 0.10122058, y: 0.011137821, z: 0.017073201, w: 0.9946552}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: "\u5F8C\u9AEA_18"
+      parentName: "\u5F8C\u9AEA_17"
+      position: {x: -0.0000000027567149, y: 0.016090715, z: 0}
+      rotation: {x: -0.06994262, y: -0.048646152, z: 0.044570975, w: 0.9953668}
+      scale: {x: 0.99999994, y: 0.9999999, z: 1}
+    - name: "\u5F8C\u9AEA_19"
+      parentName: "\u5F8C\u9AEA_18"
+      position: {x: -0.0000000040978194, y: 0.016481172, z: 0}
+      rotation: {x: -0.19958194, y: -0.124792956, z: 0.110539645, w: 0.96559554}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: "\u5F8C\u9AEA_20"
+      parentName: "\u5F8C\u9AEA_19"
+      position: {x: 0.0000000020116566, y: 0.018236797, z: 1.4901161e-10}
+      rotation: {x: 0.99201506, y: -0.033489935, z: -0.03349137, w: -0.11688831}
+      scale: {x: 1.0000002, y: 0.99999994, z: 1.0000031}
+    - name: "\u5F8C\u9AEA_20_end"
+      parentName: "\u5F8C\u9AEA_20"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u5F8C\u9AEA_21"
+      parentName: "\u982D"
+      position: {x: -0.004578507, y: 0.01815302, z: -0.005535235}
+      rotation: {x: 0.997704, y: 0.005934, z: 0.00593393, w: -0.06720356}
+      scale: {x: 0.99999994, y: 1, z: 0.9999986}
+    - name: "\u5F8C\u9AEA_22"
+      parentName: "\u5F8C\u9AEA_21"
+      position: {x: 7.497147e-10, y: 0.0110789575, z: -3.8184225e-10}
+      rotation: {x: 0.027417, y: -0.025925787, z: 0.030020364, w: 0.9988368}
+      scale: {x: 1.0000001, y: 0.99999994, z: 1.0000001}
+    - name: "\u5F8C\u9AEA_23"
+      parentName: "\u5F8C\u9AEA_22"
+      position: {x: -5.587935e-10, y: 0.014396323, z: 0.0000000010058283}
+      rotation: {x: -0.036105227, y: 0.0062083364, z: -0.0057376483, w: 0.9993122}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1}
+    - name: "\u5F8C\u9AEA_24"
+      parentName: "\u5F8C\u9AEA_23"
+      position: {x: 0.00000000115484, y: 0.015672844, z: 0.0000000016018747}
+      rotation: {x: -0.0948136, y: 0.0363017, z: -0.037556313, w: 0.9941238}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1.0000001}
+    - name: "\u5F8C\u9AEA_25"
+      parentName: "\u5F8C\u9AEA_24"
+      position: {x: 3.9115547e-10, y: 0.015328935, z: -9.126961e-10}
+      rotation: {x: 0.99890214, y: 0.020804506, z: 0.02081653, w: -0.03644631}
+      scale: {x: 1.0000145, y: 1.0000002, z: 1.0000404}
+    - name: "\u5F8C\u9AEA_25_end"
+      parentName: "\u5F8C\u9AEA_25"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u5F8C\u9AEA_26"
+      parentName: "\u982D"
+      position: {x: 0.0042358437, y: 0.018562336, z: -0.0031841083}
+      rotation: {x: 0.98888326, y: 0.00817484, z: 0.00817492, w: -0.14824393}
+      scale: {x: 0.99999994, y: 1, z: 1.0000024}
+    - name: "\u5F8C\u9AEA_27"
+      parentName: "\u5F8C\u9AEA_26"
+      position: {x: 2.9802322e-10, y: 0.015559513, z: -0.0000000018067657}
+      rotation: {x: -0.060382947, y: 0.011436803, z: -0.016644856, w: 0.997971}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: "\u5F8C\u9AEA_28"
+      parentName: "\u5F8C\u9AEA_27"
+      position: {x: -7.45058e-10, y: 0.015586842, z: -0.0000000016018747}
+      rotation: {x: -0.05729119, y: -0.011028831, z: 0.010340384, w: 0.99824303}
+      scale: {x: 0.99999994, y: 0.9999999, z: 1}
+    - name: "\u5F8C\u9AEA_29"
+      parentName: "\u5F8C\u9AEA_28"
+      position: {x: -3.5390257e-10, y: 0.014450209, z: 2.3283064e-10}
+      rotation: {x: -0.067549765, y: -0.05060974, z: 0.052204043, w: 0.99506307}
+      scale: {x: 1.0000001, y: 0.99999994, z: 1}
+    - name: "\u5F8C\u9AEA_30"
+      parentName: "\u5F8C\u9AEA_29"
+      position: {x: 0.0000000012293457, y: 0.012214189, z: -0.0000000010058283}
+      rotation: {x: 0.99775106, y: -0.03967563, z: -0.03968109, w: -0.036662303}
+      scale: {x: 1.0000135, y: 1.0000001, z: 1.0000098}
+    - name: "\u5F8C\u9AEA_30_end"
+      parentName: "\u5F8C\u9AEA_30"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u5F8C\u9AEA_31"
+      parentName: "\u982D"
+      position: {x: -0.0079386225, y: 0.027605133, z: -0.011246473}
+      rotation: {x: 0.9823941, y: -0.13042556, z: -0.13042557, w: -0.029669628}
+      scale: {x: 1.0000011, y: 1, z: 1}
+    - name: "\u5F8C\u9AEA_32"
+      parentName: "\u5F8C\u9AEA_31"
+      position: {x: 8.9406965e-10, y: 0.015556644, z: 0.0000000047683715}
+      rotation: {x: 0.098490804, y: 0.01827167, z: -0.046375822, w: 0.99388885}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u5F8C\u9AEA_33"
+      parentName: "\u5F8C\u9AEA_32"
+      position: {x: -0.000000002682209, y: 0.015835287, z: -8.9406965e-10}
+      rotation: {x: -0.03407451, y: 0.0451426, z: -0.051113795, w: 0.99709}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u5F8C\u9AEA_34"
+      parentName: "\u5F8C\u9AEA_33"
+      position: {x: 0.0000000010430813, y: 0.015362431, z: -2.9802322e-10}
+      rotation: {x: -0.16714352, y: 0.09154496, z: -0.09281728, w: 0.97727555}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: "\u5F8C\u9AEA_35"
+      parentName: "\u5F8C\u9AEA_34"
+      position: {x: 3.72529e-10, y: 0.015211925, z: -7.45058e-10}
+      rotation: {x: 0.9955749, y: 0.043180842, z: 0.043179933, w: -0.07142518}
+      scale: {x: 0.9999993, y: 0.9999999, z: 0.99999845}
+    - name: "\u5F8C\u9AEA_35_end"
+      parentName: "\u5F8C\u9AEA_35"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u5F8C\u9AEA_36"
+      parentName: "\u982D"
+      position: {x: 0.008700124, y: 0.025282592, z: -0.008173173}
+      rotation: {x: 0.9864713, y: 0.08455792, z: 0.08455731, w: -0.11213562}
+      scale: {x: 0.999999, y: 0.99999994, z: 0.99999875}
+    - name: "\u5F8C\u9AEA_37"
+      parentName: "\u5F8C\u9AEA_36"
+      position: {x: 0.0000000038743018, y: 0.015715076, z: 0.0000000020861626}
+      rotation: {x: 0.05972757, y: 0.038926918, z: -0.03735928, w: 0.99675554}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: "\u5F8C\u9AEA_38"
+      parentName: "\u5F8C\u9AEA_37"
+      position: {x: 0.000000001490116, y: 0.016177002, z: -0.0000000011920929}
+      rotation: {x: -0.10816074, y: -0.081927165, z: 0.08397576, w: 0.98718655}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: "\u5F8C\u9AEA_39"
+      parentName: "\u5F8C\u9AEA_38"
+      position: {x: 0.0000000011920929, y: 0.015614884, z: -0.000000003427267}
+      rotation: {x: -0.16867194, y: -0.23301509, z: 0.25064856, w: 0.92435336}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: "\u5F8C\u9AEA_40"
+      parentName: "\u5F8C\u9AEA_39"
+      position: {x: -0.000000006556511, y: 0.019215172, z: -8.9406965e-10}
+      rotation: {x: 0.95095325, y: -0.20490298, z: -0.20490417, w: -0.10824554}
+      scale: {x: 1.0000015, y: 1.0000004, z: 1.0000001}
+    - name: "\u5F8C\u9AEA_40_end"
+      parentName: "\u5F8C\u9AEA_40"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u5F8C\u9AEA_41"
+      parentName: "\u982D"
+      position: {x: -0.004064501, y: 0.026072616, z: -0.013322576}
+      rotation: {x: 0.99854785, y: -0.023154486, z: -0.023152065, w: -0.04277922}
+      scale: {x: 0.9999973, y: 1, z: 0.99999195}
+    - name: "\u5F8C\u9AEA_42"
+      parentName: "\u5F8C\u9AEA_41"
+      position: {x: 5.587935e-10, y: 0.015180796, z: -0.000000003632158}
+      rotation: {x: 0.15550792, y: -0.042151425, z: 0.0383903, w: 0.986188}
+      scale: {x: 1.0000001, y: 1, z: 0.9999999}
+    - name: "\u5F8C\u9AEA_43"
+      parentName: "\u5F8C\u9AEA_42"
+      position: {x: -0.0000000035762786, y: 0.016101232, z: 0.000000008270145}
+      rotation: {x: -0.11620508, y: 0.04907041, z: -0.055176172, w: 0.99047667}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: "\u5F8C\u9AEA_44"
+      parentName: "\u5F8C\u9AEA_43"
+      position: {x: 4.0978193e-10, y: 0.015719434, z: 0.0000000030361116}
+      rotation: {x: -0.28320518, y: 0.17240325, z: -0.19683328, w: 0.9226747}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u5F8C\u9AEA_45"
+      parentName: "\u5F8C\u9AEA_44"
+      position: {x: -0, y: 0.020443643, z: -0.0000000024586915}
+      rotation: {x: 0.9468246, y: 0.17493588, z: 0.17494002, w: -0.20571002}
+      scale: {x: 0.9999999, y: 0.99999994, z: 0.9999999}
+    - name: "\u5F8C\u9AEA_45_end"
+      parentName: "\u5F8C\u9AEA_45"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u5F8C\u9AEA_46"
+      parentName: "\u982D"
+      position: {x: 0.0035380817, y: 0.0261759, z: -0.013575896}
+      rotation: {x: 0.99652684, y: 0.048898567, z: 0.048900943, w: -0.04638967}
+      scale: {x: 1.0000055, y: 1, z: 1.0000042}
+    - name: "\u5F8C\u9AEA_47"
+      parentName: "\u5F8C\u9AEA_46"
+      position: {x: 0.0000000023841857, y: 0.01519673, z: 0.00000000115484}
+      rotation: {x: 0.117644385, y: 0.020515857, z: -0.010410034, w: 0.99278927}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: "\u5F8C\u9AEA_48"
+      parentName: "\u5F8C\u9AEA_47"
+      position: {x: -5.9604643e-10, y: 0.015824996, z: -0.0000000049918887}
+      rotation: {x: -0.09423412, y: -0.049820382, z: 0.055085596, w: 0.9927756}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: "\u5F8C\u9AEA_49"
+      parentName: "\u5F8C\u9AEA_48"
+      position: {x: -4.842877e-10, y: 0.015426573, z: 0.0000000022538005}
+      rotation: {x: -0.24523994, y: -0.15091887, z: 0.16784973, w: 0.9428189}
+      scale: {x: 0.99999994, y: 0.9999999, z: 1}
+    - name: "\u5F8C\u9AEA_50"
+      parentName: "\u5F8C\u9AEA_49"
+      position: {x: 2.9802322e-10, y: 0.018297702, z: -5.2154064e-10}
+      rotation: {x: 0.9612205, y: -0.14891042, z: -0.14890552, w: -0.17806737}
+      scale: {x: 0.9999995, y: 0.9999997, z: 0.9999995}
+    - name: "\u5F8C\u9AEA_50_end"
+      parentName: "\u5F8C\u9AEA_50"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u5F8C\u9AEA_51"
+      parentName: "\u982D"
+      position: {x: -0, y: 0.025511036, z: -0.014568521}
+      rotation: {x: 0.9954043, y: 1.4056611e-23, z: 1.1468132e-24, w: -0.09576211}
+      scale: {x: 1, y: 0.9999999, z: 0.9999882}
+    - name: "\u5F8C\u9AEA_52"
+      parentName: "\u5F8C\u9AEA_51"
+      position: {x: -0, y: 0.015378351, z: 0.0000000011920929}
+      rotation: {x: 0.09352989, y: -3.987948e-23, z: -5.981922e-23, w: 0.9956165}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: "\u5F8C\u9AEA_53"
+      parentName: "\u5F8C\u9AEA_52"
+      position: {x: -0, y: 0.015877232, z: 0}
+      rotation: {x: -0.11387935, y: -1.3858855e-32, z: 1.3321554e-23, w: 0.99349463}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: "\u5F8C\u9AEA_54"
+      parentName: "\u5F8C\u9AEA_53"
+      position: {x: -0, y: 0.015620502, z: -0.0000000023841857}
+      rotation: {x: -0.2811977, y: -1.3791374e-23, z: -3.4478434e-23, w: 0.95964986}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u5F8C\u9AEA_55"
+      parentName: "\u5F8C\u9AEA_54"
+      position: {x: -0, y: 0.018804517, z: 0.0000000011920929}
+      rotation: {x: 0.9781158, y: -2.7062012e-23, z: 2.7062012e-23, w: -0.20806125}
+      scale: {x: 1, y: 1, z: 0.9999999}
+    - name: "\u5F8C\u9AEA_55_end"
+      parentName: "\u5F8C\u9AEA_55"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u5F8C\u9AEA_56"
+      parentName: "\u982D"
+      position: {x: -0.000114901064, y: 0.02414833, z: -0.014568976}
+      rotation: {x: 0.9720131, y: -0.003623564, z: -0.0036235682, w: -0.23487073}
+      scale: {x: 1, y: 1, z: 1.0000006}
+    - name: "\u5F8C\u9AEA_57"
+      parentName: "\u5F8C\u9AEA_56"
+      position: {x: -4.6566126e-11, y: 0.012528106, z: 0.000000021411543}
+      rotation: {x: -0.09570992, y: -0.02216605, z: 0.037232243, w: 0.9944657}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u5F8C\u9AEA_58"
+      parentName: "\u5F8C\u9AEA_57"
+      position: {x: -2.9802322e-10, y: 0.014121644, z: 4.842877e-10}
+      rotation: {x: 0.07969961, y: 0.0046765176, z: -0.012658397, w: 0.9967276}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u5F8C\u9AEA_59"
+      parentName: "\u5F8C\u9AEA_58"
+      position: {x: -0, y: 0.014575021, z: 0.000000011753291}
+      rotation: {x: -0.20763221, y: 0.051981702, z: -0.06838433, w: 0.97442824}
+      scale: {x: 0.99999994, y: 0.9999998, z: 0.9999998}
+    - name: "\u5F8C\u9AEA_60"
+      parentName: "\u5F8C\u9AEA_59"
+      position: {x: -5.2154064e-10, y: 0.014314607, z: 0.0000000027474016}
+      rotation: {x: 0.9986286, y: 0.0361215, z: 0.03612045, w: 0.01146661}
+      scale: {x: 1.0000057, y: 0.99999994, z: 1.0000007}
+    - name: "\u5F8C\u9AEA_60_end"
+      parentName: "\u5F8C\u9AEA_60"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u76EE.L"
+      parentName: "\u982D"
+      position: {x: -0.0029344931, y: 0.009685325, z: 0.002398782}
+      rotation: {x: 0.59318876, y: -0.57384336, z: -0.40322727, w: 0.39527035}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1.0000001}
+    - name: "_dummy_\u76EE\u623B.L"
+      parentName: "\u76EE.L"
+      position: {x: -0.0000000095088035, y: 0.0000000013411044, z: -3.7252902e-11}
+      rotation: {x: -0.07964979, y: -0.013317792, z: -0.021361409, w: 0.996505}
+      scale: {x: 1, y: 1, z: 0.9999999}
+    - name: "_dummy_\u76EE\u623B.L_end"
+      parentName: "_dummy_\u76EE\u623B.L"
+      position: {x: -0, y: 0.0005647769, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u76EE\u623B.L"
+      parentName: "\u76EE.L"
+      position: {x: 5.9604643e-10, y: 0.005319814, z: -2.6077032e-10}
+      rotation: {x: -0.079646446, y: -0.013177521, z: -0.021389518, w: 0.9965066}
+      scale: {x: 1, y: 0.99999994, z: 0.9999999}
+    - name: "\u76EE\u623B.L_end"
+      parentName: "\u76EE\u623B.L"
+      position: {x: -0, y: 0.00056477834, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u76EE.R"
+      parentName: "\u982D"
+      position: {x: 0.0029344927, y: 0.009685306, z: 0.0023987808}
+      rotation: {x: 0.4032273, y: -0.39527038, z: -0.59318876, w: 0.5738433}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: "_dummy_\u76EE\u623B.R"
+      parentName: "\u76EE.R"
+      position: {x: -0.000000009075738, y: -2.2351741e-10, z: 0}
+      rotation: {x: 0.079649635, y: 0.013317772, z: -0.021361439, w: 0.996505}
+      scale: {x: 1.0000001, y: 0.99999994, z: 1}
+    - name: "_dummy_\u76EE\u623B.R_end"
+      parentName: "_dummy_\u76EE\u623B.R"
+      position: {x: -0, y: 0.0005647769, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u76EE\u623B.R"
+      parentName: "\u76EE.R"
+      position: {x: 0.0000000013131648, y: 0.005319814, z: 5.2154064e-10}
+      rotation: {x: 0.07964657, y: 0.01317752, z: -0.021389425, w: 0.9965065}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: "\u76EE\u623B.R_end"
+      parentName: "\u76EE\u623B.R"
+      position: {x: -0, y: 0.00056477834, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u820C\uFF11"
+      parentName: "\u982D"
+      position: {x: -0, y: 0.0010571285, z: 0.006899299}
+      rotation: {x: 0.74986076, y: -0.00000019865853, z: -0.00000022516205, w: 0.6615957}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: "\u820C\uFF12"
+      parentName: "\u820C\uFF11"
+      position: {x: -7.8738124e-15, y: 0.0002143395, z: 0.0000000020861626}
+      rotation: {x: 0.035945117, y: -0.0000007910088, z: -0.0000000500379, w: 0.99935377}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u820C\uFF13"
+      parentName: "\u820C\uFF12"
+      position: {x: -2.3006735e-14, y: 0.00023058533, z: 0.000000011920928}
+      rotation: {x: 0.06913515, y: 0.0000009521273, z: -0.00000008497902, w: 0.9976073}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: "\u820C\uFF13_end"
+      parentName: "\u820C\uFF13"
+      position: {x: -0, y: 0.0003724225, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u4E0B\u534A\u8EAB"
+      parentName: "\u8170"
+      position: {x: 4.6445983e-17, y: 0.008226014, z: 0.004489224}
+      rotation: {x: 0.9785462, y: 1.9670595e-15, z: -5.031748e-15, w: 0.20602752}
+      scale: {x: 1, y: 1, z: 0.99999917}
+    - name: Bow0
+      parentName: "\u4E0B\u534A\u8EAB"
+      position: {x: 3.4896486e-23, y: -0.0026481708, z: 0.013777801}
+      rotation: {x: 0.9999899, y: -2.1580371e-23, z: -1.2539924e-21, w: 0.0044907937}
+      scale: {x: 1, y: 1, z: 1.003896}
+    - name: "\u957F\u5C3E_0_1.L"
+      parentName: Bow0
+      position: {x: 0.005760001, y: -0.006648075, z: -0.005933749}
+      rotation: {x: 0.88804626, y: 0.20871004, z: 0.20844384, w: -0.35265443}
+      scale: {x: 0.99999976, y: 0.9999998, z: 0.99999976}
+    - name: "\u957F\u5C3E_1_1.L"
+      parentName: "\u957F\u5C3E_0_1.L"
+      position: {x: 0.0000000035762786, y: 0.010613144, z: 0.0000000047683715}
+      rotation: {x: -0.05297059, y: -0.036532022, z: 0.04539717, w: 0.9968945}
+      scale: {x: 0.99999994, y: 0.9999999, z: 1}
+    - name: "\u957F\u5C3E_2_1.L"
+      parentName: "\u957F\u5C3E_1_1.L"
+      position: {x: -0.0000000023841857, y: 0.009338834, z: 0.0000000020861626}
+      rotation: {x: -0.05644278, y: -0.014664437, z: -0.0019832668, w: 0.99829614}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: "\u957F\u5C3E_3_1.L"
+      parentName: "\u957F\u5C3E_2_1.L"
+      position: {x: -0.0000000035762786, y: 0.008607896, z: -0.000000004172325}
+      rotation: {x: -0.039897997, y: -0.022299131, z: 0.019204943, w: 0.9987703}
+      scale: {x: 0.99999994, y: 1, z: 0.9999998}
+    - name: "\u957F\u5C3E_4_1.L"
+      parentName: "\u957F\u5C3E_3_1.L"
+      position: {x: 0.0000000023841857, y: 0.008135259, z: -0.0000000011920929}
+      rotation: {x: -0.047383502, y: -0.045232255, z: 0.052234124, w: 0.9964841}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: "\u957F\u5C3E_5_1.L"
+      parentName: "\u957F\u5C3E_4_1.L"
+      position: {x: 0.0000000023841857, y: 0.007627716, z: 0.0000000038743018}
+      rotation: {x: -0.02613234, y: -0.024654087, z: 0.028247304, w: 0.9989552}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: "\u957F\u5C3E_6_1.L"
+      parentName: "\u957F\u5C3E_5_1.L"
+      position: {x: -0.000000002980232, y: 0.007429264, z: 0.0000000023841857}
+      rotation: {x: -0.03040355, y: -0.035525028, z: 0.04211967, w: 0.99801785}
+      scale: {x: 0.9999999, y: 0.9999999, z: 1}
+    - name: "\u957F\u5C3E_7_1.L"
+      parentName: "\u957F\u5C3E_6_1.L"
+      position: {x: -8.9406965e-10, y: 0.0072499528, z: -0.000000007450581}
+      rotation: {x: -0.029056989, y: -0.013824364, z: 0.014934937, w: 0.9993706}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u957F\u5C3E_8_1.L"
+      parentName: "\u957F\u5C3E_7_1.L"
+      position: {x: -0.0000000025331974, y: 0.007155027, z: -0.0000000040233132}
+      rotation: {x: -0.018517649, y: 0.0067703207, z: -0.008879612, w: 0.9997662}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+    - name: "\u957F\u5C3E_9_1.L"
+      parentName: "\u957F\u5C3E_8_1.L"
+      position: {x: -0.0000000013411044, y: 0.0071204565, z: 8.9406965e-10}
+      rotation: {x: 0.99711204, y: 0.027616806, z: 0.02680073, w: 0.06547245}
+      scale: {x: 1.0000027, y: 1.0000002, z: 1.0000173}
+    - name: "\u957F\u5C3E_9_1.L_end"
+      parentName: "\u957F\u5C3E_9_1.L"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u957F\u5C3E_0_1.R"
+      parentName: Bow0
+      position: {x: -0.005760001, y: -0.006648075, z: -0.005933749}
+      rotation: {x: 0.88804626, y: -0.20871004, z: -0.20844384, w: -0.35265443}
+      scale: {x: 0.99999976, y: 0.9999998, z: 0.99999976}
+    - name: "\u957F\u5C3E_1_1.R"
+      parentName: "\u957F\u5C3E_0_1.R"
+      position: {x: -0.0000000035762786, y: 0.010613144, z: 0.0000000047683715}
+      rotation: {x: -0.05297059, y: 0.036532022, z: -0.04539717, w: 0.9968945}
+      scale: {x: 0.99999994, y: 0.9999999, z: 1}
+    - name: "\u957F\u5C3E_2_1.R"
+      parentName: "\u957F\u5C3E_1_1.R"
+      position: {x: 0.0000000023841857, y: 0.009338834, z: 0.0000000020861626}
+      rotation: {x: -0.05644278, y: 0.014664437, z: 0.0019832668, w: 0.99829614}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: "\u957F\u5C3E_3_1.R"
+      parentName: "\u957F\u5C3E_2_1.R"
+      position: {x: 0.0000000035762786, y: 0.008607896, z: -0.000000004172325}
+      rotation: {x: -0.039897997, y: 0.022299131, z: -0.019204943, w: 0.9987703}
+      scale: {x: 0.99999994, y: 1, z: 0.9999998}
+    - name: "\u957F\u5C3E_4_1.R"
+      parentName: "\u957F\u5C3E_3_1.R"
+      position: {x: -0.0000000023841857, y: 0.008135259, z: -0.0000000011920929}
+      rotation: {x: -0.047383502, y: 0.045232255, z: -0.052234124, w: 0.9964841}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: "\u957F\u5C3E_5_1.R"
+      parentName: "\u957F\u5C3E_4_1.R"
+      position: {x: -0.0000000023841857, y: 0.007627716, z: 0.0000000038743018}
+      rotation: {x: -0.02613234, y: 0.024654087, z: -0.028247304, w: 0.9989552}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: "\u957F\u5C3E_6_1.R"
+      parentName: "\u957F\u5C3E_5_1.R"
+      position: {x: 0.000000002980232, y: 0.007429264, z: 0.0000000023841857}
+      rotation: {x: -0.03040355, y: 0.035525028, z: -0.04211967, w: 0.99801785}
+      scale: {x: 0.9999999, y: 0.9999999, z: 1}
+    - name: "\u957F\u5C3E_7_1.R"
+      parentName: "\u957F\u5C3E_6_1.R"
+      position: {x: 8.9406965e-10, y: 0.0072499528, z: -0.000000007450581}
+      rotation: {x: -0.029056989, y: 0.013824364, z: -0.014934937, w: 0.9993706}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u957F\u5C3E_8_1.R"
+      parentName: "\u957F\u5C3E_7_1.R"
+      position: {x: 0.0000000025331974, y: 0.007155027, z: -0.0000000040233132}
+      rotation: {x: -0.018517649, y: -0.0067703207, z: 0.008879612, w: 0.9997662}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+    - name: "\u957F\u5C3E_9_1.R"
+      parentName: "\u957F\u5C3E_8_1.R"
+      position: {x: 0.0000000013411044, y: 0.0071204565, z: 8.9406965e-10}
+      rotation: {x: 0.99711204, y: -0.027616806, z: -0.02680073, w: 0.06547245}
+      scale: {x: 1.0000027, y: 1.0000002, z: 1.0000173}
+    - name: "\u957F\u5C3E_9_1.R_end"
+      parentName: "\u957F\u5C3E_9_1.R"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_0_0"
+      parentName: "\u4E0B\u534A\u8EAB"
+      position: {x: -0.000000011689915, y: 0.0038514247, z: -0.011058978}
+      rotation: {x: -0.1266197, y: 0.000000009473628, z: -0.000000009559262, w: 0.99195135}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_1_0"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_0_0"
+      position: {x: -9.237055e-16, y: 0.0063165645, z: -0.0000000035762788}
+      rotation: {x: 0.022028094, y: -0.0000000010780736, z: 0.0000000012179098, w: 0.99975735}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_2_0"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_1_0"
+      position: {x: -1.4921397e-15, y: 0.0062234006, z: -0.000000002384186}
+      rotation: {x: 0.020975865, y: -0.0000000010273773, z: 0.0000000011603942, w: 0.99978}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_3_0"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_2_0"
+      position: {x: 1.7053025e-15, y: 0.0061419653, z: -1.7763567e-16}
+      rotation: {x: 0.019805182, y: -9.815755e-10, z: 0.0000000011054658, w: 0.99980384}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_4_0"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_3_0"
+      position: {x: 2.3092638e-16, y: 0.0060700686, z: -1.5099033e-16}
+      rotation: {x: 0.018543262, y: -9.394459e-10, z: 0.0000000010531425, w: 0.9998281}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_5_0"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_4_0"
+      position: {x: -1.7763568e-17, y: 0.0060056844, z: 0.0000000011920928}
+      rotation: {x: 0.01720318, y: -9.019716e-10, z: 0.0000000010050484, w: 0.99985206}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_6_0"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_5_0"
+      position: {x: -1.2079227e-15, y: 0.0059467047, z: 8.940696e-10}
+      rotation: {x: 0.015804533, y: -8.689199e-10, z: 9.617364e-10, w: 0.9998751}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_7_0"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_6_0"
+      position: {x: -5.506706e-16, y: 0.005891295, z: 0.0000000020116566}
+      rotation: {x: 0.9999673, y: 0.000000003403413, z: 0.0000000036024586, w: -0.008089768}
+      scale: {x: 1, y: 1, z: 1.0009329}
+    - name: "\u30B9\u30AB\u30FC\u30C8_7_0_end"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_7_0"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_0_1"
+      parentName: "\u4E0B\u534A\u8EAB"
+      position: {x: -0.00576281, y: 0.003561392, z: -0.009909744}
+      rotation: {x: -0.05338473, y: -0.21401544, z: 0.21594995, w: 0.95116407}
+      scale: {x: 1, y: 1, z: 0.9999999}
+    - name: "\u30B9\u30AB\u30FC\u30C8_1_1"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_0_1"
+      position: {x: 0.0000000011920929, y: 0.0067281495, z: -0.0000000023748725}
+      rotation: {x: 0.009447346, y: 0.022342501, z: -0.024209186, w: 0.9994126}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: "\u30B9\u30AB\u30FC\u30C8_2_1"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_1_1"
+      position: {x: 0.0000000035762786, y: 0.006554664, z: -9.49949e-10}
+      rotation: {x: 0.009761571, y: 0.022037994, z: -0.024050111, w: 0.99942017}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_3_1"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_2_1"
+      position: {x: -0.0000000011920929, y: 0.006400268, z: 0.0000000016845296}
+      rotation: {x: 0.009946142, y: 0.021701505, z: -0.023796644, w: 0.9994318}
+      scale: {x: 0.9999999, y: 1, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_4_1"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_3_1"
+      position: {x: 5.9604643e-10, y: 0.0062634787, z: -0.000000001527369}
+      rotation: {x: 0.009996614, y: 0.021345332, z: -0.02346968, w: 0.9994467}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1.0000001}
+    - name: "\u30B9\u30AB\u30FC\u30C8_5_1"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_4_1"
+      position: {x: -0.000000004172325, y: 0.0061428105, z: 4.4703483e-10}
+      rotation: {x: 0.009909562, y: 0.020974686, z: -0.02308421, w: 0.99946433}
+      scale: {x: 0.9999999, y: 0.99999994, z: 1.0000001}
+    - name: "\u30B9\u30AB\u30FC\u30C8_6_1"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_5_1"
+      position: {x: 0.0000000011920929, y: 0.0060366336, z: 1.4901161e-10}
+      rotation: {x: 0.009688194, y: 0.020600634, z: -0.022663036, w: 0.99948394}
+      scale: {x: 1, y: 0.99999994, z: 0.9999999}
+    - name: "\u30B9\u30AB\u30FC\u30C8_7_1"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_6_1"
+      position: {x: -0.0000000038743018, y: 0.005943361, z: 8.9406965e-10}
+      rotation: {x: 0.9929929, y: -0.08325997, z: -0.08325887, w: 0.0100475615}
+      scale: {x: 1.000006, y: 1.0000001, z: 1.0000001}
+    - name: "\u30B9\u30AB\u30FC\u30C8_7_1_end"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_7_1"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_0_2"
+      parentName: "\u4E0B\u534A\u8EAB"
+      position: {x: -0.010384215, y: 0.0027487692, z: -0.006689664}
+      rotation: {x: 0.07717448, y: -0.31889856, z: 0.32178122, w: 0.88814676}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_1_2"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_0_2"
+      position: {x: -0.000000004172325, y: 0.007576484, z: -0.000000005960464}
+      rotation: {x: -0.006667331, y: 0.027921798, z: -0.028245207, w: 0.9991888}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.9999999}
+    - name: "\u30B9\u30AB\u30FC\u30C8_2_2"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_1_2"
+      position: {x: 0.0000000017881393, y: 0.007247917, z: 0.0000000023841857}
+      rotation: {x: -0.006217984, y: 0.029108154, z: -0.029966546, w: 0.99910766}
+      scale: {x: 0.99999994, y: 0.99999994, z: 1.0000001}
+    - name: "\u30B9\u30AB\u30FC\u30C8_3_2"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_2_2"
+      position: {x: -0.0000000047683715, y: 0.0069487668, z: -0.0000000011920929}
+      rotation: {x: -0.0056194947, y: 0.030226378, z: -0.031644095, w: 0.99902624}
+      scale: {x: 1.0000001, y: 0.99999994, z: 1.0000001}
+    - name: "\u30B9\u30AB\u30FC\u30C8_4_2"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_3_2"
+      position: {x: -5.9604643e-10, y: 0.0066796327, z: 0.0000000047683715}
+      rotation: {x: -0.004871985, y: 0.03125327, z: -0.03323303, w: 0.99894696}
+      scale: {x: 0.9999999, y: 0.9999998, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_5_2"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_4_2"
+      position: {x: 0.000000002980232, y: 0.0064411657, z: 0}
+      rotation: {x: -0.003979511, y: 0.032151073, z: -0.03467033, w: 0.9988736}
+      scale: {x: 0.9999998, y: 0.99999994, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_6_2"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_5_2"
+      position: {x: 0.0000000032782554, y: 0.0062338565, z: 0}
+      rotation: {x: -0.0029594766, y: 0.032887336, z: -0.035895698, w: 0.9988099}
+      scale: {x: 1, y: 0.9999999, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_7_2"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_6_2"
+      position: {x: -0.0000000011920929, y: 0.006057847, z: -5.9604643e-10}
+      rotation: {x: 0.97780514, y: -0.14294225, z: -0.14294179, w: 0.0550663}
+      scale: {x: 1.0000006, y: 1.0000001, z: 1.0000001}
+    - name: "\u30B9\u30AB\u30FC\u30C8_7_2_end"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_7_2"
+      position: {x: -0, y: 0.009999995, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_0_3"
+      parentName: "\u4E0B\u534A\u8EAB"
+      position: {x: -0.0129489, y: 0.0015744759, z: -0.0020365121}
+      rotation: {x: 0.1824195, y: -0.34190267, z: 0.3449932, w: 0.8548716}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_1_3"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_0_3"
+      position: {x: 5.9604643e-10, y: 0.00820772, z: -0.0000000011920929}
+      rotation: {x: -0.014166384, y: 0.025649754, z: -0.025386238, w: 0.9992482}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_2_3"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_1_3"
+      position: {x: -0.000000001490116, y: 0.0077711684, z: 0.000000005960464}
+      rotation: {x: -0.014668769, y: 0.02768281, z: -0.02796896, w: 0.99911773}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_3_3"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_2_3"
+      position: {x: -0.000000004172325, y: 0.0073682433, z: 0}
+      rotation: {x: -0.014964929, y: 0.029789498, z: -0.030762397, w: 0.9989706}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_4_3"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_3_3"
+      position: {x: -8.9406965e-10, y: 0.0070014177, z: -0.000000011324882}
+      rotation: {x: -0.014986336, y: 0.031933747, z: -0.033720296, w: 0.9988086}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.9999998}
+    - name: "\u30B9\u30AB\u30FC\u30C8_5_3"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_4_3"
+      position: {x: 0.0000000010430813, y: 0.006673539, z: 0.000000004172325}
+      rotation: {x: -0.014643938, y: 0.034034677, z: -0.036735285, w: 0.998638}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.9999999}
+    - name: "\u30B9\u30AB\u30FC\u30C8_6_3"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_5_3"
+      position: {x: 0.0000000019371509, y: 0.0063873003, z: 0.0000000011920929}
+      rotation: {x: -0.013871115, y: 0.036007803, z: -0.039670125, w: 0.9984675}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_7_3"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_6_3"
+      position: {x: -8.9406965e-10, y: 0.0061453558, z: -0.0000000025331974}
+      rotation: {x: 0.96490335, y: -0.16904722, z: -0.16904603, w: 0.108664505}
+      scale: {x: 1.0000015, y: 1.0000004, z: 1.0000013}
+    - name: "\u30B9\u30AB\u30FC\u30C8_7_3_end"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_7_3"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_0_4"
+      parentName: "\u4E0B\u534A\u8EAB"
+      position: {x: -0.012948899, y: 0.00027112622, z: 0.003128097}
+      rotation: {x: 0.2539432, y: -0.3186787, z: 0.3215595, w: 0.85472584}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_1_4"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_0_4"
+      position: {x: 0.000000005066395, y: 0.008242867, z: -0.000000006482005}
+      rotation: {x: -0.016893895, y: 0.021892926, z: -0.022683416, w: 0.9993602}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_2_4"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_1_4"
+      position: {x: 0.000000007897615, y: 0.0078007863, z: -0.000000010505318}
+      rotation: {x: -0.018010171, y: 0.02390037, z: -0.025178127, w: 0.999235}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_3_4"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_2_4"
+      position: {x: -0.000000006407499, y: 0.007390884, z: -0.0000000028312206}
+      rotation: {x: -0.019003833, y: 0.026038792, z: -0.027951434, w: 0.99908936}
+      scale: {x: 0.9999999, y: 1, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_4_4"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_3_4"
+      position: {x: -0.000000006556511, y: 0.0070162676, z: 5.9604643e-10}
+      rotation: {x: -0.019788554, y: 0.028278144, z: -0.030975545, w: 0.9989241}
+      scale: {x: 0.99999994, y: 0.9999998, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_5_4"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_4_4"
+      position: {x: -0.000000005960464, y: 0.006680312, z: 0}
+      rotation: {x: -0.020246958, y: 0.030551676, z: -0.034167476, w: 0.99874383}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_6_4"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_5_4"
+      position: {x: 0.000000002682209, y: 0.0063865334, z: 0.0000000023841857}
+      rotation: {x: -0.020267125, y: 0.03277847, z: -0.037401292, w: 0.998557}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: "\u30B9\u30AB\u30FC\u30C8_7_4"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_6_4"
+      position: {x: 0.0000000032782554, y: 0.006138447, z: 5.9604643e-10}
+      rotation: {x: 0.96043867, y: -0.16256954, z: -0.16256927, w: 0.1571622}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: "\u30B9\u30AB\u30FC\u30C8_7_4_end"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_7_4"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_0_5"
+      parentName: "\u4E0B\u534A\u8EAB"
+      position: {x: -0.010384212, y: -0.0009031577, z: 0.007781247}
+      rotation: {x: 0.29965514, y: -0.25750855, z: 0.25983635, w: 0.881125}
+      scale: {x: 1.0000001, y: 0.99999994, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_1_5"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_0_5"
+      position: {x: -0.000000008940696, y: 0.0076826056, z: 0.000000009536743}
+      rotation: {x: -0.017625786, y: 0.017381825, z: -0.01987406, w: 0.999496}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_2_5"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_1_5"
+      position: {x: -0.0000000047683715, y: 0.0073365164, z: -0.000000016093253}
+      rotation: {x: -0.018908277, y: 0.01883094, z: -0.021680608, w: 0.9994088}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_3_5"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_2_5"
+      position: {x: -0.0000000077486035, y: 0.0070159077, z: 0.00000000834465}
+      rotation: {x: -0.020133594, y: 0.020356772, z: -0.023652349, w: 0.9993102}
+      scale: {x: 0.9999998, y: 0.99999976, z: 0.9999999}
+    - name: "\u30B9\u30AB\u30FC\u30C8_4_5"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_3_5"
+      position: {x: 0.0000000011920929, y: 0.0067231306, z: 0.0000000017881393}
+      rotation: {x: -0.02125436, y: 0.021947488, z: -0.025774313, w: 0.9992008}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_5_5"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_4_5"
+      position: {x: -0.0000000017881393, y: 0.0064608264, z: 0.0000000023841857}
+      rotation: {x: -0.022182532, y: 0.023558913, z: -0.027990425, w: 0.99908435}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_6_5"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_5_5"
+      position: {x: -5.9604643e-10, y: 0.006231645, z: -0.000000008940696}
+      rotation: {x: -0.022841614, y: 0.02514813, z: -0.030230999, w: 0.99896544}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_7_5"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_6_5"
+      position: {x: -0.0000000035762786, y: 0.006038179, z: -5.9604643e-10}
+      rotation: {x: 0.9641854, y: -0.12789182, z: -0.12789156, w: 0.1939945}
+      scale: {x: 1.0000005, y: 1.0000002, z: 1.0000014}
+    - name: "\u30B9\u30AB\u30FC\u30C8_7_5_end"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_7_5"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_0_6"
+      parentName: "\u4E0B\u534A\u8EAB"
+      position: {x: -0.005762808, y: -0.00171579, z: 0.011001328}
+      rotation: {x: 0.32526636, y: -0.15076114, z: 0.15212402, w: 0.92104894}
+      scale: {x: 1.0000001, y: 1, z: 0.9999999}
+    - name: "\u30B9\u30AB\u30FC\u30C8_1_6"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_0_6"
+      position: {x: 0.000000001490116, y: 0.006899841, z: -0.0000000031292438}
+      rotation: {x: -0.017112646, y: 0.010467337, z: -0.0133693265, w: 0.9997094}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_2_6"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_1_6"
+      position: {x: -0.0000000023841857, y: 0.0066955844, z: -0.0000000040233132}
+      rotation: {x: -0.01836533, y: 0.011111081, z: -0.014100572, w: 0.99967015}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_3_6"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_2_6"
+      position: {x: -5.9604643e-10, y: 0.006505284, z: 0.000000005066395}
+      rotation: {x: -0.019625915, y: 0.01177844, z: -0.014884713, w: 0.99962723}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_4_6"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_3_6"
+      position: {x: -0.0000000011920929, y: 0.0063304007, z: -0.000000006407499}
+      rotation: {x: -0.020872949, y: 0.01246413, z: -0.015715271, w: 0.9995809}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_5_6"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_4_6"
+      position: {x: 0.0000000017881393, y: 0.006172564, z: 0.0000000055134297}
+      rotation: {x: -0.02206608, y: 0.013156207, z: -0.016577931, w: 0.99953246}
+      scale: {x: 0.99999994, y: 0.9999999, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_6_6"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_5_6"
+      position: {x: -0.000000002980232, y: 0.006033311, z: 0.0000000011920929}
+      rotation: {x: -0.023171794, y: 0.013843112, z: -0.017454557, w: 0.9994833}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_7_6"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_6_6"
+      position: {x: -2.9802322e-10, y: 0.005914371, z: 0.0000000016391277}
+      rotation: {x: 0.97111666, y: -0.07065394, z: -0.07065392, w: 0.2166762}
+      scale: {x: 1, y: 1.0000001, z: 1.0000011}
+    - name: "\u30B9\u30AB\u30FC\u30C8_7_6_end"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_7_6"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_0_7"
+      parentName: "\u4E0B\u534A\u8EAB"
+      position: {x: -0.000000010950959, y: -0.0020058132, z: 0.012150561}
+      rotation: {x: 0.33350635, y: 0.000000026228271, z: -0.00000002646538, w: 0.94274783}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_1_7"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_0_7"
+      position: {x: -9.947598e-16, y: 0.0065189283, z: 0.000000001788139}
+      rotation: {x: -0.016468814, y: -0.0000000018597573, z: 0.000000002503364, w: 0.9998644}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_2_7"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_1_7"
+      position: {x: -9.947598e-16, y: 0.0063877087, z: -3.0198067e-16}
+      rotation: {x: -0.01773498, y: -0.0000000019492403, z: 0.0000000025871654, w: 0.99984276}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_3_7"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_2_7"
+      position: {x: 6.3948843e-16, y: 0.006263195, z: -2.753353e-16}
+      rotation: {x: -0.019033222, y: -0.000000002042281, z: 0.0000000026800413, w: 0.99981886}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: "\u30B9\u30AB\u30FC\u30C8_4_7"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_3_7"
+      position: {x: -1.2789769e-15, y: 0.006146636, z: 0.000000005960464}
+      rotation: {x: -0.020359363, y: -0.000000002138135, z: 0.0000000027805556, w: 0.99979275}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_5_7"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_4_7"
+      position: {x: 2.842171e-16, y: 0.0060394355, z: -2.1316282e-16}
+      rotation: {x: -0.02168461, y: -0.0000000022358817, z: 0.000000002888253, w: 0.99976486}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_6_7"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_5_7"
+      position: {x: -0, y: 0.005942993, z: 0.0000000023841855}
+      rotation: {x: -0.022988452, y: -0.000000002334395, z: 0.0000000030014595, w: 0.9997358}
+      scale: {x: 1, y: 0.99999994, z: 1.0000001}
+    - name: "\u30B9\u30AB\u30FC\u30C8_7_7"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_6_7"
+      position: {x: -2.1316282e-16, y: 0.0058588195, z: -1.5987211e-16}
+      rotation: {x: 0.9745162, y: 0.000000011894327, z: 0.000000011894325, w: 0.22431713}
+      scale: {x: 1, y: 1, z: 1.0000012}
+    - name: "\u30B9\u30AB\u30FC\u30C8_7_7_end"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_7_7"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_0_8"
+      parentName: "\u4E0B\u534A\u8EAB"
+      position: {x: 0.005762788, y: -0.00171579, z: 0.011001327}
+      rotation: {x: 0.32526642, y: 0.15076126, z: -0.15212412, w: 0.92104894}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_1_8"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_0_8"
+      position: {x: 0.0000000035762786, y: 0.0068998635, z: 0.000000006407499}
+      rotation: {x: -0.0171127, y: -0.010467355, z: 0.013369333, w: 0.9997094}
+      scale: {x: 1.0000001, y: 1.0000001, z: 0.9999999}
+    - name: "\u30B9\u30AB\u30FC\u30C8_2_8"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_1_8"
+      position: {x: 0.0000000038743018, y: 0.0066955867, z: -0.0000000013411044}
+      rotation: {x: -0.018365277, y: -0.011111179, z: 0.014100836, w: 0.99967015}
+      scale: {x: 1, y: 0.9999998, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_3_8"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_2_8"
+      position: {x: 0.0000000035762786, y: 0.0065052863, z: -0.0000000040233132}
+      rotation: {x: -0.019625975, y: -0.011778334, z: 0.01488443, w: 0.99962723}
+      scale: {x: 1, y: 1.0000001, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_4_8"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_3_8"
+      position: {x: -0, y: 0.0063304077, z: -0.000000003427267}
+      rotation: {x: -0.020872978, y: -0.012464192, z: 0.01571541, w: 0.9995809}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_5_8"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_4_8"
+      position: {x: -0.0000000017881393, y: 0.0061725685, z: 0.000000002980232}
+      rotation: {x: -0.022066033, y: -0.013156064, z: 0.016577719, w: 0.99953246}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_6_8"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_5_8"
+      position: {x: 0.0000000011920929, y: 0.006033332, z: -0.000000002235174}
+      rotation: {x: -0.023171779, y: -0.013843184, z: 0.017454654, w: 0.9994833}
+      scale: {x: 1, y: 0.9999999, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_7_8"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_6_8"
+      position: {x: -2.9802322e-10, y: 0.0059143677, z: 0.0000000011920929}
+      rotation: {x: 0.9711166, y: 0.070654035, z: 0.07065402, w: 0.2166763}
+      scale: {x: 1, y: 1.0000002, z: 1.0000011}
+    - name: "\u30B9\u30AB\u30FC\u30C8_7_8_end"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_7_8"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_0_9"
+      parentName: "\u4E0B\u534A\u8EAB"
+      position: {x: 0.01038419, y: -0.0009031577, z: 0.007781246}
+      rotation: {x: 0.2996552, y: 0.25750864, z: -0.25983647, w: 0.8811249}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_1_9"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_0_9"
+      position: {x: 0.00000000834465, y: 0.0076826154, z: -0.000000007152557}
+      rotation: {x: -0.017625904, y: -0.017381972, z: 0.01987427, w: 0.999496}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_2_9"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_1_9"
+      position: {x: -2.9802322e-10, y: 0.0073365164, z: -0.0000000011920929}
+      rotation: {x: -0.018908178, y: -0.018830756, z: 0.02168028, w: 0.9994088}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_3_9"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_2_9"
+      position: {x: 0.0000000047683715, y: 0.0070159077, z: 0.0000000035762786}
+      rotation: {x: -0.02013386, y: -0.020357104, z: 0.023652803, w: 0.99931014}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_4_9"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_3_9"
+      position: {x: 0.0000000023841857, y: 0.0067231217, z: -0.000000005960464}
+      rotation: {x: -0.021253953, y: -0.021947153, z: 0.025773942, w: 0.9992008}
+      scale: {x: 0.99999994, y: 0.99999994, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_5_9"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_4_9"
+      position: {x: -0.0000000023841857, y: 0.0064608185, z: 0.000000002980232}
+      rotation: {x: -0.022182873, y: -0.023558915, z: 0.027990352, w: 0.9990843}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_6_9"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_5_9"
+      position: {x: 0.000000002980232, y: 0.00623164, z: 0.0000000035762786}
+      rotation: {x: -0.02284143, y: -0.025148401, z: 0.030231407, w: 0.99896544}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_7_9"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_6_9"
+      position: {x: -0.0000000023841857, y: 0.00603819, z: -0.0000000011920929}
+      rotation: {x: 0.9641855, y: 0.12789166, z: 0.12789147, w: 0.19399454}
+      scale: {x: 1.0000002, y: 1.0000001, z: 1.000001}
+    - name: "\u30B9\u30AB\u30FC\u30C8_7_9_end"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_7_9"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_0_10"
+      parentName: "\u4E0B\u534A\u8EAB"
+      position: {x: 0.012948876, y: 0.00027112616, z: 0.0031280937}
+      rotation: {x: 0.2539432, y: 0.31867868, z: -0.3215595, w: 0.85472584}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_1_10"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_0_10"
+      position: {x: 0.0000000013411044, y: 0.008242852, z: -0.0000000043213366}
+      rotation: {x: -0.016893929, y: -0.021892957, z: 0.022683423, w: 0.9993602}
+      scale: {x: 0.9999999, y: 1, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_2_10"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_1_10"
+      position: {x: -0.000000009834766, y: 0.0078007854, z: 0.000000006854534}
+      rotation: {x: -0.01801008, y: -0.023900237, z: 0.02517796, w: 0.999235}
+      scale: {x: 1, y: 0.9999999, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_3_10"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_2_10"
+      position: {x: -0.000000002980232, y: 0.0073908935, z: 2.9802322e-10}
+      rotation: {x: -0.019003892, y: -0.026038852, z: 0.02795151, w: 0.99908936}
+      scale: {x: 0.9999998, y: 0.9999999, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_4_10"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_3_10"
+      position: {x: 0.000000007450581, y: 0.0070162592, z: 5.9604643e-10}
+      rotation: {x: -0.019788649, y: -0.028278323, z: 0.030975692, w: 0.9989241}
+      scale: {x: 0.9999999, y: 1.0000001, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_5_10"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_4_10"
+      position: {x: 0.000000009536743, y: 0.006680318, z: -0.0000000035762786}
+      rotation: {x: -0.020246623, y: -0.030551337, z: 0.034167066, w: 0.9987439}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_6_10"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_5_10"
+      position: {x: -0.000000005662441, y: 0.0063865297, z: 0}
+      rotation: {x: -0.020267226, y: -0.03277867, z: 0.03740158, w: 0.998557}
+      scale: {x: 0.9999999, y: 1.0000001, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_7_10"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_6_10"
+      position: {x: -0.0000000062584875, y: 0.006138444, z: 0.0000000011920929}
+      rotation: {x: 0.9604388, y: 0.16256955, z: 0.16256885, w: 0.15716195}
+      scale: {x: 1.0000007, y: 1.0000002, z: 1.0000011}
+    - name: "\u30B9\u30AB\u30FC\u30C8_7_10_end"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_7_10"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_0_11"
+      parentName: "\u4E0B\u534A\u8EAB"
+      position: {x: 0.012948876, y: 0.0015744759, z: -0.0020365128}
+      rotation: {x: 0.18241957, y: 0.34190264, z: -0.34499317, w: 0.85487163}
+      scale: {x: 0.9999999, y: 0.99999994, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_1_11"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_0_11"
+      position: {x: 0.000000002980232, y: 0.008207714, z: -0.000000005364418}
+      rotation: {x: -0.014166454, y: -0.025649758, z: 0.025386157, w: 0.9992482}
+      scale: {x: 0.99999994, y: 0.99999976, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_2_11"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_1_11"
+      position: {x: 0.0000000047683715, y: 0.0077711646, z: -0.0000000011920929}
+      rotation: {x: -0.014668632, y: -0.02768267, z: 0.027968949, w: 0.99911773}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: "\u30B9\u30AB\u30FC\u30C8_3_11"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_2_11"
+      position: {x: -0.0000000062584875, y: 0.0073682508, z: -0.000000005066395}
+      rotation: {x: -0.014965102, y: -0.029789703, z: 0.030762529, w: 0.9989706}
+      scale: {x: 1, y: 1.0000001, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_4_11"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_3_11"
+      position: {x: 5.9604643e-10, y: 0.007001424, z: 5.9604643e-10}
+      rotation: {x: -0.014986359, y: -0.031933643, z: 0.033720195, w: 0.9988086}
+      scale: {x: 0.99999994, y: 0.99999994, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_5_11"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_4_11"
+      position: {x: -0, y: 0.006673538, z: -5.9604643e-10}
+      rotation: {x: -0.0146437595, y: -0.03403441, z: 0.036735002, w: 0.998638}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+    - name: "\u30B9\u30AB\u30FC\u30C8_6_11"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_5_11"
+      position: {x: 0.000000005066395, y: 0.006387309, z: -2.9802322e-10}
+      rotation: {x: -0.013871172, y: -0.036008023, z: 0.039670456, w: 0.9984675}
+      scale: {x: 1.0000001, y: 0.99999994, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_7_11"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_6_11"
+      position: {x: 0.0000000010430813, y: 0.006145353, z: -5.9604643e-10}
+      rotation: {x: 0.96490324, y: 0.16904706, z: 0.16904691, w: 0.10866479}
+      scale: {x: 0.9999998, y: 1, z: 0.9999998}
+    - name: "\u30B9\u30AB\u30FC\u30C8_7_11_end"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_7_11"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_0_12"
+      parentName: "\u4E0B\u534A\u8EAB"
+      position: {x: 0.01038419, y: 0.0027487692, z: -0.0066896663}
+      rotation: {x: 0.07717448, y: 0.31889856, z: -0.32178122, w: 0.88814676}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_1_12"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_0_12"
+      position: {x: 0.000000005364418, y: 0.007576488, z: -0.00000000834465}
+      rotation: {x: -0.0066673905, y: -0.027921744, z: 0.028245129, w: 0.9991888}
+      scale: {x: 0.9999999, y: 1, z: 0.9999999}
+    - name: "\u30B9\u30AB\u30FC\u30C8_2_12"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_1_12"
+      position: {x: -0.0000000017881393, y: 0.007247933, z: 0.000000004172325}
+      rotation: {x: -0.0062179486, y: -0.029108306, z: 0.02996668, w: 0.99910766}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: "\u30B9\u30AB\u30FC\u30C8_3_12"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_2_12"
+      position: {x: -0.0000000017881393, y: 0.006948755, z: 0.0000000023841857}
+      rotation: {x: -0.005619536, y: -0.0302263, z: 0.03164399, w: 0.99902624}
+      scale: {x: 1, y: 0.9999999, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_4_12"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_3_12"
+      position: {x: 0.0000000017881393, y: 0.0066796164, z: 0.0000000011920929}
+      rotation: {x: -0.004871845, y: -0.03125325, z: 0.03323311, w: 0.99894696}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_5_12"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_4_12"
+      position: {x: 0.0000000011920929, y: 0.006441164, z: 0}
+      rotation: {x: -0.0039795055, y: -0.032150917, z: 0.034670137, w: 0.9988736}
+      scale: {x: 0.9999999, y: 0.9999999, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_6_12"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_5_12"
+      position: {x: -0.0000000020861626, y: 0.006233861, z: 0}
+      rotation: {x: -0.0029596107, y: -0.032887727, z: 0.035896067, w: 0.9988099}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_7_12"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_6_12"
+      position: {x: -0.0000000011920929, y: 0.0060578487, z: -0.0000000023841857}
+      rotation: {x: 0.97780526, y: 0.1429422, z: 0.14294092, w: 0.05506611}
+      scale: {x: 1.0000026, y: 1.0000004, z: 1.000001}
+    - name: "\u30B9\u30AB\u30FC\u30C8_7_12_end"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_7_12"
+      position: {x: -0, y: 0.009999995, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_0_13"
+      parentName: "\u4E0B\u534A\u8EAB"
+      position: {x: 0.0057627866, y: 0.003561392, z: -0.009909744}
+      rotation: {x: -0.05338468, y: 0.21401553, z: -0.21595004, w: 0.95116407}
+      scale: {x: 1, y: 1.0000001, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_1_13"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_0_13"
+      position: {x: 0.0000000047683715, y: 0.006728132, z: -0.0000000046100466}
+      rotation: {x: 0.00944733, y: -0.022342505, z: 0.024209185, w: 0.9994126}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: "\u30B9\u30AB\u30FC\u30C8_2_13"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_1_13"
+      position: {x: 0.000000002980232, y: 0.0065546855, z: 0.0000000026635825}
+      rotation: {x: 0.009761601, y: -0.022038467, z: 0.024050497, w: 0.9994201}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_3_13"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_2_13"
+      position: {x: -0.0000000035762786, y: 0.0064002965, z: 0.0000000017136335}
+      rotation: {x: 0.0099460175, y: -0.02170097, z: 0.023796152, w: 0.9994318}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_4_13"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_3_13"
+      position: {x: 0.0000000011920929, y: 0.0062634996, z: 0.0000000012665987}
+      rotation: {x: 0.009996796, y: -0.02134534, z: 0.023469722, w: 0.9994467}
+      scale: {x: 0.99999994, y: 0.9999999, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_5_13"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_4_13"
+      position: {x: -8.9406965e-10, y: 0.006142817, z: -0.0000000023841857}
+      rotation: {x: 0.00990946, y: -0.020974746, z: 0.0230842, w: 0.9994644}
+      scale: {x: 0.9999999, y: 1, z: 1}
+    - name: "\u30B9\u30AB\u30FC\u30C8_6_13"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_5_13"
+      position: {x: 2.9802322e-10, y: 0.006036626, z: -2.9802322e-10}
+      rotation: {x: 0.009688097, y: -0.020600632, z: 0.022663018, w: 0.99948394}
+      scale: {x: 1, y: 0.9999998, z: 0.9999998}
+    - name: "\u30B9\u30AB\u30FC\u30C8_7_13"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_6_13"
+      position: {x: 5.9604643e-10, y: 0.005943354, z: -0.0000000017881393}
+      rotation: {x: 0.9929929, y: 0.08326014, z: 0.083258644, w: 0.010047446}
+      scale: {x: 1.0000088, y: 1.0000002, z: 1.0000005}
+    - name: "\u30B9\u30AB\u30FC\u30C8_7_13_end"
+      parentName: "\u30B9\u30AB\u30FC\u30C8_7_13"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8170\u30AD\u30E3\u30F3\u30BB\u30EB.L"
+      parentName: "\u4E0B\u534A\u8EAB"
+      position: {x: -0.008203939, y: 0.012177891, z: 0.0029158283}
+      rotation: {x: 0.9999899, y: -2.7297184e-23, z: -1.2488964e-21, w: 0.0044907937}
+      scale: {x: 1, y: 1, z: 1.003895}
+    - name: "_shadow_\u8DB3D.L"
+      parentName: "\u8170\u30AD\u30E3\u30F3\u30BB\u30EB.L"
+      position: {x: 5.9604643e-10, y: 0.0000000031083254, z: -2.7727737e-11}
+      rotation: {x: -0.00020415439, y: -0.00028454163, z: 0.0000060631096, w: 0.99999994}
+      scale: {x: 0.99998665, y: 0.999995, z: 0.99820554}
+    - name: "_shadow_\u8DB3D.L_end"
+      parentName: "_shadow_\u8DB3D.L"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8DB3.L"
+      parentName: "\u8170\u30AD\u30E3\u30F3\u30BB\u30EB.L"
+      position: {x: 5.9604643e-10, y: 0.0000000031083254, z: -2.7727737e-11}
+      rotation: {x: 0.9999627, y: 0.00071216805, z: 0.0009671268, w: 0.008551706}
+      scale: {x: 0.9999794, y: 0.9999987, z: 0.9970262}
+    - name: "_dummy_\u8DB3D.L"
+      parentName: "\u8DB3.L"
+      position: {x: -8.768984e-10, y: -0.0000000020186417, z: 1.7229468e-10}
+      rotation: {x: 0.9999647, y: 0.0007061929, z: 0.00068286655, w: -0.008347135}
+      scale: {x: 1.0000085, y: 0.9999998, z: 1.001178}
+    - name: "_dummy_\u8DB3D.L_end"
+      parentName: "_dummy_\u8DB3D.L"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "_shadow_\u3072\u3056D.L"
+      parentName: "\u8DB3.L"
+      position: {x: -0.0000000013696262, y: 0.04551742, z: -7.21775e-11}
+      rotation: {x: 0.9999625, y: 0.0007119938, z: -0.00006492374, w: -0.008627697}
+      scale: {x: 1.0008327, y: 0.9980414, z: 1.0020111}
+    - name: "_shadow_\u3072\u3056D.L_end"
+      parentName: "_shadow_\u3072\u3056D.L"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u3072\u3056.L"
+      parentName: "\u8DB3.L"
+      position: {x: -0.0000000013696262, y: 0.045517426, z: 2.3283064e-12}
+      rotation: {x: 0.009959632, y: -0.006301646, z: 0.0065284423, w: 0.9999093}
+      scale: {x: 1.0000024, y: 0.9980413, z: 1.0019618}
+    - name: "_dummy_\u3072\u3056D.L"
+      parentName: "\u3072\u3056.L"
+      position: {x: -2.188608e-10, y: -0.000000003504101, z: -2.7008354e-10}
+      rotation: {x: 0.999962, y: -0.005870275, z: -0.006317103, w: 0.0013271637}
+      scale: {x: 1.0008339, y: 1.0000001, z: 1.0000454}
+    - name: "_dummy_\u3072\u3056D.L_end"
+      parentName: "_dummy_\u3072\u3056D.L"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "_shadow_\u8DB3\u9996D.L"
+      parentName: "\u3072\u3056.L"
+      position: {x: 1.2572854e-10, y: 0.045431584, z: -6.0070304e-10}
+      rotation: {x: 0.9999647, y: -0.006070795, z: -0.0056342864, w: -0.0014093197}
+      scale: {x: 0.9999872, y: 0.9952987, z: 1.0046675}
+    - name: "_shadow_\u8DB3\u9996D.L_end"
+      parentName: "_shadow_\u8DB3\u9996D.L"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8DB3\u9996.L"
+      parentName: "\u3072\u3056.L"
+      position: {x: 1.2572854e-10, y: 0.045431584, z: -6.0070304e-10}
+      rotation: {x: -0.41852486, y: 0.0076667457, z: -0.003126835, w: 0.90816766}
+      scale: {x: 0.9999872, y: 0.99982536, z: 1.0001622}
+    - name: "_dummy_\u8DB3\u9996D.L"
+      parentName: "\u8DB3\u9996.L"
+      position: {x: 5.3740223e-10, y: 3.3760442e-10, z: 3.3760442e-11}
+      rotation: {x: 0.9076079, y: -0.000004218027, z: -0.000009260764, w: -0.41981885}
+      scale: {x: 1, y: 1.0000001, z: 1.0000004}
+    - name: "_dummy_\u8DB3\u9996D.L_end"
+      parentName: "_dummy_\u8DB3\u9996D.L"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u3064\u307E\u5148.L"
+      parentName: "\u8DB3\u9996.L"
+      position: {x: 7.772178e-10, y: 0.02429624, z: 0.000000001420849}
+      rotation: {x: 0.9076079, y: -0.000004218019, z: -0.000009260772, w: -0.41981885}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: "\u3064\u307E\u5148.L_end"
+      parentName: "\u3064\u307E\u5148.L"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8DB3D.L"
+      parentName: "\u8170\u30AD\u30E3\u30F3\u30BB\u30EB.L"
+      position: {x: 5.9604643e-10, y: 0.0000000031083254, z: -2.7727737e-11}
+      rotation: {x: -0.00026655282, y: -0.00044655998, z: 0.0000072719463, w: 0.9999999}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: "\u3072\u3056D.L"
+      parentName: "\u8DB3D.L"
+      position: {x: 0.00006421143, y: -0.045511056, z: 0.0007595655}
+      rotation: {x: 0.00030969994, y: -0.00057208864, z: -0.00001007482, w: 0.9999998}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8DB3\u9996D.L"
+      parentName: "\u3072\u3056D.L"
+      position: {x: -0.00053380075, y: -0.0454283, z: -0.00011778165}
+      rotation: {x: 0.0032116466, y: 0.0005393267, z: 0.00015502884, w: 0.9999947}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8DB3\u5148EX.L"
+      parentName: "\u8DB3\u9996D.L"
+      position: {x: 8.6773067e-10, y: -0.013874058, z: 0.009087573}
+      rotation: {x: -0.357559, y: 0.6110257, z: 0.6095341, w: -0.35674554}
+      scale: {x: 1, y: 1.0000002, z: 1}
+    - name: "\u8DB3\u5148EX.L_end"
+      parentName: "\u8DB3\u5148EX.L"
+      position: {x: -0, y: 0.010199998, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8170\u30AD\u30E3\u30F3\u30BB\u30EB.R"
+      parentName: "\u4E0B\u534A\u8EAB"
+      position: {x: 0.008203939, y: 0.012177891, z: 0.0029158283}
+      rotation: {x: 0.9999899, y: -2.7297184e-23, z: -1.2488964e-21, w: 0.0044907937}
+      scale: {x: 1, y: 1, z: 1.003895}
+    - name: "_shadow_\u8DB3D.R"
+      parentName: "\u8170\u30AD\u30E3\u30F3\u30BB\u30EB.R"
+      position: {x: -5.9604643e-10, y: 0.0000000031083254, z: -2.7727706e-11}
+      rotation: {x: -0.00020414975, y: 0.00028453866, z: -0.0000060631182, w: 0.99999994}
+      scale: {x: 0.99998665, y: 0.999995, z: 0.99820554}
+    - name: "_shadow_\u8DB3D.R_end"
+      parentName: "_shadow_\u8DB3D.R"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8DB3.R"
+      parentName: "\u8170\u30AD\u30E3\u30F3\u30BB\u30EB.R"
+      position: {x: -5.9604643e-10, y: 0.0000000031083254, z: -2.7727706e-11}
+      rotation: {x: 0.9999627, y: -0.0007121682, z: -0.00096712384, w: 0.008551586}
+      scale: {x: 0.9999794, y: 0.9999987, z: 0.9970262}
+    - name: "_dummy_\u8DB3D.R"
+      parentName: "\u8DB3.R"
+      position: {x: 8.9523383e-10, y: -0.0000000020477455, z: 7.334165e-11}
+      rotation: {x: 0.9999647, y: -0.0007061929, z: -0.0006828665, w: -0.008347135}
+      scale: {x: 1.0000085, y: 0.9999998, z: 1.001178}
+    - name: "_dummy_\u8DB3D.R_end"
+      parentName: "_dummy_\u8DB3D.R"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "_shadow_\u3072\u3056D.R"
+      parentName: "\u8DB3.R"
+      position: {x: 0.0000000013929093, y: 0.045517426, z: 5.2386893e-11}
+      rotation: {x: 0.9999625, y: -0.00071212347, z: 0.000067804736, w: -0.008627695}
+      scale: {x: 1.0008073, y: 0.9980414, z: 1.0020096}
+    - name: "_shadow_\u3072\u3056D.R_end"
+      parentName: "_shadow_\u3072\u3056D.R"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u3072\u3056.R"
+      parentName: "\u8DB3.R"
+      position: {x: 0.0000000013929093, y: 0.045517426, z: 5.2386893e-11}
+      rotation: {x: 0.00995962, y: 0.006301606, z: -0.006528403, w: 0.9999093}
+      scale: {x: 1.0000024, y: 0.9980413, z: 1.0019618}
+    - name: "_dummy_\u3072\u3056D.R"
+      parentName: "\u3072\u3056.R"
+      position: {x: -3.72529e-10, y: 6.495975e-10, z: -1.11758706e-10}
+      rotation: {x: 0.9999619, y: 0.0058701634, z: 0.0063199396, w: 0.0013271477}
+      scale: {x: 1.0008085, y: 1.0000001, z: 1.000044}
+    - name: "_dummy_\u3072\u3056D.R_end"
+      parentName: "_dummy_\u3072\u3056D.R"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "_shadow_\u8DB3\u9996D.R"
+      parentName: "\u3072\u3056.R"
+      position: {x: -0.0000000013131648, y: 0.045431584, z: -6.0070304e-10}
+      rotation: {x: 0.9999647, y: 0.0060707456, z: 0.005634262, w: -0.0014093192}
+      scale: {x: 0.99998707, y: 0.99529856, z: 1.0046676}
+    - name: "_shadow_\u8DB3\u9996D.R_end"
+      parentName: "_shadow_\u8DB3\u9996D.R"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8DB3\u9996.R"
+      parentName: "\u3072\u3056.R"
+      position: {x: -0.0000000013131648, y: 0.045431584, z: -6.0070304e-10}
+      rotation: {x: -0.4185247, y: -0.007666549, z: 0.0031266501, w: 0.90816766}
+      scale: {x: 0.99998707, y: 0.9998254, z: 1.0001622}
+    - name: "_dummy_\u8DB3\u9996D.R"
+      parentName: "\u8DB3\u9996.R"
+      position: {x: -1.13941495e-10, y: 6.618211e-10, z: 5.529728e-10}
+      rotation: {x: 0.9076079, y: 0.000004368849, z: 0.000009413455, w: -0.41981885}
+      scale: {x: 1, y: 1, z: 1.0000002}
+    - name: "_dummy_\u8DB3\u9996D.R_end"
+      parentName: "_dummy_\u8DB3\u9996D.R"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u3064\u307E\u5148.R"
+      parentName: "\u8DB3\u9996.R"
+      position: {x: 1.6501872e-10, y: 0.02429624, z: -1.5075784e-10}
+      rotation: {x: 0.9076079, y: 0.0000043688465, z: 0.000009413446, w: -0.41981885}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: "\u3064\u307E\u5148.R_end"
+      parentName: "\u3064\u307E\u5148.R"
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8DB3D.R"
+      parentName: "\u8170\u30AD\u30E3\u30F3\u30BB\u30EB.R"
+      position: {x: -5.9604643e-10, y: 0.0000000031083254, z: -2.7727706e-11}
+      rotation: {x: -0.00026655287, y: 0.00044655995, z: -0.000007152737, w: 0.9999999}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: "\u3072\u3056D.R"
+      parentName: "\u8DB3D.R"
+      position: {x: -0.00006421146, y: -0.045511056, z: 0.0007595655}
+      rotation: {x: 0.0003096997, y: 0.00057781074, z: 0.000010311468, w: 0.9999998}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8DB3\u9996D.R"
+      parentName: "\u3072\u3056D.R"
+      position: {x: 0.0005337976, y: -0.045428302, z: -0.00011778182}
+      rotation: {x: 0.0032116456, y: -0.0005450492, z: -0.00015512966, w: 0.9999947}
+      scale: {x: 1.0000001, y: 1, z: 1.0000001}
+    - name: "\u8DB3\u5148EX.R"
+      parentName: "\u8DB3\u9996D.R"
+      position: {x: 0.0000000029253715, y: -0.013874058, z: 0.009087573}
+      rotation: {x: 0.357559, y: 0.6110257, z: 0.6095341, w: 0.35674554}
+      scale: {x: 1, y: 1.0000002, z: 1}
+    - name: "\u8DB3\u5148EX.R_end"
+      parentName: "\u8DB3\u5148EX.R"
+      position: {x: -0, y: 0.010199998, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8DB3IK\u89AA.L"
+      parentName: "\u5168\u3066\u306E\u89AA"
+      position: {x: -0.008673527, y: 0, z: 0}
+      rotation: {x: 0.019693248, y: 0.000000046831165, z: 0.000000046831165, w: 0.99980605}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: "\u8DB3\uFF29\uFF2B.L"
+      parentName: "\u8DB3IK\u89AA.L"
+      position: {x: -2.7539898e-10, y: 0.01947872, z: -8.316576e-11}
+      rotation: {x: -0.7207946, y: -9.590222e-12, z: -0.000000066229276, w: 0.6931487}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u3064\u307E\u5148\uFF29\uFF2B.L"
+      parentName: "\u8DB3\uFF29\uFF2B.L"
+      position: {x: 0.0000000017881394, y: -0.01844858, z: -0.015666645}
+      rotation: {x: -0.7056847, y: -2.5190662e-15, z: 2.5089639e-15, w: 0.70852596}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: "\u3064\u307E\u5148\uFF29\uFF2B.L_end"
+      parentName: "\u3064\u307E\u5148\uFF29\uFF2B.L"
+      position: {x: -0, y: 0.00743495, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u8DB3IK\u89AA.R"
+      parentName: "\u5168\u3066\u306E\u89AA"
+      position: {x: 0.008673527, y: 0, z: 0}
+      rotation: {x: 0.019693248, y: 0.000000046831165, z: 0.000000046831165, w: 0.99980605}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: "\u8DB3\uFF29\uFF2B.R"
+      parentName: "\u8DB3IK\u89AA.R"
+      position: {x: -2.7539898e-10, y: 0.01947872, z: -2.1485781e-10}
+      rotation: {x: -0.7207946, y: -9.590222e-12, z: -0.000000066229276, w: 0.6931487}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u3064\u307E\u5148\uFF29\uFF2B.R"
+      parentName: "\u8DB3\uFF29\uFF2B.R"
+      position: {x: 0.0000000017881394, y: -0.01844858, z: -0.015666645}
+      rotation: {x: -0.7056847, y: -2.5190662e-15, z: 2.5089639e-15, w: 0.70852596}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: "\u3064\u307E\u5148\uFF29\uFF2B.R_end"
+      parentName: "\u3064\u307E\u5148\uFF29\uFF2B.R"
+      position: {x: -0, y: 0.00743495, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "\u535A\u4E3D\u7075\u68A6_mesh"
+      parentName: lingmeng_01(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 3
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

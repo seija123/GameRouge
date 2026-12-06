@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: SpikeShield
+  m_Controller: {fileID: 9100000, guid: 36569e33b4398a743933f13f2f5f9390, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: -4791504522942941401, guid: d25f64fa56c82b84fbe8e62d60162aeb, type: 3}
+    m_OverrideClip: {fileID: -7551964380084998518, guid: 3c3d53e64329b664f9328383558397cb, type: 3}
+  - m_OriginalClip: {fileID: 2084305374003690623, guid: 3c3d53e64329b664f9328383558397cb, type: 3}
+    m_OverrideClip: {fileID: 2084305374003690623, guid: 3c3d53e64329b664f9328383558397cb, type: 3}
+  - m_OriginalClip: {fileID: 4723146814002874508, guid: 3c3d53e64329b664f9328383558397cb, type: 3}
+    m_OverrideClip: {fileID: 2084305374003690623, guid: 3c3d53e64329b664f9328383558397cb, type: 3}
