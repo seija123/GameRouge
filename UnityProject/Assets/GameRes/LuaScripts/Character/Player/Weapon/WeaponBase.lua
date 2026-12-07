@@ -124,8 +124,11 @@ function WeaponBase:LoadAndInstantiateWeaponPrefab()
         return
     end
     --加载武器模型。
-    local weaponPrefab = CS.ResManager.Instance:SyncLoadAssetForXLua(self.weaponPrefabPath)
-    self.weaponModel = CS.UnityEngine.GameObject.Instantiate(weaponPrefab)
+    if self.weaponModelLoader ~= nil then
+        self.weaponModelLoader:Release()
+    end
+    self.weaponModelLoader = CS.ResManager.Instance:LoadAsset(self.weaponPrefabPath)
+    self.weaponModel = CS.UnityEngine.GameObject.Instantiate(self.weaponModelLoader.Asset)
     --设置相应挂点。
     local weaponBindNode = GetPlayerBindNode(self.player, self.bindingPlayerNodeName)
     self.weaponModel.transform.parent = weaponBindNode.transform
@@ -217,6 +220,10 @@ function WeaponBase:Dispose()
         CS.UnityEngine.GameObject.Destroy(self.weaponModel)
     end
     self.weaponModel = nil
+    if self.weaponModelLoader ~= nil then
+        self.weaponModelLoader:Release()
+        self.weaponModelLoader = nil
+    end
     self.player.characterAnimationController.onInvokeAnimationEvent:Remove(self.animationEventID)
 end
 

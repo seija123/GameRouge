@@ -29,22 +29,30 @@ function uiMgr:OpenUI(uiLuaPath)
     local ui = uiClass()
     self.allUI[uiLuaPath] = ui
 
-    local OnUIResLoaded = function(uiObj)
-        --uiObj = CS.UnityEngine.GameObject.Instantiate(uiObj)
-        uiObj.transform:SetParent(self.layers[ui.layer])
-
-        ui.root = uiObj
-        ui.root.transform.anchorMax = CS.UnityEngine.Vector2.one;
-        ui.root.transform.anchoredPosition = CS.UnityEngine.Vector2.zero;
-        ui.root.transform.sizeDelta = CS.UnityEngine.Vector2.zero;
-        ui.root.transform.localScale = CS.UnityEngine.Vector3.one
-        ui.root.transform.localPosition = CS.UnityEngine.Vector2.zero;
-        
-        ui.onUILoaded:Invoke()
+    --UI prefab 的 loader 交给 ui 持有，CloseUI 时释放。
+    --这里保持同步加载：调用方拿到返回值后会直接用 ui.root。
+    local loader = CS.ResManager.Instance:LoadAsset(ui.uiPath)
+    ui.rootLoader = loader
+    if CS.LuaUtils.IsNull(loader.Asset) then
+        CS.UnityEngine.Debug.LogError("[uiMgr:OpenUI] load ui prefab failed: " .. tostring(ui.uiPath))
+        self.allUI[uiLuaPath] = nil
+        ui:ReleaseRes()
+        return nil
     end
-    --因为都已经使用pc了，这样的加载资源方式好像不太合适，一般还是整两个，一个同步加载，一个异步加载。。。
-    CS.ResManager.Instance:LoadAssetForXLua(ui.uiPath, OnUIResLoaded)
 
+    local uiObj = CS.UnityEngine.GameObject.Instantiate(loader.Asset)
+    uiObj.transform:SetParent(self.uiRoot.transform)
+    local canvas = UnityUtils.CreateOrGetComponent(uiObj, typeof(CS.UnityEngine.Canvas));
+    canvas.worldCamera = Main.GloalGameObjectManager.UICamera:GetComponent(typeof(CS.UnityEngine.Camera));
+
+    ui.root = uiObj;
+    ui.root.transform.anchorMax = CS.UnityEngine.Vector2.one;
+    ui.root.transform.anchoredPosition = CS.UnityEngine.Vector2.zero;
+    ui.root.transform.sizeDelta = CS.UnityEngine.Vector2.zero;
+    ui.root.transform.localScale = CS.UnityEngine.Vector3.one
+    ui.root.transform.localPosition = CS.UnityEngine.Vector2.zero;
+
+    ui.onUILoaded:Invoke()
     return ui
 end
 
@@ -61,7 +69,9 @@ function uiMgr:CloseUI(uiLuaPath)
     if ui.root and not CS.LuaUtils.IsNull(ui.root) then
         CS.UnityEngine.GameObject.Destroy(ui.root)
     end
-    
+    --root 销毁后再释放这个 UI 持有的资源（prefab、图标等）
+    ui:ReleaseRes()
+
     self.allUI[uiLuaPath] = nil
 end
 

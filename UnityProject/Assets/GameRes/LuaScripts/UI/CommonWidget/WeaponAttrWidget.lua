@@ -1,4 +1,7 @@
-local ctor = function(self, widegt, weaponConfig)
+--res: 所属 UI 的 ResHolder，图标等资源跟随 UI 释放
+local ctor = function(self, widegt, weaponConfig, res)
+    assert(res ~= nil, "WeaponAttrWidget: need a ResHolder (pass the owner ui.res)")
+    self.res = res
     self.scrollViewContentTrans = widegt.transform
     self.weaponConfig = weaponConfig
     self.weaponAttrWidegtList = {}
@@ -15,8 +18,8 @@ local showAttrList = {
     {["attrNameText"] = "暴击伤害: ", ["languageId"] = 10, ["attrName"] = "criticalDamageFactor", ["iconPath"] = "Assets/GameRes/UI/Common/Character/criticalDamage.png"},
 }
 
-local SetWeaponAttrItemWidget = function (widegt, spritePath, textContent)
-    widegt:Find("attr_Image").gameObject:GetComponent("Image").sprite = CS.ResManager.Instance:LoadSprite(spritePath)
+local SetWeaponAttrItemWidget = function (res, widegt, spritePath, textContent)
+    widegt:Find("attr_Image").gameObject:GetComponent("Image").sprite = res:LoadSprite(spritePath)
     widegt:Find("Text").gameObject:GetComponent("Text").text = textContent
 end
 
@@ -42,7 +45,7 @@ function WeaponAttrWidget:UpdateWeaponPanel(weaponConfig)
             table.insert(self.weaponAttrWidegtList, attrWidegt)
         end
 
-        SetWeaponAttrItemWidget(attrWidegt, value["iconPath"], Main.localizationMgr:GetLocalizationText(value["languageId"]).. ": " .. tostring(weaponConfig[value["attrName"]]))
+        SetWeaponAttrItemWidget(self.res, attrWidegt, value["iconPath"], Main.localizationMgr:GetLocalizationText(value["languageId"]).. ": " .. tostring(weaponConfig[value["attrName"]]))
         attrWidegt:SetParent(scrollViewContentTrans)
         attrWidegt.transform.localScale = CS.UnityEngine.Vector3.one
         attrWidegt.gameObject:SetActive(true)
@@ -62,7 +65,7 @@ function WeaponAttrWidget:UpdateWeaponPanel(weaponConfig)
             table.insert(self.weaponAttrWidegtList, attrWidegt)
         end
 
-        SetWeaponAttrItemWidget(attrWidegt, PlayerAttributeUtils.allAttrIconPath[name], PlayerAttributeUtils:GetLocalizationText(name) .. Main.localizationMgr:GetLocalizationText(26) .. ": " .. tostring(value))
+        SetWeaponAttrItemWidget(self.res, attrWidegt, PlayerAttributeUtils.allAttrIconPath[name], PlayerAttributeUtils:GetLocalizationText(name) .. Main.localizationMgr:GetLocalizationText(26) .. ": " .. tostring(value))
         attrWidegt:SetParent(scrollViewContentTrans)
         attrWidegt.transform.localScale = CS.UnityEngine.Vector3.one
         attrWidegt.gameObject:SetActive(true)

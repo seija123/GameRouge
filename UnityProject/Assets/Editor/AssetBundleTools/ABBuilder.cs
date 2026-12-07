@@ -122,6 +122,22 @@ public class ABBuilder : EditorWindow
         }
     }
 
+    const string SimulateMenu = "ABTools/Simulate AssetBundle In Editor";
+
+    //勾上后 Editor 里 ResManager 也走 StreamingAssets 下的 bundle（需要先 Build + CopyToStreamingAsset）。
+    [MenuItem(SimulateMenu)]
+    private static void ToggleSimulateAssetBundle()
+    {
+        ResManager.SimulateAssetBundleInEditor = !ResManager.SimulateAssetBundleInEditor;
+    }
+
+    [MenuItem(SimulateMenu, true)]
+    private static bool ToggleSimulateAssetBundleValidate()
+    {
+        Menu.SetChecked(SimulateMenu, ResManager.SimulateAssetBundleInEditor);
+        return true;
+    }
+
     [MenuItem("ABTools/CopyToStreamingAsset")]
     private static void CopyToStreamingAsset()
     {

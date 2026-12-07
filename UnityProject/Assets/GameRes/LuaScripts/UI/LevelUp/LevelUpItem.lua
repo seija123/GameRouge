@@ -1,6 +1,9 @@
 local UITools = require("Tools.UITools")
 
-local ctor = function(self, uiWidget)
+--res: 所属 UI 的 ResHolder，图标等资源跟随 UI 释放
+local ctor = function(self, uiWidget, res)
+    assert(res ~= nil, "LevelUpItem: need a ResHolder (pass the owner ui.res)")
+    self.res = res
     self.uiWidget = uiWidget
     self.configData = nil
     self.tier = 1
@@ -25,9 +28,9 @@ function LevelUpItem:InitData(configData, tier, onSelected)
     local iconPath = configData["icon"]
     local nameText = Main.localizationMgr:GetLocalizationText(configData["localizationId"]) --configData["name"]
     self.tier = tier
-    self.attrIcon.sprite = CS.ResManager.Instance:LoadSprite(iconPath)
+    self.attrIcon.sprite = self.res:LoadSprite(iconPath)
     self.attrName.text = nameText .. " " .. tostring(configData["level".. tostring(tier) .. "Val"])
-    self.attrTierBg.sprite = CS.ResManager.Instance:LoadSprite(UITools.GetLevelFrameImagePath(tier))
+    self.attrTierBg.sprite = self.res:LoadSprite(UITools.GetLevelFrameImagePath(tier))
     self.onSelected = onSelected
 end
 

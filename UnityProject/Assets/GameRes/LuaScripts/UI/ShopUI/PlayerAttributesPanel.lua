@@ -1,6 +1,9 @@
 require("Character.Player.PlayerAttributeUtils")
 
-local ctor = function (self, widget)
+--res: 所属 UI 的 ResHolder，图标等资源跟随 UI 释放
+local ctor = function (self, widget, res)
+    assert(res ~= nil, "PlayerAttributesPanel: need a ResHolder (pass the owner ui.res)")
+    self.res = res
     self.widget = widget
     self.allPlayerAttrWidegtList = {}
     self.allAttrTitles = {}
@@ -87,7 +90,7 @@ function PlayerAttributesPanel:UpdatePlayerState()
 
             local iconPath = PlayerAttributeUtils.allAttrIconPath[value]
             if iconPath ~= "" then
-                attrWidget.transform:GetChild(0).gameObject:GetComponent("Image").sprite = CS.ResManager.Instance:LoadSprite(PlayerAttributeUtils.allAttrIconPath[value])
+                attrWidget.transform:GetChild(0).gameObject:GetComponent("Image").sprite = self.res:LoadSprite(PlayerAttributeUtils.allAttrIconPath[value])
                 attrWidget.transform:GetChild(0).gameObject:SetActive(true)
             else
                 attrWidget.transform:GetChild(0).gameObject:SetActive(false)

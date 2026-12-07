@@ -42,7 +42,7 @@ function UI_SelectHero:InitSelectLevel(levelConfig)
             end
         end)
         btn.transform:Find("Text").gameObject:GetComponent("Text").text = Main.localizationMgr:GetLocalizationText(value["localizationId"]) --value["sceneName"]
-        btn:GetComponent("Image").sprite = CS.ResManager.Instance:LoadSprite(value["buttonIcon"] or "Assets/GameRes/UI/Common/image/itemQualityFrame1.png")
+        btn:GetComponent("Image").sprite = self:LoadSprite(value["buttonIcon"] or "Assets/GameRes/UI/Common/image/itemQualityFrame1.png")
         if index ~= 1 then
             btn.transform:Find("lock").gameObject:SetActive(true)
             btn:GetComponent("Button").enabled = false

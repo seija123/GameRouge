@@ -61,12 +61,21 @@ function CharacterAnimationController:EndAttack()
 end
 
 function CharacterAnimationController:ChangeAnimatorController(path)
-    local animatorOverrideController = CS.ResManager.Instance:SyncLoadAssetForXLua(path);
-    self.animator.runtimeAnimatorController = animatorOverrideController;
+    local loader = CS.ResManager.Instance:LoadAsset(path)
+    self.animator.runtimeAnimatorController = loader.Asset
+    --旧的 controller 不再使用了，释放掉
+    if self.animatorControllerLoader ~= nil then
+        self.animatorControllerLoader:Release()
+    end
+    self.animatorControllerLoader = loader
 end
 
 function CharacterAnimationController:Dispose()
     self.onInvokeAnimationEvent = nil
+    if self.animatorControllerLoader ~= nil then
+        self.animatorControllerLoader:Release()
+        self.animatorControllerLoader = nil
+    end
 end
 
 return CharacterAnimationController

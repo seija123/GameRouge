@@ -34,11 +34,10 @@ public static class PanelManager
         }
 
         T panel = uiRoot.gameObject.AddComponent<T>();
-        panel.OnInit();
-        panel.Init(param);
-
         panel.onUILoaded = OnUILoaded;
         panels.Add(name, panel);
+        panel.OnInit();
+        panel.Init(param);
         return panel;
     }
 

@@ -6,6 +6,16 @@ using UnityEngine.UI;
 
 public class TestAnimation : MonoBehaviour
 {
+    private AssetLoader<Sprite> spriteLoader;
+
+    private void OnDestroy()
+    {
+        if (spriteLoader != null)
+        {
+            spriteLoader.Release();
+        }
+    }
+
     public void Awake()
     {
         Debug.Log("AwakeAwakeAwakeAwake"); //GetComponent<Animation>().Play();
@@ -13,8 +23,8 @@ public class TestAnimation : MonoBehaviour
 
     private void Start()
     {
-        Sprite s = ResManager.Instance.LoadSprite("Assets/GameRes/UI/Common/image/itemQualityFrame1.png");
-        Debug.Log(s);
+        spriteLoader = ResManager.Instance.LoadSprite("Assets/GameRes/UI/Common/image/itemQualityFrame1.png");
+        Debug.Log(spriteLoader.TAsset);
         //this.GetComponent<Image>().sprite = s; 
         transform.GetChild(0).GetComponent<Text>().text = "hehehe1";
         GetComponent<Animation>().Play();

@@ -128,13 +128,14 @@ function Bullet_Cannon:Explosion()
     self.isExploded = true
     --播放爆炸特效
     
-    local explosionEffect = ExplosionEffectPool:GetObj(self.explosionEffectPrefabPath) --CS.UnityEngine.GameObject.Instantiate(explosionEffectPrefab)
+    --特效实例和加载它的 loader 一起进出对象池
+    local explosionEffect, explosionLoader = ExplosionEffectPool:GetObj(self.explosionEffectPrefabPath)
     
     if explosionEffect ~= nil and not CS.LuaUtils.IsNull(explosionEffect) then
         explosionEffect:SetActive(true)
     else
-        local explosionEffectPrefab = CS.ResManager.Instance:SyncLoadAssetForXLua(self.explosionEffectPrefabPath)
-        explosionEffect = CS.UnityEngine.GameObject.Instantiate(explosionEffectPrefab)
+        explosionLoader = CS.ResManager.Instance:LoadAsset(self.explosionEffectPrefabPath)
+        explosionEffect = CS.UnityEngine.GameObject.Instantiate(explosionLoader.Asset)
     end
     
     explosionEffect.transform.position = self.bind.transform.position
@@ -151,11 +152,14 @@ function Bullet_Cannon:Explosion()
     --销毁特效
     Main.timerManager:AddTimer(self, function()
         if CS.LuaUtils.IsNull(explosionEffect) then
+            if explosionLoader ~= nil then
+                explosionLoader:Release()
+            end
             return
         end
         --CS.UnityEngine.GameObject.Destroy(explosionEffect)
         explosionEffect:SetActive(false)
-        ExplosionEffectPool:RecycleObj(self.explosionEffectPrefabPath, explosionEffect)
+        ExplosionEffectPool:RecycleObj(self.explosionEffectPrefabPath, explosionEffect, explosionLoader)
     end, 1)
 end
 

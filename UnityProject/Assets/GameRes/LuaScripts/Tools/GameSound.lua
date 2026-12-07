@@ -12,6 +12,8 @@ local ctor = function (self)
     end
     self.index = 1
     self.allSoundComponents = {}
+    --音效常驻：按路径缓存 loader，GameSound 跟随整个游戏生命周期
+    self.soundLoaders = {}
 
     self:InitData()
     self:LoadData()
@@ -19,8 +21,24 @@ end
 
 local GameSound = Class(ctor)
 
+function GameSound:GetClip(soundPath)
+    local loader = self.soundLoaders[soundPath]
+    if loader == nil then
+        loader = CS.ResManager.Instance:LoadAsset(soundPath)
+        self.soundLoaders[soundPath] = loader
+    end
+    return loader.Asset
+end
+
+function GameSound:ReleaseAllClips()
+    for _, loader in pairs(self.soundLoaders) do
+        loader:Release()
+    end
+    self.soundLoaders = {}
+end
+
 function GameSound:PlaySound(soundPath)
-    local soundClip = CS.ResManager.Instance:SyncLoadAssetForXLua(soundPath);
+    local soundClip = self:GetClip(soundPath);
     self.allSoundComp[self.index].clip = soundClip;
     self.allSoundComp[self.index]:Play()
     self.allSoundComp[self.index].volume = self.soundVolume
@@ -31,7 +49,7 @@ function GameSound:PlaySound(soundPath)
 end
 
 function GameSound:PlayBGM(soundPath)
-    self.BGMGameObj.clip = CS.ResManager.Instance:SyncLoadAssetForXLua(soundPath);
+    self.BGMGameObj.clip = self:GetClip(soundPath);
     self.BGMGameObj:Play()
 end
 

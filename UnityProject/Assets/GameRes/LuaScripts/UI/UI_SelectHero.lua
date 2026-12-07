@@ -55,7 +55,7 @@ function UI_SelectHero:InitCharacters(charactersConfig)
         local nameText = UITools.FindChildOrChildComponent(widget, "nameBase/name_Text", "Text")
         nameText.text = Main.localizationMgr:GetLocalizationText(v["localizationId"])
         local headImage = UITools.FindChildOrChildComponent(widget, "head_Image", "RawImage")
-        headImage.texture = CS.ResManager.Instance:SyncLoadAssetForXLua(v["UIHeadImage"]);
+        headImage.texture = self:LoadAsset(v["UIHeadImage"]);
         
         widget:GetComponent("Button").onClick:AddListener(function()
             self:ChangeCurrentHero(k)
@@ -71,7 +71,7 @@ end
 --}
 --
 --local SetWeaponAttrItemWidget = function (widegt, spritePath, textContent)
---    widegt:Find("attr_Image").gameObject:GetComponent("Image").sprite = CS.ResManager.Instance:LoadSprite(spritePath)
+--    widegt:Find("attr_Image").gameObject:GetComponent("Image").sprite = self:LoadSprite(spritePath)
 --    widegt:Find("Text").gameObject:GetComponent("Text").text = textContent
 --end
 
@@ -80,10 +80,10 @@ function UI_SelectHero:UpdateWeaponPanel(weaponConfigId)
     local weaponConfig = require("LuaGameConfig.weapon_data")[tonumber(mainId)][tonumber(subId)]
 
     self:GetWidget("Weapon/weapon_Text", "Text").text = Main.localizationMgr:GetLocalizationText(weaponConfig["localizationId"])
-    self:GetWidget("Weapon/weaponFrame/weapon_Image", "Image").sprite = CS.ResManager.Instance:LoadSprite(weaponConfig["icon"])
+    self:GetWidget("Weapon/weaponFrame/weapon_Image", "Image").sprite = self:LoadSprite(weaponConfig["icon"])
 
     if self.weaponAttrWidegt == nil then
-        self.weaponAttrWidegt = WeaponScrollView(self:GetWidget("Weapon/Scroll View/Viewport/Content"), weaponConfig)
+        self.weaponAttrWidegt = WeaponScrollView(self:GetWidget("Weapon/Scroll View/Viewport/Content"), weaponConfig, self.res)
     end
     self.weaponAttrWidegt:UpdateWeaponPanel(weaponConfig)
 
@@ -94,7 +94,7 @@ function UI_SelectHero:UpdateWeaponPanel(weaponConfigId)
     ----SetWeaponAttrItemWidget(weaponAttrWidegt, "Assets/GameRes/UI/Common/Character/atk.png", "基础伤害: " .. tostring(weaponConfig["BaseDamage"]))
 ----
     ----local atkSpeedWidegt = CS.UnityEngine.GameObject.Instantiate(weaponAttrWidegt)
-    ----SetWeaponAttrItemWidget(atkSpeedWidegt, CS.ResManager.Instance:LoadSprite("Assets/GameRes/UI/Common/Character/atkSpeed.png"), "攻击速度: " .. tostring(weaponConfig["AttackSpeed"]))
+    ----SetWeaponAttrItemWidget(atkSpeedWidegt, self:LoadSprite("Assets/GameRes/UI/Common/Character/atkSpeed.png"), "攻击速度: " .. tostring(weaponConfig["AttackSpeed"]))
     --for key, value in ipairs(self.weaponAttrWidegtList) do
     --    value.gameObject:SetActive(false)
     --end
@@ -163,7 +163,7 @@ function UI_SelectHero:ChangeHeroAttr(heroConfig)
                 table.insert(self.allPlayerAttrWidegtList, widget)
             end
             widget.transform:Find("AttrNameText").gameObject:GetComponent("Text").text = PlayerAttributeUtils:GetLocalizationText(value) .. ": " .. tostring(heroConfig[value])
-            widget.transform:Find("attrIcon").gameObject:GetComponent("Image").sprite = CS.ResManager.Instance:LoadSprite(PlayerAttributeUtils.allAttrIconPath[value])
+            widget.transform:Find("attrIcon").gameObject:GetComponent("Image").sprite = self:LoadSprite(PlayerAttributeUtils.allAttrIconPath[value])
             widget:SetActive(true)
         end
     end
@@ -181,7 +181,7 @@ function UI_SelectHero:ChangeCurrentHero(heroConfigID)
     self.heroConfigID = heroConfigID
     local heroConfig = require("LuaGameConfig.player_character_data")[heroConfigID]
     local headImagePath = heroConfig["UIHeadImage"]
-    self.heroImage.texture = CS.ResManager.Instance:SyncLoadAssetForXLua(headImagePath)
+    self.heroImage.texture = self:LoadAsset(headImagePath)
 
     self:UpdateWeaponPanel(require("LuaGameConfig.player_character_data")[heroConfigID]["WeaponID"])
     self:ChangeHeroAttr(heroConfig)

@@ -17,7 +17,7 @@ function LevelUpUIMMain:OnInit()
 
     for i = 0, levelUpItemListNode.childCount - 1 do
         local attrItem = levelUpItemListNode:GetChild(i)
-        table.insert(self.allAttrItems, LevelUpItem(attrItem))
+        table.insert(self.allAttrItems, LevelUpItem(attrItem, self.res))
     end
 
     local refreshBtn = self:GetWidget("Refresh_Button", "Button")
@@ -28,7 +28,7 @@ function LevelUpUIMMain:OnInit()
         self.onClickRefresh:Invoke()
     end)
 
-    self.playerAttrPanel = PlayerAttrPanel(self:GetWidget("PlayerState_ScrollView"))
+    self.playerAttrPanel = PlayerAttrPanel(self:GetWidget("PlayerState_ScrollView"), self.res)
     self.playerAttrPanel:InitPlayerState()
 end
 

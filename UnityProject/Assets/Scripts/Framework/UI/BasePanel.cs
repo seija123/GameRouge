@@ -15,13 +15,24 @@ public class BasePanel : MonoBehaviour
 
     protected Dictionary<string, GameObject> uiNodes = new Dictionary<string, GameObject>();
 
+    //UI prefab 的 loader，面板销毁时释放。
+    private AssetLoader<GameObject> uiLoader;
 
     public void Init(params object[] param)
     {
-        ResManager.Instance.LoadAsset<GameObject>(path, (uiObj) => { OnUILoaded(uiObj, param); });
+        if (uiLoader != null)
+        {
+            uiLoader.Release();
+        }
+        uiLoader = ResManager.Instance.LoadAssetAsync<GameObject>(path, (loader) => { OnUILoaded(loader.Asset, param); });
     }
 
     private void OnUILoaded(UnityEngine.Object uiObJ, params object[] param) {
+        if (uiObJ == null)
+        {
+            Debug.LogError("[BasePanel] load ui failed: " + path);
+            return;
+        }
         skin = Instantiate(uiObJ as GameObject);
         GetAllUINodes(skin, "");
         OnShow(param);
@@ -35,19 +46,28 @@ public class BasePanel : MonoBehaviour
             uiNodes.Add(nodeName, node);
             //Debug.Log(nodeName);
         }
-        
+
 
         for (int i = 0; i < node.transform.childCount; i++)
         {
             GetAllUINodes(node.transform.GetChild(i).gameObject, nodeName);
         }
-        
-    
+
+
     }
 
     public void Close(){
         string uiName = this.GetType().ToString();
         PanelManager.Close(uiName);
+    }
+
+    private void OnDestroy()
+    {
+        if (uiLoader != null)
+        {
+            uiLoader.Release();
+            uiLoader = null;
+        }
     }
 
     public virtual void OnInit()

@@ -50,10 +50,10 @@ function TreasureBox:SetProductWidget(productData)
     self.itemConfig = productData
     self.nameText.text = Main.localizationMgr:GetLocalizationText(productData["localizationId"])--productData["name"]
     self.typeText.text = Main.localizationMgr:GetLocalizationText(78)--"道具"
-    self.itemImage.sprite = CS.ResManager.Instance:LoadSprite(productData['icon'])
-    self.itemFrame.sprite = CS.ResManager.Instance:LoadSprite(UITools.GetLevelFrameImagePath(productData["grade"]));
+    self.itemImage.sprite = self:LoadSprite(productData['icon'])
+    self.itemFrame.sprite = self:LoadSprite(UITools.GetLevelFrameImagePath(productData["grade"]));
     if self.itemAttrsAndDescWidget == nil then
-        self.itemAttrsAndDescWidget = ItemAttrAndDescWidget(self:GetWidget("Product1/Scroll View"), productData)
+        self.itemAttrsAndDescWidget = ItemAttrAndDescWidget(self:GetWidget("Product1/Scroll View"), productData, self.res)
     else
         self.itemAttrsAndDescWidget:SetItem(productData)
     end

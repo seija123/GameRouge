@@ -34,11 +34,12 @@ end
 function MonsterSpawner:PlayMonsterWarningEffect(position)
     --local monsterWarningPrefab = CS.ResManager.Instance:SyncLoadAssetForXLua("Assets/GameRes/Character/Common/MonsterWarning.prefab")
     --local monsterWarning = CS.UnityEngine.GameObject.Instantiate(monsterWarningPrefab)
-    local monsterWarning = self.monsterWarningEffectPool:GetObj("Assets/GameRes/Character/Common/MonsterWarning.prefab")
+    --特效实例和加载它的 loader 一起进出对象池
+    local monsterWarning, warningLoader = self.monsterWarningEffectPool:GetObj("Assets/GameRes/Character/Common/MonsterWarning.prefab")
 
     if monsterWarning == nil or CS.LuaUtils.IsNull(monsterWarning) then
-        local monsterWarningPrefab = CS.ResManager.Instance:SyncLoadAssetForXLua("Assets/GameRes/Character/Common/MonsterWarning.prefab")
-        monsterWarning = CS.UnityEngine.GameObject.Instantiate(monsterWarningPrefab)
+        warningLoader = CS.ResManager.Instance:LoadAsset("Assets/GameRes/Character/Common/MonsterWarning.prefab")
+        monsterWarning = CS.UnityEngine.GameObject.Instantiate(warningLoader.Asset)
     else
         monsterWarning:SetActive(true)
     end
@@ -53,10 +54,13 @@ function MonsterSpawner:PlayMonsterWarningEffect(position)
     Main.timerManager:AddTimer(nil, function()
         --CS.UnityEngine.GameObject.Destroy(monsterWarning);
         if CS.LuaUtils.IsNull(monsterWarning) then
+            if warningLoader ~= nil then
+                warningLoader:Release()
+            end
             return
         end
         monsterWarning:SetActive(false)
-        self.monsterWarningEffectPool:RecycleObj("Assets/GameRes/Character/Common/MonsterWarning.prefab", monsterWarning)
+        self.monsterWarningEffectPool:RecycleObj("Assets/GameRes/Character/Common/MonsterWarning.prefab", monsterWarning, warningLoader)
     end, 1.3)
     
 end

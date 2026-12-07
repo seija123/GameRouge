@@ -2,16 +2,16 @@ local UntiyGameObjectCachePool = require("Tools.CachePool")
 local cachePool = UntiyGameObjectCachePool(500)
 local UntiyGameObjectLoader = {}
 
+--加载 prefab 并实例化，把 lua 对象绑到实例上。
+--每个实例自己持有一个 prefab 的 AssetLoader（luaObj.resLoader），销毁时随对象进池 / 释放。
 function UntiyGameObjectLoader:LoadGameObjectAndBindLuaObj(assetPath, class, initData)
     local luaObj = class()
     luaObj.assetPath = assetPath
     if luaObj.OnInitData then
         luaObj:OnInitData(initData)
     end
-    
-    local OnUIResLoaded = function(gameObject)
-        --gameObject = CS.UnityEngine.GameObject.Instantiate(gameObject)
 
+    local OnUIResLoaded = function(gameObject)
         local bindLuaObjComp = gameObject:GetComponent(typeof(CS.BindLuaObj))
         if bindLuaObjComp == nil then
             bindLuaObjComp = gameObject:AddComponent(typeof(CS.BindLuaObj))
@@ -23,13 +23,20 @@ function UntiyGameObjectLoader:LoadGameObjectAndBindLuaObj(assetPath, class, ini
         end
     end
 
-    local uObj = cachePool:GetObj(assetPath)
+    local uObj, loader = cachePool:GetObj(assetPath)
     if uObj == nil then
-        uObj = CS.ResManager.Instance:LoadAssetForXLua(assetPath, OnUIResLoaded)
+        loader = CS.ResManager.Instance:LoadAsset(assetPath)
+        if CS.LuaUtils.IsNull(loader.Asset) then
+            loader:Release()
+            error("[UntiyGameObjectLoader] load prefab failed: " .. tostring(assetPath))
+            return luaObj
+        end
+        uObj = CS.UnityEngine.GameObject.Instantiate(loader.Asset)
     else
         uObj:SetActive(true)
-        OnUIResLoaded(uObj)
     end
+    luaObj.resLoader = loader
+    OnUIResLoaded(uObj)
 
     return luaObj
 end
@@ -51,7 +58,9 @@ function UntiyGameObjectLoader:Destroy_BindingLuaGameObject(luaGameObject)
             luaGameObject:OnDestroyed()
         end
         --print("UntiyGameObjectLoader:Destroy_BindingLuaGameObject: " .. luaGameObject.bind.name)
-        cachePool:RecycleObj(luaGameObject.assetPath, luaGameObject.bind)
+        --loader 跟着对象一起进池，池满 / 清池时由池子释放
+        cachePool:RecycleObj(luaGameObject.assetPath, luaGameObject.bind, luaGameObject.resLoader)
+        luaGameObject.resLoader = nil
         --CS.UnityEngine.GameObject.Destroy(luaGameObject.bind)
     end
 

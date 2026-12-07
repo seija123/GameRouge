@@ -15,6 +15,9 @@ public class LuaMgr : UnitySingleton<LuaMgr>
 
     private bool IsLoadedLuaMain = false;
 
+    //打包模式下加载过的 lua 脚本资源，常驻到 LuaMgr 销毁。
+    private readonly List<AssetLoader> luaScriptLoaders = new List<AssetLoader>();
+
     public bool IsInited { 
         get { return IsLoadedLuaMain; }
     }
@@ -59,7 +62,6 @@ public class LuaMgr : UnitySingleton<LuaMgr>
 
         string luaPath = luaScriptsFolder + filePath + ".lua";
         Debug.Log("load lua file " + luaPath);
-        StreamReader sr = new StreamReader(luaPath);
         FileStream fileStream = File.OpenRead(luaPath);
         byte[] bytes = new byte[fileStream.Length];
         fileStream.Read(bytes, 0, (int)fileStream.Length);
@@ -71,8 +73,16 @@ public class LuaMgr : UnitySingleton<LuaMgr>
         string luaPath = luaScriptsFolder + filePath + ".lua.txt";
         Debug.Log("load lua file " + luaPath);
 
-        var luaText = ResManager.Instance.LoadAsset<TextAsset>(luaScriptsFolder + filePath + ".lua.txt");
-        return luaText.bytes;
+        //lua 脚本常驻：loader 一直持有，LuaMgr 销毁时统一释放，避免脚本 bundle 被反复加载卸载。
+        var loader = ResManager.Instance.LoadAsset<TextAsset>(luaPath);
+        if (loader.TAsset == null)
+        {
+            loader.Release();
+            Debug.LogError("load lua file failed: " + luaPath);
+            return null;
+        }
+        luaScriptLoaders.Add(loader);
+        return loader.TAsset.bytes;
 #endif
 
     }
@@ -146,6 +156,15 @@ public class LuaMgr : UnitySingleton<LuaMgr>
             ExcuteLuaLanguage("Main:FixedUpdate()");
         }
         
+    }
+
+    private void OnDestroy()
+    {
+        for (int i = 0; i < luaScriptLoaders.Count; i++)
+        {
+            luaScriptLoaders[i].Release();
+        }
+        luaScriptLoaders.Clear();
     }
 
     private void OnApplicationQuit()

@@ -5,7 +5,10 @@ local LuaDelegate = require("Tools.LuaDelegate")
 local WeaponScrollView = require("UI.CommonWidget.WeaponAttrWidget")
 local LinkNodeScrollView = require("UI.CommonWidget.LinkActionAttrAndDescWidget")
 
-local function ctor(self, uiPanel)
+--res: 所属 UI 的 ResHolder，传给子 widget，图标等资源跟随 UI 释放
+local function ctor(self, uiPanel, res)
+    assert(res ~= nil, "PlayerWeaponAndLinkNodePanels: need a ResHolder (pass the owner ui.res)")
+    self.res = res
     self.panel = uiPanel
 
     self.weaponDescScrollView = nil--WeaponScrollView()
@@ -16,7 +19,7 @@ local function ctor(self, uiPanel)
         self.weaponAndLinkActionNodeDescPanel.gameObject:SetActive(false)
     end)
 
-    self.weaponNode = WeaponNodeWidget(UITools.FindChildOrChildComponent(self.panel, "Weapon"))
+    self.weaponNode = WeaponNodeWidget(UITools.FindChildOrChildComponent(self.panel, "Weapon"), self.res)
     self.weaponNode.widget:GetComponent("Button").onClick:AddListener(function()
         self:OnOpenWeaponDesc()
     end)
@@ -29,15 +32,15 @@ local function ctor(self, uiPanel)
     local onClickLinkNodeDelegate = LuaDelegate(self, self.OnOpenLinkNodeDesc)
 
     local linkNodeUINode1 = UITools.FindChildOrChildComponent(self.panel, "CurrentPlayerLinkNodes/Node1")
-    self.linkNode1 = LinkNodeWidget(linkNodeUINode1, 1)
+    self.linkNode1 = LinkNodeWidget(linkNodeUINode1, 1, self.res)
     self.linkNode1.onDragEnd = luaDelegate
     self.linkNode1.onClick = onClickLinkNodeDelegate
     local linkNodeUINode2 = UITools.FindChildOrChildComponent(self.panel, "CurrentPlayerLinkNodes/Node2")
-    self.linkNode2 = LinkNodeWidget(linkNodeUINode2, 2)
+    self.linkNode2 = LinkNodeWidget(linkNodeUINode2, 2, self.res)
     self.linkNode2.onDragEnd = luaDelegate
     self.linkNode2.onClick = onClickLinkNodeDelegate
     local linkNodeUINode3 = UITools.FindChildOrChildComponent(self.panel, "CurrentPlayerLinkNodes/Node3")
-    self.linkNode3 = LinkNodeWidget(linkNodeUINode3, 3)
+    self.linkNode3 = LinkNodeWidget(linkNodeUINode3, 3, self.res)
     self.linkNode3.onDragEnd = luaDelegate
     self.linkNode3.onClick = onClickLinkNodeDelegate
 
@@ -137,7 +140,7 @@ function PlayerWeaponAndLinkNodePanels:OnOpenWeaponDesc()
     self.weaponAndLinkActionNodeDescPanel:Find("Name"):GetComponent("Text").text = Main.localizationMgr:GetLocalizationText(playerWeapon.configData["localizationId"] )--playerWeapon.configData["name"]
     --self.weaponAndLinkActionNodeDescPanel:Find("Desc"):GetComponent("Text").text = playerWeapon.configData["name"]
     if self.weaponDescScrollView == nil then
-        self.weaponDescScrollView = WeaponScrollView(self.weaponAndLinkActionNodeDescPanel:Find("Weapon_Scroll View/Viewport/Content"), playerWeapon.configData)
+        self.weaponDescScrollView = WeaponScrollView(self.weaponAndLinkActionNodeDescPanel:Find("Weapon_Scroll View/Viewport/Content"), playerWeapon.configData, self.res)
     end
     self.weaponAndLinkActionNodeDescPanel:Find("Weapon_Scroll View").gameObject:SetActive(true)
     self.weaponAndLinkActionNodeDescPanel:Find("LinkNode_Scroll View").gameObject:SetActive(false)

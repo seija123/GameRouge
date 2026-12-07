@@ -62,8 +62,8 @@ function LinkAction_Defense:GetShiledEffect()
     if self.shieldEffect ~= nil then
         return self.shieldEffect
     end
-    local shieldEffectPrefab = CS.ResManager.Instance:SyncLoadAssetForXLua("Assets/GameRes/Character/Effect/shield/shield 1.prefab")
-    self.shieldEffect = CS.UnityEngine.GameObject.Instantiate(shieldEffectPrefab)
+    self.shieldEffectLoader = CS.ResManager.Instance:LoadAsset("Assets/GameRes/Character/Effect/shield/shield 1.prefab")
+    self.shieldEffect = CS.UnityEngine.GameObject.Instantiate(self.shieldEffectLoader.Asset)
     self.shieldEffect.transform:SetParent(GetPlayer().bind.transform)
     self.shieldEffect.transform.localPosition = CS.UnityEngine.Vector3(0, 1, 0)
     self.shieldEffect:SetActive(false)
@@ -75,6 +75,10 @@ function LinkAction_Defense:Dispose()
     Main.gameEventManager:RemoveListener("OnLevelEnd", self.onLevelEndListenerId)
     if self.shieldEffect and not CS.LuaUtils.IsNull(self.shieldEffect) then
         CS.UnityEngine.GameObject.Destroy(self.shieldEffect)
+    end
+    if self.shieldEffectLoader ~= nil then
+        self.shieldEffectLoader:Release()
+        self.shieldEffectLoader = nil
     end
     
 end

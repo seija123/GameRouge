@@ -5,7 +5,10 @@ local ItemScrollView = require("UI.CommonWidget.ItemAttrAndDescWidget")
 local LinkNodeScrollView = require("UI.CommonWidget.LinkActionAttrAndDescWidget")
 
 
-local function ctor(self, index, uiWidget)
+--res: 所属 UI 的 ResHolder，图标等资源跟随 UI 释放
+local function ctor(self, index, uiWidget, res)
+    assert(res ~= nil, "ProductWidget: need a ResHolder (pass the owner ui.res)")
+    self.res = res
     self.index = index
     self.uiWidget = uiWidget.gameObject
     self.nameText = self.uiWidget.transform:Find("name"):GetComponent("Text")
@@ -89,9 +92,9 @@ end
 
 function ProductWidget:GetSprite(data, productType)
     if productType == "linkNode" then
-        return CS.ResManager.Instance:LoadSpriteFromAtlas(AllAtlasPath.LinkNode, data['icon'])
+        return self.res:LoadSpriteFromAtlas(AllAtlasPath.LinkNode, data['icon'])
     end
-    return CS.ResManager.Instance:LoadSprite(data['icon'])
+    return self.res:LoadSprite(data['icon'])
 end
 
 function ProductWidget:UpdateDesc(configData, productType)
@@ -100,7 +103,7 @@ function ProductWidget:UpdateDesc(configData, productType)
         self.uiWidget.transform:Find("LinkNode_Scroll View").gameObject:SetActive(false)
         self.uiWidget.transform:Find("Weapon_Scroll View").gameObject:SetActive(false)
         if self.itemAttrScrollView == nil then
-            self.itemAttrScrollView = ItemScrollView(self.uiWidget.transform:Find("Item_Scroll View"), configData)
+            self.itemAttrScrollView = ItemScrollView(self.uiWidget.transform:Find("Item_Scroll View"), configData, self.res)
         end
         self.uiWidget.transform:Find("Item_Scroll View").gameObject:SetActive(true)
         self.itemAttrScrollView:SetItem(configData)
@@ -118,7 +121,7 @@ function ProductWidget:UpdateDesc(configData, productType)
         self.uiWidget.transform:Find("LinkNode_Scroll View").gameObject:SetActive(false)
         self.uiWidget.transform:Find("Item_Scroll View").gameObject:SetActive(false)
         if self.weaponAtrrScrollView == nil then
-            self.weaponAtrrScrollView = WeaponScrollView(self.uiWidget.transform:Find("Weapon_Scroll View/Viewport/Content"), configData)
+            self.weaponAtrrScrollView = WeaponScrollView(self.uiWidget.transform:Find("Weapon_Scroll View/Viewport/Content"), configData, self.res)
         end
         self.weaponAtrrScrollView:UpdateWeaponPanel(configData)
         self.uiWidget.transform:Find("Weapon_Scroll View").gameObject:SetActive(true)
@@ -146,7 +149,7 @@ function ProductWidget:GetLevel()
 end
 
 function ProductWidget:SetLevelFrame(level)
-    self.levelFrame.sprite = CS.ResManager.Instance:LoadSprite(UITools.GetLevelFrameImagePath(level));
+    self.levelFrame.sprite = self.res:LoadSprite(UITools.GetLevelFrameImagePath(level));
 end
 
 function ProductWidget:SetLock(islock)

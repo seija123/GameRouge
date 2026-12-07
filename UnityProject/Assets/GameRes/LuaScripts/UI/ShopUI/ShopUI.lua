@@ -49,11 +49,11 @@ function ShopUI:OnInit()
     self.coinText.text = player.goldNum
     player.onGoldNumChanged:Add(self, self.OnPlayerGoldNumChanged)
 
-    self.playerWeaponAndLinkNodePanel = PlayerWeaponAndLinkNodePanel(self:GetWidget("WeaponAndLinkNodesPanel"))
+    self.playerWeaponAndLinkNodePanel = PlayerWeaponAndLinkNodePanel(self:GetWidget("WeaponAndLinkNodesPanel"), self.res)
 
     self:InitAllProductNodes()
-    self.playerAttrPanel = PlayerAttrPanel(self:GetWidget("PlayerState_ScrollView"))
-    self.playerItemsPanel = PlayerItemsPanel(self:GetWidget("Items_ScrollView"))
+    self.playerAttrPanel = PlayerAttrPanel(self:GetWidget("PlayerState_ScrollView"), self.res)
+    self.playerItemsPanel = PlayerItemsPanel(self:GetWidget("Items_ScrollView"), self.res)
 end
 
 function ShopUI:InitAllProductNodes()
@@ -61,7 +61,7 @@ function ShopUI:InitAllProductNodes()
     local productPanel = self:GetWidget("Products")
     for i = 0, 3 do
         local productWidget = productPanel.transform:GetChild(i)
-        local productLuaWidget = ProductWidgetClass(i, productWidget)
+        local productLuaWidget = ProductWidgetClass(i, productWidget, self.res)
         table.insert(self.productNodes, productLuaWidget)
         productLuaWidget.onPurchased = LuaDelegate(self, self.OnPurchaseShopItem)
     end

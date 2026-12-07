@@ -97,3 +97,5 @@ end
 AllAtlasPath = {
     LinkNode = "Assets/GameRes/UI/Common/Atlas/SkillAtlas.spriteatlas"
 }
+
+UnityUtils = require("Tools.UnityUtils");

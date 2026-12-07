@@ -1,6 +1,9 @@
 local itemAttributes_data = require("LuaGameConfig.itemAttributes_data")
 
-local ctor = function (self, widegt, itemConfig)
+--res: 所属 UI 的 ResHolder，图标等资源跟随 UI 释放
+local ctor = function (self, widegt, itemConfig, res)
+    assert(res ~= nil, "ItemAttrAndDescWidget: need a ResHolder (pass the owner ui.res)")
+    self.res = res
     self.widegt = widegt
     self.itemConfig = itemConfig
     self.contentWidget = self.widegt.transform:Find("Viewport/Content")
@@ -38,7 +41,7 @@ function ItemAttrAndDescWidget:SetItem(itemConfig)
 
             local iconPath = PlayerAttributeUtils.allAttrIconPath[value["attrName"]]
             if iconPath ~= "" and iconPath ~= nil then
-                widget.transform:Find("attr_Image").gameObject:GetComponent("Image").sprite = CS.ResManager.Instance:LoadSprite(iconPath)
+                widget.transform:Find("attr_Image").gameObject:GetComponent("Image").sprite = self.res:LoadSprite(iconPath)
                 widget.transform:Find("attr_Image").gameObject:SetActive(true)
             else
                 widget.transform:Find("attr_Image").gameObject:SetActive(false)

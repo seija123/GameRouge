@@ -1,6 +1,9 @@
 local UITools = require("Tools.UITools")
 
-local function ctor(self, widget, index)
+--res: 所属 UI 的 ResHolder，图标等资源跟随 UI 释放
+local function ctor(self, widget, index, res)
+    assert(res ~= nil, "LinkNodeWidget: need a ResHolder (pass the owner ui.res)")
+    self.res = res
     self.index = index
     self.widget = widget
     self.position = self.widget.transform.position
@@ -52,15 +55,15 @@ function LinkNodeWidget:UpdateNode(linkNode)
     self.linkNode = linkNode
     self.draggableComp.enabled = true
     self.iconImage.enabled = true
-    self.iconImage.sprite = CS.ResManager.Instance:LoadSpriteFromAtlas(AllAtlasPath.LinkNode, linkNode.configData["icon"])
-    self.frameImage.sprite = CS.ResManager.Instance:LoadSprite(UITools.GetLevelFrameImagePath(linkNode.tier))
+    self.iconImage.sprite = self.res:LoadSpriteFromAtlas(AllAtlasPath.LinkNode, linkNode.configData["icon"])
+    self.frameImage.sprite = self.res:LoadSprite(UITools.GetLevelFrameImagePath(linkNode.tier))
     self.isEmpty = false
 end
 
 function LinkNodeWidget:SetEmpty()
     self.draggableComp.enabled = false
     self.iconImage.enabled = false
-    self.frameImage.sprite = CS.ResManager.Instance:LoadSprite(UITools.GetLevelFrameImagePath(1))
+    self.frameImage.sprite = self.res:LoadSprite(UITools.GetLevelFrameImagePath(1))
     self.isEmpty = true
 end
 

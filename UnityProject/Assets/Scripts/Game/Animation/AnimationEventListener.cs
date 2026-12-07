@@ -10,6 +10,29 @@ public class AnimationEventListener : MonoBehaviour
     LuaTable luaObjCaller;
     LuaFunction luaFunc;
 
+    //动画事件里按路径加载过的资源（音效、特效 prefab），组件销毁时统一释放。
+    readonly Dictionary<string, AssetLoader> loaders = new Dictionary<string, AssetLoader>();
+
+    T LoadCached<T>(string path) where T : UnityEngine.Object
+    {
+        AssetLoader loader;
+        if (!loaders.TryGetValue(path, out loader))
+        {
+            loader = ResManager.Instance.LoadAsset<T>(path);
+            loaders[path] = loader;
+        }
+        return loader.Asset as T;
+    }
+
+    void OnDestroy()
+    {
+        foreach (var pair in loaders)
+        {
+            pair.Value.Release();
+        }
+        loaders.Clear();
+    }
+
     public void SetAnimationEventCallBack(LuaTable luaTable, LuaFunction action)
     {
         luaObjCaller = luaTable;
@@ -30,7 +53,7 @@ public class AnimationEventListener : MonoBehaviour
 
     public void PlaySoundByPath(string path)
     {
-        AudioClip ac = ResManager.Instance.LoadAsset<AudioClip>(path);
+        AudioClip ac = LoadCached<AudioClip>(path);
         AudioSource audioSource = GetComponent<AudioSource>();
         if (audioSource == null)
         {
@@ -81,7 +104,7 @@ public class AnimationEventListener : MonoBehaviour
         string[] posStrs = posStr.Split(',');
         Vector3 pos = new Vector3(float.Parse(posStrs[0]), float.Parse(posStrs[1]), float.Parse(posStrs[2]));
         float time = float.Parse(strs[2]);
-        var prefab = ResManager.Instance.LoadAsset<GameObject>(path);
+        var prefab = LoadCached<GameObject>(path);
         if (prefab == null)
         {
             Debug.LogWarning("[AnimationEventListener][PlayEffectByString] obj is not Prefab!!! effectData: " + effectData);

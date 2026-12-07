@@ -23,12 +23,12 @@ function GameEnd:OnInit()
         Main.gameModeManger:ChangeGameMode("Gameing", GetGamingMode().levelConfigData)
     end)
 
-    self.weaponPanel = WeaponPanel(self:GetWidget("WeaponAndLinkNodesPanel"))
+    self.weaponPanel = WeaponPanel(self:GetWidget("WeaponAndLinkNodesPanel"), self.res)
     self.weaponPanel:InitOnlyForShow()
 
-    self.itemPanel = ItemPanel(self:GetWidget("Items_ScrollView"))
+    self.itemPanel = ItemPanel(self:GetWidget("Items_ScrollView"), self.res)
     self.itemPanel:Update()
-    self.attrPanel = PlayerAttr(self:GetWidget("PlayerState_ScrollView"))
+    self.attrPanel = PlayerAttr(self:GetWidget("PlayerState_ScrollView"), self.res)
 end
 
 
@@ -45,7 +45,7 @@ end
 
 function GameEnd:SetPlayerIcon()
     local playerConfig = GetPlayer().playerCharacterData
-    self:GetWidget("Character/PlayerHeadWidget/head_Image").gameObject:GetComponent("RawImage").texture = CS.ResManager.Instance:SyncLoadAssetForXLua(playerConfig["UIHeadImage"])
+    self:GetWidget("Character/PlayerHeadWidget/head_Image").gameObject:GetComponent("RawImage").texture = self:LoadAsset(playerConfig["UIHeadImage"])
     self:GetWidget("Character/PlayerHeadWidget/nameBase/name_Text").gameObject:GetComponent("Text").text = Main.localizationMgr:GetLocalizationText(playerConfig["localizationId"])--playerConfig["name"]
 end
 

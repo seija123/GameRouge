@@ -26,13 +26,15 @@ Main = Main or {
     gameSound = nil,
     gameAchievement = GameAchievement(),
     ui_Setting = nil,
-    localizationMgr = LocalizationManager;
+    localizationMgr = LocalizationManager,
+    GloalGameObjectManager = require("GlobalGameObjectManager")
 }
 
 function Main:Start()
     print("Game Start!!!")
     self.gameSound = GameSound()
     self.localizationMgr:Init()
+    self.GloalGameObjectManager:Init();
     self.uiMgr:Init()
     self.gameModeManger = require("GameMode.GameModeManager")()
     self.gameModeManger:ChangeGameMode("GameStart")

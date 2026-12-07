@@ -99,8 +99,8 @@ function Player:AfterGameObjectInstantiated(unityGameObject)
 
     self.tickTimerId = Main.timerManager:AddRepeatTimer(self, self.Tick, 0.1)
 
-    local playerArrowPrefab = CS.ResManager.Instance:SyncLoadAssetForXLua("Assets/GameRes/Character/Common/playerArrow.prefab")
-    self.playerArrow = CS.UnityEngine.GameObject.Instantiate(playerArrowPrefab)
+    self.playerArrowLoader = CS.ResManager.Instance:LoadAsset("Assets/GameRes/Character/Common/playerArrow.prefab")
+    self.playerArrow = CS.UnityEngine.GameObject.Instantiate(self.playerArrowLoader.Asset)
     self.playerArrow.transform:SetParent(self.bind.transform)
 
     --Armature
@@ -440,6 +440,10 @@ function Player:OnDestroyed()
 
     if self.playerArrow ~= nil and not CS.LuaUtils.IsNull(self.playerArrow) then
         CS.UnityEngine.GameObject.Destroy(self.playerArrow)
+    end
+    if self.playerArrowLoader ~= nil then
+        self.playerArrowLoader:Release()
+        self.playerArrowLoader = nil
     end
 
 end
