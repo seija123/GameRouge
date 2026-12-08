@@ -44,12 +44,6 @@ function Main:Start()
 
     self.gameSound:PlayBGM("Assets/GameRes/Character/Sound/Cute Jump.wav")
 
-    --local d = require("Tools.LuaDelegate")(self, function(self)
-    --    error("Test!!!!!!!")
-    --end)
-    --d:Invoke()
-
-    --CS.UnityEngine.Screen.SetResolution(1920, 1080, false);
 end
 
 local function UpdateErrorFunction(err)
