@@ -12,13 +12,14 @@ local function ctor(self, player, weaponData)
 
     self.bulletFactory = BulletFactoryClass()
 
-    --正在攻击动作的话，就不在攻击了。。。万一这个动画被强行打断怎么办。。。不会走AttackEnd的话，不是一直不会攻击了吗。。
-    --后面肯定会有类似功能的了。。。
-    --要不也广播一个事件，如果切动画的话强行将isAttacking设置为false可以现就这样的。
-    self.isAttacking = false 
+    --攻击节奏由计时器驱动(见 WeaponBase:Update)，不再依赖动画事件 AttackCheck/AttackEnd。
+    self.isAttacking = false   --处于一次攻击动作中(出手前摇 + 后摇)
+    self.hitDone = false       --本次攻击是否已经出手(生成子弹)
+    self.attackTimer = 0.0     --距离本次攻击开始经过的时间；也是冷却计时
+    self.autoAttack = true     --是否由 Update 自动循环攻击(荆棘盾这类被动触发的武器置 false)
 
     self.enableAttack = true
-    
+
 end
 
 local WeaponBase = Class(ctor)
@@ -44,6 +45,9 @@ function WeaponBase:InitData(weaponData)
     self.offsetPos = positionOffset or Vector3.zero
     self.offsetRotation = rotationOffset or Vector3.zero
     self.scale = weaponModelData["scale"] or 0.3
+    --攻击节奏(攻速=1 时): 一次攻击的完整周期 / 出手判定时刻，单位秒。配置在 weaponModel_data 里，对应攻击动画的长度。
+    self.baseAttackCycle = weaponModelData["attackCycle"] or 0.6
+    self.baseAttackHitDelay = weaponModelData["attackHitDelay"] or (self.baseAttackCycle * 0.5)
     self:LoadAndInstantiateWeaponPrefab()
     ----------------------------------------
 
@@ -142,42 +146,72 @@ function WeaponBase:InitWeaponAnimatorController()
     if self.player.characterAnimationController == nil then
         return
     end
-    --"Assets/GameRes/Character/Weapon/LouGuanSword/OverrideAnimationController/LouGuanSword.overrideController"
     self.player.characterAnimationController:ChangeAnimatorController(self.overrideAnimatorControllerPath)
-    --local LuaDelegate = LuaDelegate(self, self.OnPlayerAnimationEvent)
-    self.animationEventID = self.player.characterAnimationController.onInvokeAnimationEvent:Add(self, self.OnPlayerAnimationEvent)
 end
 
---默认几个武器相关的事件。
-function WeaponBase:OnPlayerAnimationEvent(eventName)
-    if eventName == "AttackCheck" then
-        self:AttackCheck()
-    elseif eventName == "AttackEnd" then
-        self:AttackEnd()
-    elseif eventName == "DoNothing" then
-        self.isAttacking = false
+--当前攻速倍率 = 武器攻速 * 玩家攻速属性
+function WeaponBase:GetAttackSpeedMultiplier()
+    local weaponSpeed = (self.configData and self.configData["AttackSpeed"]) or 1
+    local speed = weaponSpeed * self.player.attribute:GetAttrValWithModifiers("AtkSpeed")
+    return math.max(speed, 0.01)
+end
+
+--一次攻击的完整周期(秒)，也就是两次出手之间的间隔
+function WeaponBase:GetAttackCycle()
+    return self.baseAttackCycle / self:GetAttackSpeedMultiplier()
+end
+
+--攻击开始后多少秒出手(生成子弹)
+function WeaponBase:GetAttackHitDelay()
+    return self.baseAttackHitDelay / self:GetAttackSpeedMultiplier()
+end
+
+--由 Player:Update 每帧调用(游戏暂停时不会调用)。攻击节奏完全由计时器驱动，动画只做表现。
+function WeaponBase:Update(deltaTime)
+    if not self.autoAttack then
+        return
     end
-end
+    self.attackTimer = self.attackTimer + deltaTime
 
-function WeaponBase:Attack()
-    if not self.enableAttack then
+    if self.isAttacking then
+        if not self.hitDone and self.attackTimer >= self:GetAttackHitDelay() then
+            self.hitDone = true
+            self:AttackCheck()
+        end
+        if self.attackTimer >= self:GetAttackCycle() then
+            --配置里出手时刻大于周期时兜底，保证每次攻击至少出手一次
+            if not self.hitDone then
+                self.hitDone = true
+                self:AttackCheck()
+            end
+            self:AttackEnd()
+        end
         return
     end
 
-    --进入攻击状态。
+    if self.enableAttack and self.attackTimer >= self:GetAttackCycle() then
+        self:Attack()
+    end
+end
+
+--开始一次攻击：重置计时并播放攻击动画(动画播放速度由 SetAttackSpeed 设置，和周期保持一致)
+function WeaponBase:Attack()
+    if not self.enableAttack or self.isAttacking then
+        return
+    end
     self.isAttacking = true
-    --播放攻击动画
+    self.hitDone = false
+    self.attackTimer = 0.0
     self.player.characterAnimationController:PlayAttack()
 end
 
+--出手时刻：生成子弹
 function WeaponBase:AttackCheck()
-    --print("AttackCheck!!!!")
     self:SpawnBullet()
 end
 
---不知道为啥老是容易不触发。。。改了速度以后。。。
+--一次攻击结束：回到待机动作，播放音效。下一次 Attack 由 Update 在冷却到点后发起。
 function WeaponBase:AttackEnd()
-    --print("AttackEnd!!!!")
     self.isAttacking = false
     self.player.characterAnimationController:EndAttack()
     if self.configData["attackSoundPath"] then
@@ -185,13 +219,7 @@ function WeaponBase:AttackEnd()
     end
 end
 
-
---关于攻速过快，有些crossfade转换动画的话，会导致某些动画事件不触发导致武器无法攻击的状态。
---直接改成Play的话会导致animator无法切换动画。。。整个攻击都会造成影响。。。
---要不就不通过动画事件来处理这行吗。。。
---诶为啥随便改了下动画就好了？
---改了下速度又不好了。。。反正好像异步一样的，好烦呀。。。咋回事。。。
---10这个数字很奇怪只能说。。。
+--只影响攻击动画的播放速度；真正的攻击节奏见 GetAttackCycle / GetAttackHitDelay
 function WeaponBase:SetAttackSpeed(speedModifier)
     self.player.characterAnimationController.animator:SetFloat("AttackSpeed", speedModifier);
 end
@@ -224,7 +252,6 @@ function WeaponBase:Dispose()
         self.weaponModelLoader:Release()
         self.weaponModelLoader = nil
     end
-    self.player.characterAnimationController.onInvokeAnimationEvent:Remove(self.animationEventID)
 end
 
 return WeaponBase

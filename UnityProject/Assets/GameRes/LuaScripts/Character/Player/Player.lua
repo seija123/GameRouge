@@ -204,20 +204,10 @@ function Player:SellWeapon()
     self.characterAnimationController:ChangeAnimatorController("Assets/GameRes/Character/Common/PlayerBaseAnimatorController/PlayerAnimtionNoWeaponController.controller")
 end
 
-function Player:WeaponAttack()
-    --这个好像没啥用了，因为动画控制器里面攻击开始什么都不做一直互相跳转，没有任何变量控制他所以这个里面是无效的。。。
-    --后面再好好改改！
-    if self.weapon == nil then
-        return
-    end
-    self.weapon:Attack()
-end
-
 function Player:Tick()
     if Main.IsGamePause then
         return
     end
-    self:WeaponAttack()
     self:UpdateTargetMonster()
 end
 
@@ -231,6 +221,10 @@ end
 function Player:Update()
     if Main.IsGamePause then
         return
+    end
+    --武器攻击节奏由计时器驱动(不再依赖动画事件)
+    if self.weapon ~= nil then
+        self.weapon:Update(CS.UnityEngine.Time.deltaTime)
     end
     self:UpdateMove()
     self:UpdateDirectionToTargetMonster()

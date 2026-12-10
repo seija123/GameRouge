@@ -34,6 +34,9 @@ public class LuaMgr : UnitySingleton<LuaMgr>
           
         luaEnv = new LuaEnv();
         luaEnv.AddLoader(CustonLoader);
+#if UNITY_EDITOR
+        StartEmmyDebugger();
+#endif
 
         GameConsole.Instance.onInput += OnConsoleInput;
     }
@@ -54,13 +57,57 @@ public class LuaMgr : UnitySingleton<LuaMgr>
         ExcuteLuaLanguage("Main:Start()");
     }
 
+#if UNITY_EDITOR
+    //EmmyLua 调试端口，与 .vscode/launch.json 里 "EmmyLua Debug" 的 port 一致。
+    private const int EmmyDebugPort = 9966;
+    //true：Lua 启动时阻塞等待 VS Code 连接，用于断 Main.lua 加载阶段的代码。
+    private const bool EmmyWaitIDE = false;
+
+    //编辑器下自动挂载 EmmyLua 调试器：扫描 VS Code 扩展目录找 emmy_core.dll，找不到则静默跳过。
+    private void StartEmmyDebugger()
+    {
+        string extRoot = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), ".vscode", "extensions");
+        if (!Directory.Exists(extRoot)) return;
+
+        string dllDir = null;
+        foreach (var dir in Directory.GetDirectories(extRoot, "tangzx.emmylua-*"))
+        {
+            string candidate = Path.Combine(dir, "debugger", "emmy", "windows", "x64");
+            if (File.Exists(Path.Combine(candidate, "emmy_core.dll")))
+            {
+                dllDir = candidate; //多个版本时取排序靠后的
+            }
+        }
+        if (dllDir == null)
+        {
+            Debug.Log("EmmyLua debugger not found, skip. (install VS Code extension tangzx.emmylua)");
+            return;
+        }
+
+        dllDir = dllDir.Replace('\\', '/');
+        string lua = string.Format(@"
+package.cpath = package.cpath .. ';{0}/?.dll'
+local ok, dbg = pcall(require, 'emmy_core')
+if ok then
+    dbg.tcpListen('localhost', {1})
+    if {2} then dbg.waitIDE() end
+    print('[EmmyLua] debugger listening on {1}')
+else
+    print('[EmmyLua] load emmy_core failed: ' .. tostring(dbg))
+end", dllDir, EmmyDebugPort, EmmyWaitIDE ? "true" : "false");
+
+        try { luaEnv.DoString(lua, "EmmyDebugger"); }
+        catch (Exception e) { Debug.LogWarning("EmmyLua debugger start failed: " + e.Message); }
+    }
+#endif
+
     private byte[] CustonLoader(ref string filePath) {
-        //��Ϊunity�Ľӿ��޷���ȡ��׺Ϊ.lua���ļ���Ϊ�˿������㣬�༭�����������ļ�������ȡlua�ű���
-        //������������Ͱ����е�lua�ļ��������.txt
 #if UNITY_EDITOR
         filePath = filePath.Replace('.', '/');
 
         string luaPath = luaScriptsFolder + filePath + ".lua";
+        //chunk 名用真实文件路径，调试器（EmmyLua）才能把断点对应到磁盘文件。
+        filePath = luaPath;
         Debug.Log("load lua file " + luaPath);
         FileStream fileStream = File.OpenRead(luaPath);
         byte[] bytes = new byte[fileStream.Length];
@@ -91,14 +138,11 @@ public class LuaMgr : UnitySingleton<LuaMgr>
         luaEnv.DoString(string.Format("require '{0}'", luaFilePath));
     }
 
-    //�����Ŀ�����ĸ�ÿ��lua�ű����Ӷ����ı���������Щ�ط����Ǻ��˽⡣�������ɡ�
     public LuaTable CreatLuaTableEnv() {
         LuaTable scriptEnv = luaEnv.NewTable();
-        // Ϊÿ���ű�����һ�������Ļ�������һ���̶��Ϸ�ֹ�ű���ȫ�ֱ�����������ͻ
         LuaTable meta = luaEnv.NewTable();
         meta.Set("__index", luaEnv.Global);
         scriptEnv.SetMetaTable(meta);
-        //��Ҳ��֪��ΪɶҪ������Dispose���ԭ���ģ�
         meta.Dispose();
 
         return scriptEnv;
@@ -131,7 +175,6 @@ public class LuaMgr : UnitySingleton<LuaMgr>
         if (!IsLoadedLuaMain)
             return;
 
-        //lua��������gc
         luaEnv.Tick();
         if (Time.frameCount % 100 == 0) { 
             luaEnv.FullGc();

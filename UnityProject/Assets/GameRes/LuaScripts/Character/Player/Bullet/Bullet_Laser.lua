@@ -11,7 +11,7 @@ local Bullet_Laser = Class(BulletClass, ctor)
 --override
 function Bullet_Laser:AfterGameObjectInstantiated(bind)
     self._base.AfterGameObjectInstantiated(self, bind)
-    self.tickTimer = Main.timerManager:AddRepeatTimer(self, self.AttackMonsters, 0.8)
+    self.tickTimer = Main.timerManager:AddRepeatTimer(self, self.AttackMonsters, 0.2) --激光持续期间每 0.2s 跳一次伤害(配合 bullet_data 里缩短后的 life)
     self.bind.transform:SetParent(nil)
 end
 

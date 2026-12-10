@@ -3,6 +3,7 @@ local DamageUtils = require("Tools.DamageUtils")
 
 local ctor = function(self, player, weaponData)
     self._base._ctor(self, player, weaponData)
+    self.autoAttack = false  --只在受击时反击，不走 WeaponBase:Update 的自动攻击循环
     self.onPlayerAttackedListenerId = player.onAttacked:Add(self, self.OnPlayerAttacked)
     self.lastSpawnBulletTime = 0.0
 end
@@ -58,12 +59,6 @@ end
 function Weapon_SpikeShield:Dispose()
     self._base.Dispose(self)
     self.player.onAttacked:Remove(self.onPlayerAttackedListenerId)
-end
-
---什么也不做！！！把基础的攻击逻辑重写！！！
---override 
-function Weapon_SpikeShield:OnPlayerAnimationEvent(eventName)
-
 end
 
 return Weapon_SpikeShield

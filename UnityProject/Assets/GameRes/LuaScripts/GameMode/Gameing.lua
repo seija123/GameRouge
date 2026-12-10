@@ -312,11 +312,13 @@ function Gameing:IsGameOver()
 end
 
 function Gameing:GetCurrentLevelDifficultyModifierValue()
-    return self.currentWaveDatas[self:GetCurrentConfigWave()]["DifficultyModifyValue"] + math.max(0, self.currentWave - #self.currentWaveDatas)
+    --无尽阶段: 每超出一波伤害倍率 +0.08 (原来是 +1.0, 几波后就不可玩了)
+    return self.currentWaveDatas[self:GetCurrentConfigWave()]["DifficultyModifyValue"] + 0.08 * math.max(0, self.currentWave - #self.currentWaveDatas)
 end
 
 function Gameing:GetCurrentLevelHealthModifier()
-    return self.currentWaveDatas[self:GetCurrentConfigWave()]["HealthModifier"] + math.max(0, self.currentWave - #self.currentWaveDatas)
+    --无尽阶段: 每超出一波血量倍率 +0.10
+    return self.currentWaveDatas[self:GetCurrentConfigWave()]["HealthModifier"] + 0.10 * math.max(0, self.currentWave - #self.currentWaveDatas)
 end
 
 function Gameing:MustHasWeaponAndLinkNode()

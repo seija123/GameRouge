@@ -40,8 +40,11 @@ function CharacterAnimationController:ChangeState(animState)
     --self.animator:SetInteger("AnimState", 1)
 end
 
+--动画片段里的事件(AttackCheck/AttackEnd 等)仍会到这里；玩家武器已不依赖它们，只转发给有需要的监听者。
 function CharacterAnimationController:OnAnimationEvent(eventName)
-    --print(eventName)    
+    if self.onInvokeAnimationEvent == nil then
+        return
+    end
     self.onInvokeAnimationEvent:Invoke(eventName)
 end
 
@@ -55,9 +58,6 @@ function CharacterAnimationController:EndAttack()
     --self.animator:SetBool("IsAttack", false);
     --渐变时间设置的太多可能导致动画事件不触发。。。无敌了，。。
     self.animator:CrossFade("DoNothing", 0.02, 1);
-    --攻击过后的保底机制。。。
-    self.onInvokeAnimationEvent:Invoke("DoNothing");
-    --self.animator:Play("DoNothing", 1);
 end
 
 function CharacterAnimationController:ChangeAnimatorController(path)

@@ -356,7 +356,7 @@ GameObject:
   m_Component:
   - component: {fileID: 673778042}
   m_Layer: 0
-  m_Name: GameRoot
+  m_Name: Game
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
