@@ -9,6 +9,8 @@ local data = {
         ['rotationOffset'] = {x = 10, y = 280, z = -180},
         ['shotPosition'] = {x = 0, y = 0, z = 0},
         ['scale'] = 0.3,
+        ['attackCycle'] = 0.45,
+        ['attackHitDelay'] = 0.23,
     },
     [2] = {
         ['id'] = 2,
@@ -20,6 +22,8 @@ local data = {
         ['rotationOffset'] = {x = 90, y = 0, z = 90},
         ['shotPosition'] = {x = 0, y = 0, z = 0},
         ['scale'] = 0.1,
+        ['attackCycle'] = 0.61,
+        ['attackHitDelay'] = 0.5,
     },
     [3] = {
         ['id'] = 3,
@@ -31,6 +35,8 @@ local data = {
         ['rotationOffset'] = {x = 0, y = 0, z = 180},
         ['shotPosition'] = {x = 0, y = 0, z = 0},
         ['scale'] = 0.3,
+        ['attackCycle'] = 0.82,
+        ['attackHitDelay'] = 0.61,
     },
     [4] = {
         ['id'] = 4,
@@ -42,6 +48,8 @@ local data = {
         ['rotationOffset'] = {x = 0, y = 0, z = 180},
         ['shotPosition'] = {x = 0, y = 0, z = 0},
         ['scale'] = 0.3,
+        ['attackCycle'] = 0.97,
+        ['attackHitDelay'] = 0.6,
     },
     [5] = {
         ['id'] = 5,
@@ -53,6 +61,8 @@ local data = {
         ['rotationOffset'] = {x = -172.551, y = 0.5899963, z = 83.178},
         ['shotPosition'] = {x = 0, y = 0, z = 0},
         ['scale'] = 0.8,
+        ['attackCycle'] = 0.4,
+        ['attackHitDelay'] = 0,
     },
     [6] = {
         ['id'] = 6,
@@ -64,6 +74,8 @@ local data = {
         ['rotationOffset'] = {x = -172.551, y = 0.5899963, z = 83.178},
         ['shotPosition'] = {x = 0, y = 0, z = 0},
         ['scale'] = 0.04,
+        ['attackCycle'] = 0.61,
+        ['attackHitDelay'] = 0.5,
     },
     [7] = {
         ['id'] = 7,
@@ -75,6 +87,8 @@ local data = {
         ['rotationOffset'] = {x = -172.551, y = 0.5899963, z = 83.178},
         ['shotPosition'] = {x = 0, y = 0, z = 0},
         ['scale'] = 0.1,
+        ['attackCycle'] = 0.61,
+        ['attackHitDelay'] = 0.5,
     },
 }
 return data

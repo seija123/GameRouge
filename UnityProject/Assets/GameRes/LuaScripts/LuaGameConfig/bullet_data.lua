@@ -51,7 +51,7 @@ local data = {
         ['speed'] = 0,
         ['piercing'] = 1000,
         ['bounce'] = 0,
-        ['life'] = 0.8,
+        ['life'] = 0.5,
         ['hitBuffIdList'] = {},
     },
     [6] = {
@@ -197,7 +197,7 @@ local data = {
         ['speed'] = 0,
         ['piercing'] = 1000,
         ['bounce'] = 0,
-        ['life'] = 1,
+        ['life'] = 0.6,
         ['hitBuffIdList'] = {1},
     },
     [18] = {

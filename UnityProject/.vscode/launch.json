@@ -5,6 +5,15 @@
             "name": "Attach to Unity",
             "type": "vstuc",
             "request": "attach"
+        },
+        {
+            "name": "EmmyLua Debug",
+            "type": "emmylua_new",
+            "request": "launch",
+            "host": "localhost",
+            "port": 9966,
+            "ext": [".lua", ".lua.txt"],
+            "ideConnectDebugger": true
         }
-     ]
+    ]
 }

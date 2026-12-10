@@ -5,239 +5,239 @@ local data = {
     },
     [2] = {
         ['id'] = 2,
-        ['level_exp'] = 30,
+        ['level_exp'] = 40,
     },
     [3] = {
         ['id'] = 3,
-        ['level_exp'] = 50,
+        ['level_exp'] = 55,
     },
     [4] = {
         ['id'] = 4,
-        ['level_exp'] = 50,
+        ['level_exp'] = 70,
     },
     [5] = {
         ['id'] = 5,
-        ['level_exp'] = 50,
+        ['level_exp'] = 80,
     },
     [6] = {
         ['id'] = 6,
-        ['level_exp'] = 50,
+        ['level_exp'] = 100,
     },
     [7] = {
         ['id'] = 7,
-        ['level_exp'] = 70,
+        ['level_exp'] = 115,
     },
     [8] = {
         ['id'] = 8,
-        ['level_exp'] = 70,
+        ['level_exp'] = 130,
     },
     [9] = {
         ['id'] = 9,
-        ['level_exp'] = 70,
+        ['level_exp'] = 150,
     },
     [10] = {
         ['id'] = 10,
-        ['level_exp'] = 80,
+        ['level_exp'] = 170,
     },
     [11] = {
         ['id'] = 11,
-        ['level_exp'] = 80,
+        ['level_exp'] = 190,
     },
     [12] = {
         ['id'] = 12,
-        ['level_exp'] = 80,
+        ['level_exp'] = 210,
     },
     [13] = {
         ['id'] = 13,
-        ['level_exp'] = 120,
+        ['level_exp'] = 235,
     },
     [14] = {
         ['id'] = 14,
-        ['level_exp'] = 120,
+        ['level_exp'] = 260,
     },
     [15] = {
         ['id'] = 15,
-        ['level_exp'] = 120,
+        ['level_exp'] = 280,
     },
     [16] = {
         ['id'] = 16,
-        ['level_exp'] = 120,
+        ['level_exp'] = 310,
     },
     [17] = {
         ['id'] = 17,
-        ['level_exp'] = 120,
+        ['level_exp'] = 335,
     },
     [18] = {
         ['id'] = 18,
-        ['level_exp'] = 120,
+        ['level_exp'] = 360,
     },
     [19] = {
         ['id'] = 19,
-        ['level_exp'] = 140,
+        ['level_exp'] = 390,
     },
     [20] = {
         ['id'] = 20,
-        ['level_exp'] = 140,
+        ['level_exp'] = 420,
     },
     [21] = {
         ['id'] = 21,
-        ['level_exp'] = 140,
+        ['level_exp'] = 450,
     },
     [22] = {
         ['id'] = 22,
-        ['level_exp'] = 140,
+        ['level_exp'] = 480,
     },
     [23] = {
         ['id'] = 23,
-        ['level_exp'] = 140,
+        ['level_exp'] = 515,
     },
     [24] = {
         ['id'] = 24,
-        ['level_exp'] = 160,
+        ['level_exp'] = 550,
     },
     [25] = {
         ['id'] = 25,
-        ['level_exp'] = 160,
+        ['level_exp'] = 580,
     },
     [26] = {
         ['id'] = 26,
-        ['level_exp'] = 160,
+        ['level_exp'] = 620,
     },
     [27] = {
         ['id'] = 27,
-        ['level_exp'] = 160,
+        ['level_exp'] = 655,
     },
     [28] = {
         ['id'] = 28,
-        ['level_exp'] = 160,
+        ['level_exp'] = 690,
     },
     [29] = {
         ['id'] = 29,
-        ['level_exp'] = 160,
+        ['level_exp'] = 730,
     },
     [30] = {
         ['id'] = 30,
-        ['level_exp'] = 160,
+        ['level_exp'] = 770,
     },
     [31] = {
         ['id'] = 31,
-        ['level_exp'] = 180,
+        ['level_exp'] = 810,
     },
     [32] = {
         ['id'] = 32,
-        ['level_exp'] = 180,
+        ['level_exp'] = 850,
     },
     [33] = {
         ['id'] = 33,
-        ['level_exp'] = 180,
+        ['level_exp'] = 895,
     },
     [34] = {
         ['id'] = 34,
-        ['level_exp'] = 180,
+        ['level_exp'] = 940,
     },
     [35] = {
         ['id'] = 35,
-        ['level_exp'] = 180,
+        ['level_exp'] = 980,
     },
     [36] = {
         ['id'] = 36,
-        ['level_exp'] = 180,
+        ['level_exp'] = 1030,
     },
     [37] = {
         ['id'] = 37,
-        ['level_exp'] = 180,
+        ['level_exp'] = 1075,
     },
     [38] = {
         ['id'] = 38,
-        ['level_exp'] = 180,
+        ['level_exp'] = 1120,
     },
     [39] = {
         ['id'] = 39,
-        ['level_exp'] = 180,
+        ['level_exp'] = 1170,
     },
     [40] = {
         ['id'] = 40,
-        ['level_exp'] = 200,
+        ['level_exp'] = 1220,
     },
     [41] = {
         ['id'] = 41,
-        ['level_exp'] = 200,
+        ['level_exp'] = 1270,
     },
     [42] = {
         ['id'] = 42,
-        ['level_exp'] = 200,
+        ['level_exp'] = 1320,
     },
     [43] = {
         ['id'] = 43,
-        ['level_exp'] = 200,
+        ['level_exp'] = 1375,
     },
     [44] = {
         ['id'] = 44,
-        ['level_exp'] = 200,
+        ['level_exp'] = 1430,
     },
     [45] = {
         ['id'] = 45,
-        ['level_exp'] = 200,
+        ['level_exp'] = 1480,
     },
     [46] = {
         ['id'] = 46,
-        ['level_exp'] = 220,
+        ['level_exp'] = 1540,
     },
     [47] = {
         ['id'] = 47,
-        ['level_exp'] = 220,
+        ['level_exp'] = 1595,
     },
     [48] = {
         ['id'] = 48,
-        ['level_exp'] = 220,
+        ['level_exp'] = 1650,
     },
     [49] = {
         ['id'] = 49,
-        ['level_exp'] = 220,
+        ['level_exp'] = 1710,
     },
     [50] = {
         ['id'] = 50,
-        ['level_exp'] = 240,
+        ['level_exp'] = 1770,
     },
     [51] = {
         ['id'] = 51,
-        ['level_exp'] = 240,
+        ['level_exp'] = 1830,
     },
     [52] = {
         ['id'] = 52,
-        ['level_exp'] = 240,
+        ['level_exp'] = 1890,
     },
     [53] = {
         ['id'] = 53,
-        ['level_exp'] = 240,
+        ['level_exp'] = 1955,
     },
     [54] = {
         ['id'] = 54,
-        ['level_exp'] = 260,
+        ['level_exp'] = 2020,
     },
     [55] = {
         ['id'] = 55,
-        ['level_exp'] = 260,
+        ['level_exp'] = 2080,
     },
     [56] = {
         ['id'] = 56,
-        ['level_exp'] = 260,
+        ['level_exp'] = 2150,
     },
     [57] = {
         ['id'] = 57,
-        ['level_exp'] = 280,
+        ['level_exp'] = 2215,
     },
     [58] = {
         ['id'] = 58,
-        ['level_exp'] = 280,
+        ['level_exp'] = 2280,
     },
     [59] = {
         ['id'] = 59,
-        ['level_exp'] = 300,
+        ['level_exp'] = 2350,
     },
     [60] = {
         ['id'] = 60,
-        ['level_exp'] = 330,
+        ['level_exp'] = 2420,
     },
 }
 return data
