@@ -276,12 +276,87 @@ public static class ExampleConfig
                 new List<string>(){"System.IO.DirectoryInfo", "CreateSubdirectory", "System.String", "System.Security.AccessControl.DirectorySecurity"},
                 new List<string>(){"System.IO.DirectoryInfo", "Create", "System.Security.AccessControl.DirectorySecurity"},
                 new List<string>(){"UnityEngine.MonoBehaviour", "runInEditMode"},
+                // ---- 以下成员只在 UnityEditor 下存在，Unity 2019+ 真机打包会报错 ----
+                new List<string>(){"UnityEngine.Light", "SetLightDirty"},
+                new List<string>(){"UnityEngine.Light", "shadowRadius"},
+                new List<string>(){"UnityEngine.Light", "shadowAngle"},
+                new List<string>(){"UnityEngine.Input", "IsJoystickPreconfigured", "System.String"},
+                new List<string>(){"UnityEngine.UI.Text", "OnRebuildRequested"},
+                new List<string>(){"UnityEngine.UI.Graphic", "OnRebuildRequested"},
+                new List<string>(){"UnityEngine.QualitySettings", "streamingMipmapsRenderersPerFrame"},
+                new List<string>(){"UnityEngine.AudioSettings", "GetSpatializerPluginNames"},
+                new List<string>(){"UnityEngine.AudioSettings", "SetSpatializerPluginName", "System.String"},
+                new List<string>(){"UnityEngine.Texture", "imageContentsHash"},
+                new List<string>(){"UnityEngine.MeshRenderer", "scaleInLightmap"},
+                new List<string>(){"UnityEngine.MeshRenderer", "receiveGI"},
+                new List<string>(){"UnityEngine.MeshRenderer", "stitchLightmapSeams"},
+                new List<string>(){"UnityEngine.ParticleSystemRenderer", "supportsMeshInstancing"},
+                new List<string>(){"UnityEngine.ParticleSystemForceField", "FindAll"},
+                // Unity 2022 Material Variants，整套 API 都是 UNITY_EDITOR only
+                new List<string>(){"UnityEngine.Material", "parent"},
+                new List<string>(){"UnityEngine.Material", "isVariant"},
+                new List<string>(){"UnityEngine.Material", "IsChildOf", "UnityEngine.Material"},
+                new List<string>(){"UnityEngine.Material", "RevertAllPropertyOverrides"},
+                new List<string>(){"UnityEngine.Material", "IsPropertyOverriden", "System.Int32"},
+                new List<string>(){"UnityEngine.Material", "IsPropertyOverriden", "System.String"},
+                new List<string>(){"UnityEngine.Material", "IsPropertyLocked", "System.Int32"},
+                new List<string>(){"UnityEngine.Material", "IsPropertyLocked", "System.String"},
+                new List<string>(){"UnityEngine.Material", "IsPropertyLockedByAncestor", "System.Int32"},
+                new List<string>(){"UnityEngine.Material", "IsPropertyLockedByAncestor", "System.String"},
+                new List<string>(){"UnityEngine.Material", "SetPropertyLock", "System.Int32", "System.Boolean"},
+                new List<string>(){"UnityEngine.Material", "SetPropertyLock", "System.String", "System.Boolean"},
+                new List<string>(){"UnityEngine.Material", "ApplyPropertyOverride", "UnityEngine.Material", "System.Int32", "System.Boolean"},
+                new List<string>(){"UnityEngine.Material", "ApplyPropertyOverride", "UnityEngine.Material", "System.String", "System.Boolean"},
+                new List<string>(){"UnityEngine.Material", "RevertPropertyOverride", "System.Int32"},
+                new List<string>(){"UnityEngine.Material", "RevertPropertyOverride", "System.String"},
             };
 
 #if UNITY_2018_1_OR_NEWER
+    // Unity 2022.2+ 的很多 API 开始使用 Span<T> / ReadOnlySpan<T>（ref struct）做参数，
+    // 例如 Object.InstantiateAsync、GameObject.SetGameObjectsActive、Resources.InstanceIDsToValidArray。
+    // xLua 2.1.x 的生成器不认识 ref struct，会生成 translator.Assignable<ReadOnlySpan<int>>() 这种
+    // 非法代码（CS0306 / CS0029 等一大串编译错误），这里统一把这类成员过滤掉。
+    static bool IsRefLikeType(Type t)
+    {
+        if (t == null) return false;
+        if (t.IsByRef || t.IsArray || t.IsPointer) t = t.GetElementType();
+        if (t == null || !t.IsValueType) return false;
+        if (t.IsGenericType)
+        {
+            var def = t.GetGenericTypeDefinition();
+            if (def.FullName == "System.Span`1" || def.FullName == "System.ReadOnlySpan`1") return true;
+        }
+        foreach (var attr in t.GetCustomAttributes(false))
+        {
+            if (attr.GetType().FullName == "System.Runtime.CompilerServices.IsByRefLikeAttribute") return true;
+        }
+        return false;
+    }
+
+    static bool UsesRefLikeType(MemberInfo memberInfo)
+    {
+        var method = memberInfo as MethodBase;
+        if (method != null)
+        {
+            foreach (var p in method.GetParameters())
+            {
+                if (IsRefLikeType(p.ParameterType)) return true;
+            }
+            var mi = method as MethodInfo;
+            return mi != null && IsRefLikeType(mi.ReturnType);
+        }
+        var prop = memberInfo as PropertyInfo;
+        if (prop != null) return IsRefLikeType(prop.PropertyType);
+        var field = memberInfo as FieldInfo;
+        if (field != null) return IsRefLikeType(field.FieldType);
+        return false;
+    }
+
     [BlackList]
     public static Func<MemberInfo, bool> MethodFilter = (memberInfo) =>
     {
+        if (UsesRefLikeType(memberInfo)) return true;
+
         if (memberInfo.DeclaringType.IsGenericType && memberInfo.DeclaringType.GetGenericTypeDefinition() == typeof(Dictionary<,>))
         {
             if (memberInfo.MemberType == MemberTypes.Constructor)
